@@ -1731,3 +1731,49 @@ body .marquee .js-marquee ul h1:before {
 .header-navigation .page-login-box {
   margin-top: -5px !important;
 }
+
+/* Fix eye icon for password visibility toggle - both open and closed states */
+.modal-layout .form-group .control-btn .icon-eye::after {
+  content: "\f06e" !important;
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+}
+
+.modal-layout .form-group .control-btn .icon-eye::before {
+  content: "\f070" !important;
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+  display: none;
+}
+
+.modal-layout .form-group .control-btn input[type="checkbox"]:checked~.icon-eye::before {
+  display: block !important;
+}
+
+.modal-layout .form-group .control-btn input[type="checkbox"]:checked~.icon-eye::after {
+  display: none !important;
+}
+
+/* Fix close modal X icon with maximum specificity */
+html body .icon-close:before, 
+html body .icon.icon-close:before,
+body .modal-top .close .icon-close:before {
+  content: "\f00d" !important;
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+  color: #999 !important;
+}
+
+/* Fix dropdown arrow icon */
+.modal-top .language-select::after {
+  content: "\f078" !important;
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+  color: #fff;
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  font-weight: 500;
+}
