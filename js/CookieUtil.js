@@ -1,0 +1,3 @@
+"undefined"==typeof CookieUtil&&(CookieUtil={});
+(function(){CookieUtil.setCookie=function(b,a,c,d,f){CookieUtil.deleteCookie(b);c=c?c:30;d=d?d:"/";var e=new Date;e.setTime(e.getTime()+864E5*c);b=b+"\x3d"+escape(a)+";expires\x3d"+e.toGMTString();d&&(b+=";path\x3d"+d);f&&(b+=";domain\x3d"+f);document.cookie=b+";HttpOnly; Secure; SameSite\x3dStrict"};CookieUtil.getCookie=function(b,a){a||(a=a||document.cookie);a=a.split(";");for(var c=0;c<a.length;c++){var d=a[c].split("\x3d");if(d[0].replace(/^\s+|\s+$/g,"")==b)return unescape(d[1])}return null};
+CookieUtil.deleteCookie=function(b){var a=new Date;a.setTime(a.getTime()-1E3);b=b+"\x3dnull;expires\x3d"+a.toGMTString()+";path\x3d/";document.cookie=b}})();

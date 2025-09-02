@@ -1,0 +1,3866 @@
+
+
+<script>
+	
+	if(self != top) {
+		top.location.href = '';
+	}
+</script>
+
+<!DOCTYPE html>
+<html>
+<head>
+	<script>
+		Date.prototype.addHours = function (h) {
+			this.setTime(this.getTime() + (h * 60 * 60 * 1000));
+			return this;
+		}
+	</script>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>MW CASH - Best Online Casino Philippines | Win Real Money</title>
+<meta name="description" content="The best online casino in the Philippines! Enjoy casino games, slot games, sports betting, fishing games, arcade games, & table games here. Sign up now!">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MW CASH - Best Online Casino Philippines | Win Real Money">
+<meta property="og:url" content="https://www.mwcbet.vip">
+<meta property="og:site_name" content="MW CASH - Best Online Casino for Filipinos | Win Real Money">
+<meta property="og:image" content="https://img.mpsimg.com/theme/media/meta/MWCASH.jpg">
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.mwcbet.vip" />
+<link rel="shortcut icon" href="https://img.mpsimg.com/theme/media/favicon/MWCASH.ico">
+<meta name="google-site-verification" content="AQrGgah6ELtPJFQKRGW0MKiYz-lBLbBOCocDBjsuWzk" />
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0TGKC9F88Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0TGKC9F88Y');
+</script>
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W9VMD2NK');</script>
+<!-- End Google Tag Manager -->
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9VMD2NK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2031368133938494');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="SHORTCUT ICON" type="image/x-icon" href="/service/image/brand/favoriteIcon?name=MWCASH&v=1753743856843"/>
+
+<!-- Sets whether a web application runs in full-screen mode. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Sets the display title of a web app. -->
+<meta name="apple-mobile-web-app-title" content="MWCASH">
+<!-- Sets the style of the status bar for a web application. -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" sizes="512x512" href="https://img.bdimg.xyz/theme/media/APP-img/MWCASH/MWCASH.webp?v=202509011555">
+<link rel="manifest" href="/service/pwa/manifest.json" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1WC54EJGX2"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag() {
+		dataLayer.push(arguments);
+	}
+
+	gtag('js', new Date());
+	gtag('config', 'G-1WC54EJGX2');
+
+	
+		
+	    
+
+		
+	    
+
+		
+
+		
+
+	
+
+
+	const isPWA = () => (matchMedia('(display-mode: standalone)').matches || navigator.standalone);
+
+	if ('serviceWorker' in navigator) {
+		navigator.serviceWorker.register((isPWA() ? '/pwa.js' : '/sw.js') + '?v=202509011555')
+			.then(reg => console.log('SW registered!'))
+			.catch(err => console.log('SW register error!', err));
+	} else {
+		console.log("Service workers are not supported.");
+	}
+
+</script>
+
+	<link rel="stylesheet" href="/theme/CSS/3rdparty/bootstrap-5.3.7.min.css?v=202509011555" /> <!-- bootstrap -->
+	<link rel="stylesheet" href="/theme/CSS/src-common/lib-common.css?v=202509011555" />
+	
+	<link rel="stylesheet" href="/theme/CSS/src-common/lib-bonus.css?v=202509011555" />
+	
+	<link rel="stylesheet" media="all" href="/theme/CSS/src-common/icomoon/style.css?v=202509011555" type="text/css"/>
+	
+	
+	<link rel="stylesheet" type="text/css" media="all" href="/theme/CSS/src-gamehall/MWCASH-popular-pc.css?v=202509011555" />
+	
+	<link rel="stylesheet" href="/theme/CSS/3rdparty/swiper-bundle.min.css?v=202509011555">
+	<script type="text/javascript" src="/js/common/3rdparty/jquery-3.7.1.min.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/JSUtil.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/KeyEventUtils.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/BridgeUtils.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/login/player/jackpotHandler.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/login/player/loginHandler.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/CookieUtil.js?v=202509011555"></script>
+	<script type="text/javaScript" src="/js/common/3rdparty/jquery.marquee.min.js?v=202509011555"></script>
+	<script type="text/javaScript" src="/js/common/3rdparty/jquery.animateNumber.min.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/3rdparty/jquery.tinycarousel.js"></script>
+	<script type="text/javascript" src="/js/common/3rdparty/jquery-ui-1.14.1.min.js?v=202509011555"></script>
+	<!-- bootstarp 5 -->
+	<script type="text/javascript" src="/js/common/3rdparty/bootstrap.bundle-5.3.7.min.js?v=202509011555"></script>
+	<!-- bootstarp 5 end -->
+	<script type="text/javascript" src="/js/common/3rdparty/jquery-qrcode-0.18.0.js"></script>
+	<script type="text/javascript" src="/js/common/DeviceIdUtils.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/GameHallUtils.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/player/gameHall/featureGameHandler.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/player/mustHitByHandler.js?v=202509011555"></script>
+	<script type="text/javaScript" src="/js/common/3rdparty/swiper-bundle.min.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/player/inGameJackpotHandler.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/AudioPlayer.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/common/InboxUtil.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/login/player/raceHandler.js?v=202509011555"></script>
+	<script type="text/javascript" src="/js/login/player/loginPageHandler.js?v=202509011555"></script>
+
+	<script type="text/javascript">
+		PageConfig = {};
+		PageConfig.gameHallType = 'NEW_GAMEHALL';
+		/*game img*/
+		PageConfig.specialImgPlatforms = '[Ljava.lang.String;@5f80158b'.split(',');
+		PageConfig.imgPrefix = '-MWCASH';
+		PageConfig.imgSuffix = '';
+		PageConfig.imgStyleSuffix = '';
+		PageConfig.entryGameTypeArray = ['LIVEARENA','LIVE','SPORTS','LOTTERY'];
+		PageConfig.specialImgGames = 'JILI,143#JILI,47#JILI,77#YB,3008'.split('#');
+		/*game img*/
+		PageConfig.getJackpotGames = '/service/jackpots/getJackpotGames';
+		PageConfig.getJackpotsUrl = '/service/jackpots/getJackpotDetail';
+		PageConfig.getJackpotsWinnerUrl = '/service/jackpots/getJackpotWinner';
+		
+		
+		PageConfig.getLiveHotTableGames = '/auth/player/queryRWDLoginLiveTable';
+		PageConfig.getBalanceInfoUrl = '/service/player/balanceInfo';
+		PageConfig.updateBalanceInfoUrl = '/service/player/updateBalanceInfo';
+		PageConfig.isShowRankRecord = true;
+		PageConfig.isShowRaceWin = true;
+		PageConfig.playerLogin = '/auth/player/login';
+		PageConfig.shId = 'b2c';
+		PageConfig.webSiteType = '7';
+		PageConfig.isNewLoginPage = false;
+		PageConfig.playGameUrl = '/service/player/getPlatformLoginUrl';
+		PageConfig.currentPage = '/page/player/gameHall.jsp';
+		PageConfig.indexURL = '/index.jsp';
+		PageConfig.platform = 'SEXYBCRT';
+		PageConfig.isMobile = false;
+		
+		PageConfig.isShowJackpot = true;
+		PageConfig.jackpotPlatform = 'JILI,FACHAI,JDB';
+		PageConfig.mustHitByPlatform = 'JILI';
+		PageConfig.queryGamePageGames = '/auth/player/queryLoginPagePlatformGames';
+		PageConfig.currencySymbol = '₱';
+		PageConfig.playerCurrency = 'PHP';
+		PageConfig.getNewestGames = '/auth/player/queryNewestGames';
+		PageConfig.getLocalGames = '/auth/player/queryLocalGames';
+		PageConfig.getExclusiveGames = '/auth/player/queryExclusiveGames';
+		PageConfig.gamePage = '/page/player/game.jsp';
+		PageConfig.getPlatformStatus = '/service/player/getPlatformStatus';
+		PageConfig.lang = 'en';
+		PageConfig.showPromoGameTypeByPlatform = new Map();
+		PageConfig.newGameUpperLimit = 14;
+		PageConfig.newGameDays = 90;
+		PageConfig.getSimpleGameListUrl = '/service/gameHall/querySimpleGameList';
+		PageConfig.inGameJackpotMode = 1;
+		PageConfig.jackpotDatas = [];
+		PageConfig.freeSpinTagClass = 'POPULAR';
+		
+		PageConfig.getTurnoverRequired = '/service/player/turnoverRequired';
+		PageConfig.isShTurnoverRequired = 'true';
+		PageConfig.platformStatus = {};
+		PageConfig.bonusEvents = [{"bonusId":"W36JDBPHPDM","startDate":"2025-09-01 12","endDate":"2025-09-15 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-15 12","platform":"JDB","requiredGames":"{\"JDB\":[\"14089\",\"14100\",\"14098\"]}","prizeDistribution":"{\"prizes\":{}}","miniGamePrizeDistribution":"{}","grandPrize":1,"turnoverPerTicket":1,"maxTicketPerPlayer":1,"hintHtml":"<!-- Hint Html -->","footerHtml":"<!-- Footer Html 即時無挑戰版 EN-->\r\n<div class=\"ticket-box\">\r\n  <ul class=\"list-dot\">\r\n    <li>14 daily missions, one day one mission</li>\r\n    <li>Complete daily mission to get reward instantly.</li>\r\n    <li>Only 3 JDB games join daily mission challenge: Dragon Soar, Koi Trio, Fruity Bonanza Combo.</li>\r\n    <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n  </ul>\r\n</div>","infoHtml":"<!-- Info Html -->","updateTime":"2025-08-29 18:57:40.687","presentType":"DAILY_MISSION","presentPrizeNum":1,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":null,"isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{"2025-09-01":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"50","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-01T04:00:00.000+0000","expired":true,"missionDateStr":"2025-09-01","future":false,"now":false},"2025-09-02":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"50","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-02T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-02","future":false,"now":true},"2025-09-03":{"missionList":[],"reward":"","missionDate":"2025-09-03T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-03","future":true,"now":false},"2025-09-04":{"missionList":[],"reward":"","missionDate":"2025-09-04T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-04","future":true,"now":false},"2025-09-05":{"missionList":[],"reward":"","missionDate":"2025-09-05T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-05","future":true,"now":false},"2025-09-06":{"missionList":[],"reward":"","missionDate":"2025-09-06T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-06","future":true,"now":false},"2025-09-07":{"missionList":[],"reward":"","missionDate":"2025-09-07T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-07","future":true,"now":false},"2025-09-08":{"missionList":[],"reward":"","missionDate":"2025-09-08T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-08","future":true,"now":false},"2025-09-09":{"missionList":[],"reward":"","missionDate":"2025-09-09T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-09","future":true,"now":false},"2025-09-10":{"missionList":[],"reward":"","missionDate":"2025-09-10T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-10","future":true,"now":false},"2025-09-11":{"missionList":[],"reward":"","missionDate":"2025-09-11T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-11","future":true,"now":false},"2025-09-12":{"missionList":[],"reward":"","missionDate":"2025-09-12T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-12","future":true,"now":false},"2025-09-13":{"missionList":[],"reward":"","missionDate":"2025-09-13T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-13","future":true,"now":false},"2025-09-14":{"missionList":[],"reward":"","missionDate":"2025-09-14T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-14","future":true,"now":false}},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 15/09 12:00 PM","prizes":null,"allGamePlatforms":["JDB"],"challengeGameList":[],"requiredGameList":[{"gameKey":"DragonSoar","platform":"JDB","gameNameEn":"Dragon Soar","gameNameCn":"龙翔凤舞","gameNameVn":"Dragon Soar","gameCode":"14089","updateTime":"2025-07-25 12:31:25","gameType":"SLOT","remark":"20240125新增","rtp":"97.03%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/DragonSoar.webp?t=1753417885225","showJackpot":true},{"gameKey":"KoiTrio","platform":"JDB","gameNameEn":"Koi Trio","gameNameCn":"三鲤聚财","gameNameVn":"Koi Trio","gameCode":"14100","updateTime":"2025-07-31 10:54:29","gameType":"SLOT","remark":"20250527新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/KoiTrio.webp?t=1753930469573","showJackpot":true},{"gameKey":"FruitBonanzaCombo","platform":"JDB","gameNameEn":"Fruity Bonanza Combo","gameNameCn":"星际水果霸 Combo","gameNameVn":"Fruity Bonanza Combo","gameCode":"14098","updateTime":"2025-05-14 17:55:58","gameType":"SLOT","remark":"20250212新增","rtp":"96.65%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/FruitBonanzaCombo.webp?t=1747216558087","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W36JILIPHP","startDate":"2025-09-01 12","endDate":"2025-09-12 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-13 12","platform":"JILI","requiredGames":"{\"JILI\":[\"35\",\"289\",\"379\",\"174\",\"110\",\"51\"]}","prizeDistribution":"{\"probability\":{\"2\":16,\"4\":16,\"6\":16,\"8\":16,\"15\":16,\"25\":6,\"30\":6,\"40\":4,\"50\":4},\"prizes\":{\"2\":17600,\"4\":17600,\"6\":17600,\"8\":17600,\"15\":17600,\"25\":6600,\"30\":6600,\"40\":4400,\"50\":4400}}","miniGamePrizeDistribution":"{}","grandPrize":12000000,"turnoverPerTicket":7000,"maxTicketPerPlayer":300,"hintHtml":"<!-- Hint Html -->\r\n<div class=\"tooltip-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>1st day 01/09 12:00 ~ 02/09 12:00</li>\r\n\t\t<li>2nd day 02/09 12:00 ~ 03/09 12:00</li>\r\n        <li>3rd day 03/09 12:00 ~ 04/09 12:00</li>\r\n        <li>4th day 04/09 12:00 ~ 05/09 12:00</li>\r\n        <li>5th day 05/09 12:00 ~ 06/09 12:00</li>\r\n\t\t<li>6th day 06/09 12:00 ~ 07/09 12:00</li>\r\n\t\t<li>7th day 07/09 12:00 ~ 08/09 12:00</li>\r\n\t\t<li>8th day 08/09 12:00 ~ 09/09 12:00</li>\r\n\t    <li>9th day 09/09 12:00 ~ 10/09 12:00</li>\r\n\t\t<li>10th day 10/09 12:00 ~ 11/09 12:00</li>\r\n\t\t<li>11th day 11/09 12:00 ~ 12/09 12:00</li>\r\n\tEX:\r\n\t<ul class=\"list-dot\">\r\n        <li>Bet ₱350,000 get 50 tickets</li>\r\n        <li>Bet ₱616,000 get 88 tickes</li>\r\n        <li>Bet ₱1,176,000 get 168 tickets</li>\r\n\t\t<li>Bet ₱1,540,000 get 220 tickets</li>\r\n\t\t<li>Bet ₱2,100,000 get 300 tickets</li>\r\n\t</ul>\r\n</div>","footerHtml":"<!-- Footer Html EN-->\r\n<div class=\"ticket-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>Bet 6 bonus games for <span style=\"color:#FFD700;\"><strong> ₱7,000</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> ticket.</li>\r\n\t\t<li>Each player can get MAX 300 tickets per day.</li>\r\n\t\t<li><span style=\"color:#FFD700;\"><strong>Bonus Claim</strong></span>: redeem 1 ticket to get random bonus instantly!</li>\r\n\t\t<li>All tickets must redeem before 13th SEP 2025, 12:00 (PM)</li>\r\n\t\t<li>Bet 6 bonus games for <span style=\"color:#FFD700;\"><strong> ₱100</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> MPS VIP Point.</li>\r\n        <li>1 MPS VIP Point is not equivalent to 1 peso.</li>\r\n        <li>Player can check number of MPS VIP Points at Menu/ Member Info.</li>\r\n\t\t<li>EX: Bet 6 bonus games for ₱7,000 will get 1 ticket and 70 MPS VIP Ppints.</li>\r\n        <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n\t</ul>\r\n</div>","infoHtml":"<!-- Info Html -->\r\nTODAY you bet <span id=\"eventTurnover\"  class=\"txt-rate\"></span> <!--今天投了多少--> → \r\n<span id=\"todayTickets\"></span><!--今天的票--> ticket(s) <br>\r\nBet <span id=\"needMoreTurnover\"  class=\"txt-rate\"></span><!--再投多少-->\r\nto get <span id=\"earnTicket\"></span><!--可以再拿幾張票--> more ticket","updateTime":"2025-09-02 22:50:36.056","presentType":"RAFFLE_MULTI","presentPrizeNum":24,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":"img.mpsimg.com/Bonusevent/Banner/9337JILIPHPRA_BG.webp","isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 12/09 12:00 PM","prizes":"2,4,6,8,15,25,30,40,50","allGamePlatforms":["JILI"],"challengeGameList":[],"requiredGameList":[{"gameKey":"CrazySeven","platform":"JILI","gameNameEn":"Crazy777","gameNameCn":"疯狂777","gameNameVn":"Điên Cuồng 777","gameCode":"35","updateTime":"2025-02-25 07:11:18","gameType":"SLOT","remark":"20240123遊戲改名","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/CrazySeven.webp?t=1740438678890","showJackpot":true},{"gameKey":"OceanKingJackpot","platform":"JILI","gameNameEn":"Ocean King Jackpot","gameNameCn":"海王彩金","gameNameVn":"Ocean King Jackpot","gameCode":"289","updateTime":"2025-06-11 20:29:19","gameType":"FH","remark":"20231020新增","rtp":"97%","freeSpin":false,"bonusGame":true,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/OceanKingJackpot.webp?t=1749644959589","showJackpot":false},{"gameKey":"MoneyPot","platform":"JILI","gameNameEn":"Money Pot","gameNameCn":"聚宝盆","gameNameVn":"Money Pot","gameCode":"379","updateTime":"2025-04-15 15:21:21","gameType":"SLOT","remark":"20240822新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/MoneyPot.webp?t=1744701681752","showJackpot":true},{"gameKey":"JackpotBingo","platform":"JILI","gameNameEn":"Jackpot Bingo","gameNameCn":"Jackpot Bingo","gameNameVn":"Jackpot Bingo","gameCode":"174","updateTime":"2025-02-25 07:11:18","gameType":"ARCADE","remark":"20220921上架","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/JackpotBingo.webp?t=1740438678890","showJackpot":false},{"gameKey":"Alibaba","platform":"JILI","gameNameEn":"Alibaba","gameNameCn":"阿里巴巴","gameNameVn":"Ali Baba","gameCode":"110","updateTime":"2025-02-25 07:11:18","gameType":"SLOT","remark":"20211222上架","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/Alibaba.webp?t=1740438678890","showJackpot":false},{"gameKey":"MoneyComing","platform":"JILI","gameNameEn":"Money Coming","gameNameCn":"疯狂钱来也","gameNameVn":"Tiền Đến Rồi","gameCode":"51","updateTime":"2025-06-11 10:20:04","gameType":"SLOT","remark":null,"rtp":"97%","freeSpin":false,"bonusGame":true,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/MoneyComing.webp?t=1749608404763","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W35JDBPHP","startDate":"2025-08-25 12","endDate":"2025-09-04 12","drawFinishDate":"2025-08-24 12","redeemDeadlineDate":"2025-09-04 12","platform":"JDB","requiredGames":"{\"JDB\":[\"14042\",\"14085\",\"14088\",\"14091\",\"14101\",\"6001\",\"9014\",\"18028\"]}","prizeDistribution":"{\"probability\":{\"2\":17,\"4\":16.9,\"8\":16.9,\"10\":16.9,\"15\":16.9,\"25\":4.2,\"30\":4.2,\"50\":4.2,\"80\":2.8},\"prizes\":{\"2\":12000,\"4\":12000,\"8\":12000,\"10\":12000,\"15\":12000,\"25\":3000,\"30\":3000,\"50\":3000,\"80\":2000}}","miniGamePrizeDistribution":"{}","grandPrize":10000000,"turnoverPerTicket":4600,"maxTicketPerPlayer":300,"hintHtml":"<!-- Hint Html -->\r\n<div class=\"tooltip-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>1st day 25/08 12:00 ~ 26/08 12:00</li>\r\n\t\t<li>2nd day 26/08 12:00 ~ 27/08 12:00</li>\r\n        <li>3rd day 27/08 12:00 ~ 28/08 12:00</li>\r\n        <li>4th day 28/08 12:00 ~ 29/08 12:00</li>\r\n        <li>5th day 29/08 12:00 ~ 30/08 12:00</li>\r\n\t\t<li>6th day 30/08 12:00 ~ 31/08 12:00</li>\r\n        <li>7th day 31/08 12:00 ~ 01/09 12:00</li>\r\n\t    <li>8th day 01/09 12:00 ~ 02/09 12:00</li>\r\n\t\t<li>9th day 02/09 12:00 ~ 03/09 12:00</li>\r\n\t\t<li>10th day 03/09 12:00 ~ 04/09 12:00</li>\r\n\tEX:\r\n\t<ul class=\"list-dot\">\r\n        <li>Bet ₱138,000 get 30 tickets</li>\r\n        <li>Bet ₱404,800 get 88 tickes</li>\r\n        <li>Bet ₱772,800 get 168 tickets</li>\r\n\t\t<li>Bet ₱1,150,000 get 250 tickets</li>\r\n\t\t<li>Bet ₱3,380,000 get 300 tickets</li>\r\n\t</ul>\r\n</div>","footerHtml":"<!-- Footer Html 即時版-->\r\n<div class=\"ticket-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>Bet 8 bonus games for <span style=\"color:#FFD700;\"><strong> ₱4,600</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> ticket</li>\r\n\t\t<li>Every player max 300 tickets everyday</li>\r\n\t\t<li><span style=\"color:#FFD700;\"><strong>Bonus Claim</strong></span>: redeem 1 ticket to get random bonus instantly!</li>\r\n\t\t<li>All tickets must redeem before 4th September 2025, 12:00 (PM)</li>\r\n\t\t<li>Bet 8 bonus games for <span style=\"color:#FFD700;\"><strong> ₱100</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> MPS VIP Point.</li>\r\n        <li>1 MPS VIP Point is not equivalent to 1 peso.</li>\r\n        <li>Player can check number of MPS VIP Points at Menu/ Member Info.</li>\r\n\t\t<li>EX: Bet 4 bonus games for ₱4,600 will get 1 ticket and 46 MPS VIP Points.</li>\r\n        <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n\t</ul>","infoHtml":"<!-- Info Html -->\r\nTODAY you bet <span id=\"eventTurnover\"  class=\"txt-rate\"></span> <!--今天投了多少--> → \r\n<span id=\"todayTickets\"></span><!--今天的票--> ticket(s) <br>\r\nBet <span id=\"needMoreTurnover\"  class=\"txt-rate\"></span><!--再投多少-->\r\nto get <span id=\"earnTicket\"></span><!--可以再拿幾張票--> more ticket","updateTime":"2025-09-02 22:50:26.032","presentType":"RAFFLE_MULTI","presentPrizeNum":24,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":"img.mpsimg.com/Bonusevent/Banner/9379JDBPHPRA_BG.webp","isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"25/08 12:00 PM - 04/09 12:00 PM","prizes":"2,4,8,10,15,25,30,50,80","allGamePlatforms":["JDB"],"challengeGameList":[],"requiredGameList":[{"gameKey":"TreasureBowl","platform":"JDB","gameNameEn":"Treasure Bowl","gameNameCn":"聚宝盆","gameNameVn":"Treasure Bowl","gameCode":"14042","updateTime":"2024-04-25 14:02:56","gameType":"SLOT","remark":"20200602上線CRMPS-2136","rtp":"96.51%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/TreasureBowl.webp?t=1714024976781","showJackpot":true},{"gameKey":"FruityBonanza","platform":"JDB","gameNameEn":"Fruity Bonanza","gameNameCn":"星际水果霸","gameNameVn":"Fruity Bonanza","gameCode":"14085","updateTime":"2024-04-25 14:02:56","gameType":"SLOT","remark":"20230615新增","rtp":"96.44%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/FruityBonanza.webp?t=1714024976781","showJackpot":true},{"gameKey":"MagicAce","platform":"JDB","gameNameEn":"Magic Ace","gameNameCn":"魔幻王牌","gameNameVn":"Magic Ace","gameCode":"14088","updateTime":"2024-06-28 10:58:31","gameType":"SLOT","remark":"20240605新增","rtp":"96.63%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/MagicAce.webp?t=1719543511975","showJackpot":true},{"gameKey":"PiggyBank","platform":"JDB","gameNameEn":"Piggy Bank","gameNameCn":"小猪银行","gameNameVn":"Piggy Bank","gameCode":"14091","updateTime":"2024-08-21 19:40:51","gameType":"SLOT","remark":"20240531新增","rtp":"96.5%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/PiggyBank.webp?t=1724240451731","showJackpot":true},{"gameKey":"RagnarokThorVSLoki","platform":"JDB","gameNameEn":"Ragnarok : Thor VS Loki","gameNameCn":"诸神黄昏: 索尔VS洛基","gameNameVn":"Ragnarok : Thor VS Loki","gameCode":"14101","updateTime":"2025-09-01 14:33:42","gameType":"SLOT","remark":"20250724新增","rtp":"96.05%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/RagnarokThorVSLoki.webp?t=1756708422695","showJackpot":true},{"gameKey":"Olympig","platform":"JDB","gameNameEn":"Olympig","gameNameCn":"雷霆神猪","gameNameVn":"Olympig","gameCode":"6001","updateTime":"2025-09-01 14:33:24","gameType":"SLOT","remark":"20250730新增","rtp":"96.65%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/Olympig.webp?t=1756708404353","showJackpot":true},{"gameKey":"Mines","platform":"JDB","gameNameEn":"Mines","gameNameCn":"踩地雷","gameNameVn":"Mines","gameCode":"9014","updateTime":"2024-04-25 14:02:56","gameType":"ARCADE","remark":"20230913新增","rtp":"96.82%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/Mines.webp?t=1714024976781","showJackpot":false},{"gameKey":"TongitsFight","platform":"JDB","gameNameEn":"Tongits Fight","gameNameCn":"Tongits Fight","gameNameVn":"Tongits Fight","gameCode":"18028","updateTime":"2025-07-08 10:31:25","gameType":"RNGTABLE","remark":"20230412新增","rtp":"95%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/TongitsFight.webp?t=1751941885141","showJackpot":false}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W36JILIPHPDM","startDate":"2025-09-01 12","endDate":"2025-09-15 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-15 12","platform":"JILI","requiredGames":"{\"JILI\":[\"376\",\"103\",\"109\"]}","prizeDistribution":"{\"prizes\":{}}","miniGamePrizeDistribution":"{}","grandPrize":1,"turnoverPerTicket":1,"maxTicketPerPlayer":1,"hintHtml":"<!-- Hint Html -->","footerHtml":"<!-- Footer Html 即時無挑戰版 EN-->\r\n<div class=\"ticket-box\">\r\n  <ul class=\"list-dot\">\r\n    <li>14 daily missions, one day one mission</li>\r\n    <li>Complete daily mission to get reward instantly.</li>\r\n    <li>Only 3 JILI games join daily mission challenge: Shōgun, Golden Empire, Fortune Gems.</li>\r\n    <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n  </ul>\r\n</div>","infoHtml":"<!-- Info Html -->","updateTime":"2025-08-29 18:56:29.000","presentType":"DAILY_MISSION","presentPrizeNum":1,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":null,"isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{"2025-09-01":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"100","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-01T04:00:00.000+0000","expired":true,"missionDateStr":"2025-09-01","future":false,"now":false},"2025-09-02":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"100","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-02T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-02","future":false,"now":true},"2025-09-03":{"missionList":[],"reward":"","missionDate":"2025-09-03T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-03","future":true,"now":false},"2025-09-04":{"missionList":[],"reward":"","missionDate":"2025-09-04T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-04","future":true,"now":false},"2025-09-05":{"missionList":[],"reward":"","missionDate":"2025-09-05T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-05","future":true,"now":false},"2025-09-06":{"missionList":[],"reward":"","missionDate":"2025-09-06T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-06","future":true,"now":false},"2025-09-07":{"missionList":[],"reward":"","missionDate":"2025-09-07T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-07","future":true,"now":false},"2025-09-08":{"missionList":[],"reward":"","missionDate":"2025-09-08T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-08","future":true,"now":false},"2025-09-09":{"missionList":[],"reward":"","missionDate":"2025-09-09T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-09","future":true,"now":false},"2025-09-10":{"missionList":[],"reward":"","missionDate":"2025-09-10T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-10","future":true,"now":false},"2025-09-11":{"missionList":[],"reward":"","missionDate":"2025-09-11T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-11","future":true,"now":false},"2025-09-12":{"missionList":[],"reward":"","missionDate":"2025-09-12T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-12","future":true,"now":false},"2025-09-13":{"missionList":[],"reward":"","missionDate":"2025-09-13T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-13","future":true,"now":false},"2025-09-14":{"missionList":[],"reward":"","missionDate":"2025-09-14T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-14","future":true,"now":false}},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 15/09 12:00 PM","prizes":null,"allGamePlatforms":["JILI"],"challengeGameList":[],"requiredGameList":[{"gameKey":"Shogun","platform":"JILI","gameNameEn":"Shōgun","gameNameCn":"幕府将军","gameNameVn":"Shōgun","gameCode":"376","updateTime":"2025-06-11 11:50:34","gameType":"SLOT","remark":"20241107新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/Shogun.webp?t=1749613834563","showJackpot":false},{"gameKey":"GoldenEmpire","platform":"JILI","gameNameEn":"Golden Empire","gameNameCn":"黄金帝国","gameNameVn":"Đế quốc hoàng kim","gameCode":"103","updateTime":"2025-07-01 14:45:09","gameType":"SLOT","remark":"20210625上架, 20210810加Jackpot","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/GoldenEmpire.webp?t=1751352309578","showJackpot":true},{"gameKey":"FortuneGems","platform":"JILI","gameNameEn":"Fortune Gems","gameNameCn":"迦罗宝石","gameNameVn":"Bảo thạch Kala","gameCode":"109","updateTime":"2025-06-18 11:09:13","gameType":"SLOT","remark":"20210728上架","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/FortuneGems.webp?t=1750216153796","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true}];
+		PageConfig.jspBonusEvents = [{"bonusId":"W36JDBPHPDM","startDate":"2025-09-01 12","endDate":"2025-09-15 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-15 12","platform":"JDB","requiredGames":"{\"JDB\":[\"14089\",\"14100\",\"14098\"]}","prizeDistribution":"{\"prizes\":{}}","miniGamePrizeDistribution":"{}","grandPrize":1,"turnoverPerTicket":1,"maxTicketPerPlayer":1,"hintHtml":"<!-- Hint Html -->","footerHtml":"<!-- Footer Html 即時無挑戰版 EN-->\r\n<div class=\"ticket-box\">\r\n  <ul class=\"list-dot\">\r\n    <li>14 daily missions, one day one mission</li>\r\n    <li>Complete daily mission to get reward instantly.</li>\r\n    <li>Only 3 JDB games join daily mission challenge: Dragon Soar, Koi Trio, Fruity Bonanza Combo.</li>\r\n    <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n  </ul>\r\n</div>","infoHtml":"<!-- Info Html -->","updateTime":"2025-08-29 18:57:40.687","presentType":"DAILY_MISSION","presentPrizeNum":1,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":null,"isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{"2025-09-01":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"50","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-01T04:00:00.000+0000","expired":true,"missionDateStr":"2025-09-01","future":false,"now":false},"2025-09-02":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"50","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-02T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-02","future":false,"now":true},"2025-09-03":{"missionList":[],"reward":"","missionDate":"2025-09-03T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-03","future":true,"now":false},"2025-09-04":{"missionList":[],"reward":"","missionDate":"2025-09-04T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-04","future":true,"now":false},"2025-09-05":{"missionList":[],"reward":"","missionDate":"2025-09-05T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-05","future":true,"now":false},"2025-09-06":{"missionList":[],"reward":"","missionDate":"2025-09-06T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-06","future":true,"now":false},"2025-09-07":{"missionList":[],"reward":"","missionDate":"2025-09-07T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-07","future":true,"now":false},"2025-09-08":{"missionList":[],"reward":"","missionDate":"2025-09-08T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-08","future":true,"now":false},"2025-09-09":{"missionList":[],"reward":"","missionDate":"2025-09-09T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-09","future":true,"now":false},"2025-09-10":{"missionList":[],"reward":"","missionDate":"2025-09-10T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-10","future":true,"now":false},"2025-09-11":{"missionList":[],"reward":"","missionDate":"2025-09-11T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-11","future":true,"now":false},"2025-09-12":{"missionList":[],"reward":"","missionDate":"2025-09-12T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-12","future":true,"now":false},"2025-09-13":{"missionList":[],"reward":"","missionDate":"2025-09-13T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-13","future":true,"now":false},"2025-09-14":{"missionList":[],"reward":"","missionDate":"2025-09-14T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-14","future":true,"now":false}},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 15/09 12:00 PM","prizes":null,"allGamePlatforms":["JDB"],"challengeGameList":[],"requiredGameList":[{"gameKey":"DragonSoar","platform":"JDB","gameNameEn":"Dragon Soar","gameNameCn":"龙翔凤舞","gameNameVn":"Dragon Soar","gameCode":"14089","updateTime":"2025-07-25 12:31:25","gameType":"SLOT","remark":"20240125新增","rtp":"97.03%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/DragonSoar.webp?t=1753417885225","showJackpot":true},{"gameKey":"KoiTrio","platform":"JDB","gameNameEn":"Koi Trio","gameNameCn":"三鲤聚财","gameNameVn":"Koi Trio","gameCode":"14100","updateTime":"2025-07-31 10:54:29","gameType":"SLOT","remark":"20250527新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/KoiTrio.webp?t=1753930469573","showJackpot":true},{"gameKey":"FruitBonanzaCombo","platform":"JDB","gameNameEn":"Fruity Bonanza Combo","gameNameCn":"星际水果霸 Combo","gameNameVn":"Fruity Bonanza Combo","gameCode":"14098","updateTime":"2025-05-14 17:55:58","gameType":"SLOT","remark":"20250212新增","rtp":"96.65%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/FruitBonanzaCombo.webp?t=1747216558087","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W36JILIPHP","startDate":"2025-09-01 12","endDate":"2025-09-12 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-13 12","platform":"JILI","requiredGames":"{\"JILI\":[\"35\",\"289\",\"379\",\"174\",\"110\",\"51\"]}","prizeDistribution":"{\"probability\":{\"2\":16,\"4\":16,\"6\":16,\"8\":16,\"15\":16,\"25\":6,\"30\":6,\"40\":4,\"50\":4},\"prizes\":{\"2\":17600,\"4\":17600,\"6\":17600,\"8\":17600,\"15\":17600,\"25\":6600,\"30\":6600,\"40\":4400,\"50\":4400}}","miniGamePrizeDistribution":"{}","grandPrize":12000000,"turnoverPerTicket":7000,"maxTicketPerPlayer":300,"hintHtml":"<!-- Hint Html -->\r\n<div class=\"tooltip-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>1st day 01/09 12:00 ~ 02/09 12:00</li>\r\n\t\t<li>2nd day 02/09 12:00 ~ 03/09 12:00</li>\r\n        <li>3rd day 03/09 12:00 ~ 04/09 12:00</li>\r\n        <li>4th day 04/09 12:00 ~ 05/09 12:00</li>\r\n        <li>5th day 05/09 12:00 ~ 06/09 12:00</li>\r\n\t\t<li>6th day 06/09 12:00 ~ 07/09 12:00</li>\r\n\t\t<li>7th day 07/09 12:00 ~ 08/09 12:00</li>\r\n\t\t<li>8th day 08/09 12:00 ~ 09/09 12:00</li>\r\n\t    <li>9th day 09/09 12:00 ~ 10/09 12:00</li>\r\n\t\t<li>10th day 10/09 12:00 ~ 11/09 12:00</li>\r\n\t\t<li>11th day 11/09 12:00 ~ 12/09 12:00</li>\r\n\tEX:\r\n\t<ul class=\"list-dot\">\r\n        <li>Bet ₱350,000 get 50 tickets</li>\r\n        <li>Bet ₱616,000 get 88 tickes</li>\r\n        <li>Bet ₱1,176,000 get 168 tickets</li>\r\n\t\t<li>Bet ₱1,540,000 get 220 tickets</li>\r\n\t\t<li>Bet ₱2,100,000 get 300 tickets</li>\r\n\t</ul>\r\n</div>","footerHtml":"<!-- Footer Html EN-->\r\n<div class=\"ticket-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>Bet 6 bonus games for <span style=\"color:#FFD700;\"><strong> ₱7,000</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> ticket.</li>\r\n\t\t<li>Each player can get MAX 300 tickets per day.</li>\r\n\t\t<li><span style=\"color:#FFD700;\"><strong>Bonus Claim</strong></span>: redeem 1 ticket to get random bonus instantly!</li>\r\n\t\t<li>All tickets must redeem before 13th SEP 2025, 12:00 (PM)</li>\r\n\t\t<li>Bet 6 bonus games for <span style=\"color:#FFD700;\"><strong> ₱100</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> MPS VIP Point.</li>\r\n        <li>1 MPS VIP Point is not equivalent to 1 peso.</li>\r\n        <li>Player can check number of MPS VIP Points at Menu/ Member Info.</li>\r\n\t\t<li>EX: Bet 6 bonus games for ₱7,000 will get 1 ticket and 70 MPS VIP Ppints.</li>\r\n        <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n\t</ul>\r\n</div>","infoHtml":"<!-- Info Html -->\r\nTODAY you bet <span id=\"eventTurnover\"  class=\"txt-rate\"></span> <!--今天投了多少--> → \r\n<span id=\"todayTickets\"></span><!--今天的票--> ticket(s) <br>\r\nBet <span id=\"needMoreTurnover\"  class=\"txt-rate\"></span><!--再投多少-->\r\nto get <span id=\"earnTicket\"></span><!--可以再拿幾張票--> more ticket","updateTime":"2025-09-02 22:50:36.056","presentType":"RAFFLE_MULTI","presentPrizeNum":24,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":"img.mpsimg.com/Bonusevent/Banner/9337JILIPHPRA_BG.webp","isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 12/09 12:00 PM","prizes":"2,4,6,8,15,25,30,40,50","allGamePlatforms":["JILI"],"challengeGameList":[],"requiredGameList":[{"gameKey":"CrazySeven","platform":"JILI","gameNameEn":"Crazy777","gameNameCn":"疯狂777","gameNameVn":"Điên Cuồng 777","gameCode":"35","updateTime":"2025-02-25 07:11:18","gameType":"SLOT","remark":"20240123遊戲改名","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/CrazySeven.webp?t=1740438678890","showJackpot":true},{"gameKey":"OceanKingJackpot","platform":"JILI","gameNameEn":"Ocean King Jackpot","gameNameCn":"海王彩金","gameNameVn":"Ocean King Jackpot","gameCode":"289","updateTime":"2025-06-11 20:29:19","gameType":"FH","remark":"20231020新增","rtp":"97%","freeSpin":false,"bonusGame":true,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/OceanKingJackpot.webp?t=1749644959589","showJackpot":false},{"gameKey":"MoneyPot","platform":"JILI","gameNameEn":"Money Pot","gameNameCn":"聚宝盆","gameNameVn":"Money Pot","gameCode":"379","updateTime":"2025-04-15 15:21:21","gameType":"SLOT","remark":"20240822新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/MoneyPot.webp?t=1744701681752","showJackpot":true},{"gameKey":"JackpotBingo","platform":"JILI","gameNameEn":"Jackpot Bingo","gameNameCn":"Jackpot Bingo","gameNameVn":"Jackpot Bingo","gameCode":"174","updateTime":"2025-02-25 07:11:18","gameType":"ARCADE","remark":"20220921上架","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/JackpotBingo.webp?t=1740438678890","showJackpot":false},{"gameKey":"Alibaba","platform":"JILI","gameNameEn":"Alibaba","gameNameCn":"阿里巴巴","gameNameVn":"Ali Baba","gameCode":"110","updateTime":"2025-02-25 07:11:18","gameType":"SLOT","remark":"20211222上架","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/Alibaba.webp?t=1740438678890","showJackpot":false},{"gameKey":"MoneyComing","platform":"JILI","gameNameEn":"Money Coming","gameNameCn":"疯狂钱来也","gameNameVn":"Tiền Đến Rồi","gameCode":"51","updateTime":"2025-06-11 10:20:04","gameType":"SLOT","remark":null,"rtp":"97%","freeSpin":false,"bonusGame":true,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/MoneyComing.webp?t=1749608404763","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W35JDBPHP","startDate":"2025-08-25 12","endDate":"2025-09-04 12","drawFinishDate":"2025-08-24 12","redeemDeadlineDate":"2025-09-04 12","platform":"JDB","requiredGames":"{\"JDB\":[\"14042\",\"14085\",\"14088\",\"14091\",\"14101\",\"6001\",\"9014\",\"18028\"]}","prizeDistribution":"{\"probability\":{\"2\":17,\"4\":16.9,\"8\":16.9,\"10\":16.9,\"15\":16.9,\"25\":4.2,\"30\":4.2,\"50\":4.2,\"80\":2.8},\"prizes\":{\"2\":12000,\"4\":12000,\"8\":12000,\"10\":12000,\"15\":12000,\"25\":3000,\"30\":3000,\"50\":3000,\"80\":2000}}","miniGamePrizeDistribution":"{}","grandPrize":10000000,"turnoverPerTicket":4600,"maxTicketPerPlayer":300,"hintHtml":"<!-- Hint Html -->\r\n<div class=\"tooltip-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>1st day 25/08 12:00 ~ 26/08 12:00</li>\r\n\t\t<li>2nd day 26/08 12:00 ~ 27/08 12:00</li>\r\n        <li>3rd day 27/08 12:00 ~ 28/08 12:00</li>\r\n        <li>4th day 28/08 12:00 ~ 29/08 12:00</li>\r\n        <li>5th day 29/08 12:00 ~ 30/08 12:00</li>\r\n\t\t<li>6th day 30/08 12:00 ~ 31/08 12:00</li>\r\n        <li>7th day 31/08 12:00 ~ 01/09 12:00</li>\r\n\t    <li>8th day 01/09 12:00 ~ 02/09 12:00</li>\r\n\t\t<li>9th day 02/09 12:00 ~ 03/09 12:00</li>\r\n\t\t<li>10th day 03/09 12:00 ~ 04/09 12:00</li>\r\n\tEX:\r\n\t<ul class=\"list-dot\">\r\n        <li>Bet ₱138,000 get 30 tickets</li>\r\n        <li>Bet ₱404,800 get 88 tickes</li>\r\n        <li>Bet ₱772,800 get 168 tickets</li>\r\n\t\t<li>Bet ₱1,150,000 get 250 tickets</li>\r\n\t\t<li>Bet ₱3,380,000 get 300 tickets</li>\r\n\t</ul>\r\n</div>","footerHtml":"<!-- Footer Html 即時版-->\r\n<div class=\"ticket-box\">\r\n    <ul class=\"list-dot\">\r\n        <li>Bet 8 bonus games for <span style=\"color:#FFD700;\"><strong> ₱4,600</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> ticket</li>\r\n\t\t<li>Every player max 300 tickets everyday</li>\r\n\t\t<li><span style=\"color:#FFD700;\"><strong>Bonus Claim</strong></span>: redeem 1 ticket to get random bonus instantly!</li>\r\n\t\t<li>All tickets must redeem before 4th September 2025, 12:00 (PM)</li>\r\n\t\t<li>Bet 8 bonus games for <span style=\"color:#FFD700;\"><strong> ₱100</strong></span> to<br> get <span style=\"color:#FFD700;\"><strong> 1</strong></span> MPS VIP Point.</li>\r\n        <li>1 MPS VIP Point is not equivalent to 1 peso.</li>\r\n        <li>Player can check number of MPS VIP Points at Menu/ Member Info.</li>\r\n\t\t<li>EX: Bet 4 bonus games for ₱4,600 will get 1 ticket and 46 MPS VIP Points.</li>\r\n        <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n\t</ul>","infoHtml":"<!-- Info Html -->\r\nTODAY you bet <span id=\"eventTurnover\"  class=\"txt-rate\"></span> <!--今天投了多少--> → \r\n<span id=\"todayTickets\"></span><!--今天的票--> ticket(s) <br>\r\nBet <span id=\"needMoreTurnover\"  class=\"txt-rate\"></span><!--再投多少-->\r\nto get <span id=\"earnTicket\"></span><!--可以再拿幾張票--> more ticket","updateTime":"2025-09-02 22:50:26.032","presentType":"RAFFLE_MULTI","presentPrizeNum":24,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":"img.mpsimg.com/Bonusevent/Banner/9379JDBPHPRA_BG.webp","isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"25/08 12:00 PM - 04/09 12:00 PM","prizes":"2,4,8,10,15,25,30,50,80","allGamePlatforms":["JDB"],"challengeGameList":[],"requiredGameList":[{"gameKey":"TreasureBowl","platform":"JDB","gameNameEn":"Treasure Bowl","gameNameCn":"聚宝盆","gameNameVn":"Treasure Bowl","gameCode":"14042","updateTime":"2024-04-25 14:02:56","gameType":"SLOT","remark":"20200602上線CRMPS-2136","rtp":"96.51%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/TreasureBowl.webp?t=1714024976781","showJackpot":true},{"gameKey":"FruityBonanza","platform":"JDB","gameNameEn":"Fruity Bonanza","gameNameCn":"星际水果霸","gameNameVn":"Fruity Bonanza","gameCode":"14085","updateTime":"2024-04-25 14:02:56","gameType":"SLOT","remark":"20230615新增","rtp":"96.44%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/FruityBonanza.webp?t=1714024976781","showJackpot":true},{"gameKey":"MagicAce","platform":"JDB","gameNameEn":"Magic Ace","gameNameCn":"魔幻王牌","gameNameVn":"Magic Ace","gameCode":"14088","updateTime":"2024-06-28 10:58:31","gameType":"SLOT","remark":"20240605新增","rtp":"96.63%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/MagicAce.webp?t=1719543511975","showJackpot":true},{"gameKey":"PiggyBank","platform":"JDB","gameNameEn":"Piggy Bank","gameNameCn":"小猪银行","gameNameVn":"Piggy Bank","gameCode":"14091","updateTime":"2024-08-21 19:40:51","gameType":"SLOT","remark":"20240531新增","rtp":"96.5%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/PiggyBank.webp?t=1724240451731","showJackpot":true},{"gameKey":"RagnarokThorVSLoki","platform":"JDB","gameNameEn":"Ragnarok : Thor VS Loki","gameNameCn":"诸神黄昏: 索尔VS洛基","gameNameVn":"Ragnarok : Thor VS Loki","gameCode":"14101","updateTime":"2025-09-01 14:33:42","gameType":"SLOT","remark":"20250724新增","rtp":"96.05%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/RagnarokThorVSLoki.webp?t=1756708422695","showJackpot":true},{"gameKey":"Olympig","platform":"JDB","gameNameEn":"Olympig","gameNameCn":"雷霆神猪","gameNameVn":"Olympig","gameCode":"6001","updateTime":"2025-09-01 14:33:24","gameType":"SLOT","remark":"20250730新增","rtp":"96.65%","freeSpin":true,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/Olympig.webp?t=1756708404353","showJackpot":true},{"gameKey":"Mines","platform":"JDB","gameNameEn":"Mines","gameNameCn":"踩地雷","gameNameVn":"Mines","gameCode":"9014","updateTime":"2024-04-25 14:02:56","gameType":"ARCADE","remark":"20230913新增","rtp":"96.82%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/Mines.webp?t=1714024976781","showJackpot":false},{"gameKey":"TongitsFight","platform":"JDB","gameNameEn":"Tongits Fight","gameNameCn":"Tongits Fight","gameNameVn":"Tongits Fight","gameCode":"18028","updateTime":"2025-07-08 10:31:25","gameType":"RNGTABLE","remark":"20230412新增","rtp":"95%","freeSpin":false,"bonusGame":false,"demoLink":null,"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JDB/TongitsFight.webp?t=1751941885141","showJackpot":false}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true},{"bonusId":"W36JILIPHPDM","startDate":"2025-09-01 12","endDate":"2025-09-15 12","drawFinishDate":"2025-08-31 12","redeemDeadlineDate":"2025-09-15 12","platform":"JILI","requiredGames":"{\"JILI\":[\"376\",\"103\",\"109\"]}","prizeDistribution":"{\"prizes\":{}}","miniGamePrizeDistribution":"{}","grandPrize":1,"turnoverPerTicket":1,"maxTicketPerPlayer":1,"hintHtml":"<!-- Hint Html -->","footerHtml":"<!-- Footer Html 即時無挑戰版 EN-->\r\n<div class=\"ticket-box\">\r\n  <ul class=\"list-dot\">\r\n    <li>14 daily missions, one day one mission</li>\r\n    <li>Complete daily mission to get reward instantly.</li>\r\n    <li>Only 3 JILI games join daily mission challenge: Shōgun, Golden Empire, Fortune Gems.</li>\r\n    <li>Company reserves the right to amend, suspend or cancel the promotion at any time</li>\r\n  </ul>\r\n</div>","infoHtml":"<!-- Info Html -->","updateTime":"2025-08-29 18:56:29.000","presentType":"DAILY_MISSION","presentPrizeNum":1,"stickerUrl":null,"bannerUrl":null,"backgroundUrl":null,"isAllowMultiplyBonus":false,"bonusMultiplier":1,"turnoverMultiplier":1,"multiplyExpireHours":1,"multiplyHtml":null,"isAllowRankReward":false,"rankRewardSetting":null,"isStickerSliding":false,"issueType":1,"freeSpinGameIds":null,"isOnlyApp":false,"skinName":"","userEntryType":"sticker","ticketCount":"0","waitingCount":"0","challengeCount":"0","rankRecordMedal":null,"freeSpinGameLines":1,"bonusDailyMissionMap":{"2025-09-01":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"100","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-01T04:00:00.000+0000","expired":true,"missionDateStr":"2025-09-01","future":false,"now":false},"2025-09-02":{"missionList":[{"action":"CHECK_IN","atLeast":"1","description":"player.bonusEvent.missionType.checkin"},{"action":"TURNOVER_REQUIRED","atLeast":"100","description":"player.bonusEvent.missionType.turnoverRequired"}],"reward":"1","missionDate":"2025-09-02T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-02","future":false,"now":true},"2025-09-03":{"missionList":[],"reward":"","missionDate":"2025-09-03T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-03","future":true,"now":false},"2025-09-04":{"missionList":[],"reward":"","missionDate":"2025-09-04T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-04","future":true,"now":false},"2025-09-05":{"missionList":[],"reward":"","missionDate":"2025-09-05T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-05","future":true,"now":false},"2025-09-06":{"missionList":[],"reward":"","missionDate":"2025-09-06T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-06","future":true,"now":false},"2025-09-07":{"missionList":[],"reward":"","missionDate":"2025-09-07T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-07","future":true,"now":false},"2025-09-08":{"missionList":[],"reward":"","missionDate":"2025-09-08T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-08","future":true,"now":false},"2025-09-09":{"missionList":[],"reward":"","missionDate":"2025-09-09T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-09","future":true,"now":false},"2025-09-10":{"missionList":[],"reward":"","missionDate":"2025-09-10T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-10","future":true,"now":false},"2025-09-11":{"missionList":[],"reward":"","missionDate":"2025-09-11T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-11","future":true,"now":false},"2025-09-12":{"missionList":[],"reward":"","missionDate":"2025-09-12T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-12","future":true,"now":false},"2025-09-13":{"missionList":[],"reward":"","missionDate":"2025-09-13T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-13","future":true,"now":false},"2025-09-14":{"missionList":[],"reward":"","missionDate":"2025-09-14T04:00:00.000+0000","expired":false,"missionDateStr":"2025-09-14","future":true,"now":false}},"isTodayMissionDone":false,"ticketMaxValue":null,"ticketMinValue":null,"isExcludeRequiredGames":false,"isAllRequiredGames":false,"isActiveCumulativeSetting":false,"cumulativeSetting":null,"activeHoursPeriodList":[],"isRedeemDeadline":false,"eventTimeDesc":"01/09 12:00 PM - 15/09 12:00 PM","prizes":null,"allGamePlatforms":["JILI"],"challengeGameList":[],"requiredGameList":[{"gameKey":"Shogun","platform":"JILI","gameNameEn":"Shōgun","gameNameCn":"幕府将军","gameNameVn":"Shōgun","gameCode":"376","updateTime":"2025-06-11 11:50:34","gameType":"SLOT","remark":"20241107新增","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/Shogun.webp?t=1749613834563","showJackpot":false},{"gameKey":"GoldenEmpire","platform":"JILI","gameNameEn":"Golden Empire","gameNameCn":"黄金帝国","gameNameVn":"Đế quốc hoàng kim","gameCode":"103","updateTime":"2025-07-01 14:45:09","gameType":"SLOT","remark":"20210625上架, 20210810加Jackpot","rtp":"97%","freeSpin":true,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/GoldenEmpire.webp?t=1751352309578","showJackpot":true},{"gameKey":"FortuneGems","platform":"JILI","gameNameEn":"Fortune Gems","gameNameCn":"迦罗宝石","gameNameVn":"Bảo thạch Kala","gameCode":"109","updateTime":"2025-06-18 11:09:13","gameType":"SLOT","remark":"20210728上架","rtp":"97%","freeSpin":false,"bonusGame":false,"demoLink":"https://jiligames.com/PlusTrial","imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/FortuneGems.webp?t=1750216153796","showJackpot":true}],"freeSpinSetting":null,"isEnd":false,"isIssuing":true}];
+		PageConfig.hasBonusEvent = true;
+		PageConfig.userIdinCookie = '';
+		PageConfig.imagePrefix = 'https://img.bdimg.xyz';
+		PageConfig.imagePublicPath = 'POPULAR';
+		PageConfig.enableSmsOtp = false;
+		PageConfig.smsOtpUrl = '/auth/player/loginPageSmsOtp';
+		PageConfig.otpWaitingTime = 120;
+
+		PageConfig.transferPlatform = [];
+		
+		PageConfig.transferPlatform.push('CFE');
+		
+		PageConfig.transferPlatform.push('CRICKET');
+		
+		PageConfig.transferPlatform.push('EKOR');
+		
+		PageConfig.transferPlatform.push('SVSPORTS');
+		
+		
+		PageConfig.reserveBalance = 0;
+		PageConfig.getMustHitByInfoUrl = '/auth/player/queryRWDLoginMustHitBy';
+		PageConfig.timestamp = 202509011555;
+		PageConfig.MHBHtml = '/html/mustHitBy/poolOnly.html';
+		PageConfig.hasNewArea = true;
+		PageConfig.hasTopArea = true;
+		PageConfig.hasLocalGame = true;
+		PageConfig.hasExclusiveGame = false;
+		PageConfig.homeAreaTopGameTypes = 'SLOT,ARCADE,LIVE,FH,SPORTS,RNGTABLE';
+		PageConfig.getHomeGames = '/auth/player/queryHomeTopGames';
+		PageConfig.isMWGAMING = false;
+		PageConfig.isTMT = false;
+		PageConfig.hasLiveTableArea = true;
+		PageConfig.hasFeatureArea = true;
+		PageConfig.specialPlatformDisplayName = new Map();
+		PageConfig.specialPlatformDisplayName.set('POCKET','PG Soft');
+		PageConfig.specialPlatformDisplayName.set('EVOLUTIONNWC','Evolution Gaming');
+		PageConfig.specialPlatformDisplayName.set('IDEALGAMING','iDG');
+		PageConfig.specialPlatformDisplayName.set('NETENTNWC','NetEnt Gaming');
+		PageConfig.specialPlatformDisplayName.set('REDTIGERNWC','RedTiger Gaming');
+		PageConfig.specialPlatformDisplayName.set('NOLIMITCITYNWC','Nolimit City Gaming');
+		PageConfig.specialPlatformDisplayName.set('BTGNWC','BTG Gaming');
+		PageConfig.queryEntryGames = '/auth/player/queryRWDLoginEntryGames';
+		PageConfig.featureGameInfoUrl = '/auth/player/queryLoginFeatureGameInfo';
+		PageConfig.featureType = ['EXCLUSIVE','SCRATCHCARD','MINE','BINGOGAME','FIRSTPERSON','MUSTHITBY','CRASH'];
+		
+		
+		
+		
+		PageConfig.getInGameJackpotUrl = '/service/player/getInGameJackpot';
+		PageConfig.getLoginAnnounceUrl = '/auth/player/getLoginAnnounce';
+		PageConfig.setReadAnnounceCookie = '/auth/player/readAnnounceCookie';
+		PageConfig.brandName = 'MWCASH';
+		PageConfig.homeHiddenType = [];
+		PageConfig.topGames = [];
+		PageConfig.showEntryGameType = [];
+		
+		PageConfig.showEntryGameType.push('LIVEARENA');
+		
+		PageConfig.showEntryGameType.push('LIVE');
+		
+		PageConfig.showEntryGameType.push('SPORTS');
+		
+		PageConfig.showEntryGameType.push('LOTTERY');
+		
+		PageConfig.defaultPlatformType = {};
+		
+		PageConfig.defaultPlatformType.fh = {'default': 'JILI'};
+		
+		PageConfig.defaultPlatformType.slot = {'default': 'JILI'};
+		
+		PageConfig.defaultPlatformType.arcade = {'default': 'JILI'};
+		
+		PageConfig.defaultPlatformType.rngtable = {'default': 'JILI'};
+		
+		PageConfig.queryGameHallInfo = '/service/player/gameHallInfo';
+		PageConfig.platformMainGameType = {};
+		
+		PageConfig.platformMainGameType.OTHER = 'SLOT';
+		
+		PageConfig.platformMainGameType.ACEWIN = 'SLOT';
+		
+		PageConfig.platformMainGameType.ADVANTPLAY = 'SLOT';
+		
+		PageConfig.platformMainGameType.AMEBA = 'SLOT';
+		
+		PageConfig.platformMainGameType.BGAMING = 'SLOT';
+		
+		PageConfig.platformMainGameType.BGCASINO = 'LIVE';
+		
+		PageConfig.platformMainGameType.BNG = 'SLOT';
+		
+		PageConfig.platformMainGameType.BTC = 'SPORTS';
+		
+		PageConfig.platformMainGameType.BTG = 'SLOT';
+		
+		PageConfig.platformMainGameType.BTGNWC = 'SLOT';
+		
+		PageConfig.platformMainGameType.BUFFALO = 'ARCADE';
+		
+		PageConfig.platformMainGameType.BTI = 'SPORTS';
+		
+		PageConfig.platformMainGameType.CFE = 'LIVEARENA';
+		
+		PageConfig.platformMainGameType.SV388 = 'LIVEARENA';
+		
+		PageConfig.platformMainGameType.CRICKET = 'SPORTS';
+		
+		PageConfig.platformMainGameType.DBCASINO = 'LIVE';
+		
+		PageConfig.platformMainGameType.DDGAMING = 'LIVE';
+		
+		PageConfig.platformMainGameType.DG = 'LIVE';
+		
+		PageConfig.platformMainGameType.DNASLOT = 'SLOT';
+		
+		PageConfig.platformMainGameType.EKOR = 'LOTTERY';
+		
+		PageConfig.platformMainGameType.EVOLUTION = 'LIVE';
+		
+		PageConfig.platformMainGameType.EVOLUTIONNWC = 'LIVE';
+		
+		PageConfig.platformMainGameType.EVOPLAY = 'SLOT';
+		
+		PageConfig.platformMainGameType.EZUGI = 'LIVE';
+		
+		PageConfig.platformMainGameType.E1SPORT = 'SPORTS';
+		
+		PageConfig.platformMainGameType.FACHAI = 'SLOT';
+		
+		PageConfig.platformMainGameType.FANCYSPORT = 'SPORTS';
+		
+		PageConfig.platformMainGameType.FUNTA = 'SLOT';
+		
+		PageConfig.platformMainGameType.GEMINI = 'ARCADE';
+		
+		PageConfig.platformMainGameType.GEMINILIVE = 'LIVE';
+		
+		PageConfig.platformMainGameType.HACKSAW = 'SLOT';
+		
+		PageConfig.platformMainGameType.HRB = 'LIVEARENA';
+		
+		PageConfig.platformMainGameType.HRG = 'LIVE';
+		
+		PageConfig.platformMainGameType.ICF = 'LIVEARENA';
+		
+		PageConfig.platformMainGameType.IDEALGAMING = 'SLOT';
+		
+		PageConfig.platformMainGameType.ILOVEU = 'SLOT';
+		
+		PageConfig.platformMainGameType.JDB = 'SLOT';
+		
+		PageConfig.platformMainGameType.JILI = 'SLOT';
+		
+		PageConfig.platformMainGameType.JOKER = 'SLOT';
+		
+		PageConfig.platformMainGameType.JOLLIPLAY = 'SLOT';
+		
+		PageConfig.platformMainGameType.JOLLISPORTS = 'SPORTS';
+		
+		PageConfig.platformMainGameType.KA = 'SLOT';
+		
+		PageConfig.platformMainGameType.KINGMAKER = 'RNGTABLE';
+		
+		PageConfig.platformMainGameType.KINGMIDAS = 'RNGTABLE';
+		
+		PageConfig.platformMainGameType.LADYLUCK = 'SLOT';
+		
+		PageConfig.platformMainGameType.MGGAMING = 'SLOT';
+		
+		PageConfig.platformMainGameType.MGLIVE = 'LIVE';
+		
+		PageConfig.platformMainGameType.MIMI = 'SLOT';
+		
+		PageConfig.platformMainGameType.NAUTILUS = 'SLOT';
+		
+		PageConfig.platformMainGameType.NETENT = 'SLOT';
+		
+		PageConfig.platformMainGameType.NETENTNWC = 'SLOT';
+		
+		PageConfig.platformMainGameType.NOLIMITCITY = 'SLOT';
+		
+		PageConfig.platformMainGameType.NOLIMITCITYNWC = 'SLOT';
+		
+		PageConfig.platformMainGameType.OCTOPLAY = 'SLOT';
+		
+		PageConfig.platformMainGameType.OM = 'LOTTERY';
+		
+		PageConfig.platformMainGameType.OG = 'SLOT';
+		
+		PageConfig.platformMainGameType.PANALO29 = 'LOTTERY';
+		
+		PageConfig.platformMainGameType.POCKET = 'SLOT';
+		
+		PageConfig.platformMainGameType.PLAY8GAMING = 'SLOT';
+		
+		PageConfig.platformMainGameType.PLAYNGO = 'SLOT';
+		
+		PageConfig.platformMainGameType.PLAYSTAR = 'SLOT';
+		
+		PageConfig.platformMainGameType.PTLIVE = 'LIVE';
+		
+		PageConfig.platformMainGameType.PTSLOT = 'SLOT';
+		
+		PageConfig.platformMainGameType.PP = 'SLOT';
+		
+		PageConfig.platformMainGameType.PPCASINO = 'LIVE';
+		
+		PageConfig.platformMainGameType.REDTIGER = 'SLOT';
+		
+		PageConfig.platformMainGameType.REDTIGERNWC = 'SLOT';
+		
+		PageConfig.platformMainGameType.RELAX = 'SLOT';
+		
+		PageConfig.platformMainGameType.RICH88 = 'SLOT';
+		
+		PageConfig.platformMainGameType.RWB = 'SPORTS';
+		
+		PageConfig.platformMainGameType.SA = 'LIVE';
+		
+		PageConfig.platformMainGameType.SABASPORTS = 'SPORTS';
+		
+		PageConfig.platformMainGameType.SBOBET = 'SPORTS';
+		
+		PageConfig.platformMainGameType.SEXYBCRT = 'LIVE';
+		
+		PageConfig.platformMainGameType.SPADE = 'SLOT';
+		
+		PageConfig.platformMainGameType.SPRIBE = 'SLOT';
+		
+		PageConfig.platformMainGameType.SVCASINO = 'LIVE';
+		
+		PageConfig.platformMainGameType.SVSPORTS = 'SPORTS';
+		
+		PageConfig.platformMainGameType.TPG = 'SLOT';
+		
+		PageConfig.platformMainGameType.TURBOGAMES = 'SLOT';
+		
+		PageConfig.platformMainGameType.TWOJGAME = 'SLOT';
+		
+		PageConfig.platformMainGameType.UGLOTTO = 'LOTTERY';
+		
+		PageConfig.platformMainGameType.VERTEXPLAY = 'SLOT';
+		
+		PageConfig.platformMainGameType.WINFINITY = 'LIVE';
+		
+		PageConfig.platformMainGameType.WM = 'LIVE';
+		
+		PageConfig.platformMainGameType.WMSLOT = 'SLOT';
+		
+		PageConfig.platformMainGameType.WOS = 'SPORTS';
+		
+		PageConfig.platformMainGameType.YB = 'SLOT';
+		
+		PageConfig.platformMainGameType.YGG = 'SLOT';
+		
+		PageConfig.platformMainGameType.YL = 'FH';
+		
+		PageConfig.platformMainGameType.CARD365 = 'RNGTABLE';
+		
+		PageConfig.isShowRace = false;
+		PageConfig.getEventInfoUrl = '/homePage/player/getSv388EventInfo';
+		PageConfig.isShowTNCAfterAnnounce = 'false';
+		PageConfig.logoImageUrl = '/service/image/cache?type=LOGO&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1669957046570';
+
+		PageConfig.popupFunctions = new Map();
+		PageConfig.popupFunctions.set('RGP', {
+			url: '/page/common/RGP/responsibleGamingPolicySetting.jsp',
+			frameId: 'modal-RGP',
+		});
+		PageConfig.popupFunctions.set('ContactUs', {
+			url: 'https://img.bdimg.xyz/html/CONTACTUS/MWCASH/CONTACTUS.html?v=202509011555',
+			frameId: 'modal-CONTACTUS',
+		});
+		PageConfig.popupFunctions.set('FAQ', {
+			url: 'https://img.bdimg.xyz/html/FAQ/MWCASH/html/FAQ.html?v=202509011555',
+			frameId: 'modal-FAQ',
+		});
+		PageConfig.popupFunctions.set('Terms', {
+			url: '/page/common/terms/termsAndConditions.jsp',
+			frameId: 'modal-TNC',
+		});
+		PageConfig.popupFunctions.set('PromoTerms', {
+			url: '/page/common/promoTermsAndConditions.jsp',
+			frameId: 'modal-PROMOTNC',
+		});
+		PageConfig.popupFunctions.set('21PLUS', {
+			url: '/page/common/21+ResponsibleGamingSetting.jsp',
+			frameId: 'modal-21',
+		});
+		PageConfig.queryCasinoTables = '/auth/player/queryLoginCasinoTables';
+		PageConfig.casinoTableDisplayInOrder =[];
+		
+		PageConfig.casinoTableDisplayInOrder.push("BACCARAT");
+		
+		PageConfig.casinoTableDisplayInOrder.push("BLACKJACK");
+		
+		PageConfig.casinoTableDisplayInOrder.push("DRAGONTIGER");
+		
+		PageConfig.casinoTableDisplayInOrder.push("SICBO");
+		
+		PageConfig.casinoTableDisplayInOrder.push("SEDIE");
+		
+		PageConfig.casinoTableDisplayInOrder.push("FANTAN");
+		
+		PageConfig.casinoTableDisplayInOrder.push("ROULETTE");
+		
+		PageConfig.casinoTableDisplayInOrder.push("POKER");
+		
+		PageConfig.casinoTableDisplayInOrder.push("FIRSTPERSON");
+		
+		PageConfig.casinoTableDisplayInOrder.push("MAHJONG");
+		
+		PageConfig.casinoTableDisplayInOrder.push("NUMBER");
+		
+		PageConfig.casinoTableDisplayInOrder.push("MONEYWHEEL");
+		
+		PageConfig.casinoTableDisplayInOrder.push("SPECIAL");
+		
+	</script>
+	
+	
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+	<head>
+		
+		<script type="text/javascript" src="/js/common/3rdparty/decimal.min.js?v=202509011555"></script>
+		
+		<script type="text/javascript" src="/js/common/3rdparty/jquery.rotate.min.js?v=202509011555"></script>
+		<script type="text/javascript" src="/js/common/3rdparty/anime.min.js?v=202509011555"></script>
+		<script type="text/javaScript" src="/js/common/3rdparty/jquery.animateNumber.min.js?v=202509011555"></script>
+		<script type="text/javascript" src="/js/common/alertHandler.js?v=202509011555"></script>
+		<script type="text/javascript" src="/js/login/player/bonusEvent.js?v=202509011555"></script>
+		<script type="text/javascript" src="/js/login/player/bonusEventPresentHandler.js?v=202509011555"></script>
+		<script type="text/javascript" src="/js/player/gameHall/template/bonusTemplates.js?v=202509011555"></script>
+		<script language="javascript" type="text/javascript">
+
+		PageConfig.queryBonusEvent = '/service/player/bonusEvent/getBonusEvent';
+		PageConfig.takeBonusTicket = '/service/player/bonusEvent/takeBonusTicket';
+		PageConfig.getRedeemedBonusTicket = '/service/player/bonusEvent/getRedeemedBonusTicket';
+		PageConfig.getBonusEventRealTimeInfo = '/service/player/bonusEvent/getBonusEventRealTimeInfo';
+		PageConfig.getBonusTicketCount = '/service/player/bonusEvent/getBonusTicketCount';
+		PageConfig.challengeBonusTicket = '/service/player/bonusEvent/challengeBonusTicket';
+		PageConfig.getBonusLatestRedeemedTicket = '/service/player/bonusEvent/getBonusLatestRedeemedTicket';
+		PageConfig.vipStoreUrl = '/page/player/vipStore.jsp';
+
+		PageConfig.downloadAppUrl = '/page/login/downloadBrandApp.jsp';
+		PageConfig.isIOS = false;
+		PageConfig.isAndroid = false;
+		PageConfig.marioSlotChanceIndex = parseInt('');
+		PageConfig.imagePrefix = 'https://img.bdimg.xyz';
+		PageConfig.ticketStatus = {"FREE_SPIN":6,"FAIL_CHALLENGE":4,"ACCEPT_CHALLENGE":3,"WAITING":1,"INITIAL":0,"TAKEN":2,"REDEEMED":9,"REPLACED":7};
+		PageConfig.entryType = {"sticker":"sticker","banner":"banner"};
+		PageConfig.hasBonusEvent = true;
+		PageConfig.needProcessAutoRedeemTickets = false;
+		PageConfig.canShowGameTypeList = ["LIVE","SPORTS","FH","SLOT","ARCADE","RNGTABLE"];
+		PageConfig.initialStatusCode = 0;
+		PageConfig.TURNOVER_REQUIRED = 'TURNOVER_REQUIRED';
+		PageConfig.BET_TIMES = 'BET_COUNT';
+		PageConfig.CHECK_IN = 'CHECK_IN';
+		PageConfig.DEPOSIT_AMOUNT = 'DEPOSIT_AMOUNT';
+		PageConfig.DEPOSIT_COUNT = 'DEPOSIT_COUNT';
+		
+		PageConfig.eggImgFolder = 'https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/';
+		PageConfig.rebateBonusIdArr = [];
+		PageConfig.rebatePlatformSort = 'JILI,FACHAI,JDB,POCKET';
+		PageConfig.chosenCurrency = 'PHP';
+		PageConfig.rebateBonusEntityArr = [];
+		PageConfig.rebateBSRebateNowImg = 'https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/REBATE/rebate-bs.webp';
+		PageConfig.rebateBSComingSoonImg = 'https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/REBATE/rebate-bs-coming.webp';
+		PageConfig.showEntryGameType = [];
+		
+		PageConfig.showEntryGameType.push('LIVEARENA');
+		
+		PageConfig.showEntryGameType.push('LIVE');
+		
+		PageConfig.showEntryGameType.push('SPORTS');
+		
+		PageConfig.showEntryGameType.push('LOTTERY');
+		
+	</script>
+	</head>
+	<div class="modal-box modal-REBATE hide" id="Rebate-POP">
+		<div class="modal-mask"></div>
+		<div class="modal-main">
+			<div class="modal-top">
+				<div class="modal-title">
+					<span class="txt-extra">EXTRA</span>
+					<span>+</span>
+					<span class="txt-extra-info" id="rebateRatio"></span>
+					<span>%</span>
+				</div>
+				<a href="javascript:void(0);" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#Rebate-POP')">
+					<i class="icon-close"></i>
+				</a>
+			</div>
+			<div class="modal-layout">
+				<div class="section-box section-REBATE" id="rebateSection">
+				</div>
+			</div>
+			<div class="modal-footer">
+				<span class="REBATE-date" id="rebateDate"></span>
+			</div>
+		</div>
+	</div>
+	<div class="win-egg egg-item" id="eggWinArea" style="display: none;">
+		<div class="egg" id="eggWinAreaWrapper">
+			<img class="up" id="eggUpImg" src="" alt="">
+			<img class="down" id="eggDownImg" src="" alt="">
+		</div>
+
+	</div>
+	<div class="win-box box-item" id="boxWinArea" style="display: none;">
+		<div class="box">
+			<img id="boxImg" src="" alt="">
+			<div class="box-clip">
+			</div>
+		</div>
+	</div>
+	<div id="toastDiv" class="position-fixed win-toasts">
+        <div id="toastAlert" class="toast fade hide" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="2500">
+			<div class="toast-header brand-logo">
+				<img id="toastPlatformImg" src="">
+				×
+				<img src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MPS-logo.webp">
+			</div>
+			<div class="toast-body">
+				<div id="toastMessage"></div>
+
+				<span class="txt-info">Redeemed</span>
+				<span class="txt-ticket">
+                    <i class="icon-ticket"></i>
+                    ×
+                    <span id="toastTicketCounts"></span>
+                </span>
+			</div>
+        </div>
+    </div>
+	
+	<div class="function-alert" id="fancyAlert" data-time="0" onclick="BonusEventHandler.closeDelayFancyAlert(1500)">
+		<div class="txt">
+			<span id="fancyAlertMsg"></span>
+		</div>
+		<img id="goldBgImg" class="slot-s" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/bonus-win-gold.webp" alt=""/>
+		<img id="lightBgImg" class="toast-bg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/toast-bg.webp" alt=""/>
+	</div>
+	<div class="expensiveEgg-info" id="eggConfirm" style="display:none">
+		<p id="eggMsg">
+		</p>
+		<div class="btn-group">
+			<a href="javascript:void(0)" onclick="$j('#eggConfirm').removeClass('show')" class="no">No</a>
+			<a href="javascript:void(0)" id="eggConfirmYesBtn" class="yes">Yes</a>
+
+
+		</div>
+	</div>
+	
+	<!-- 機會alter -->
+	<div id="chanceGameAlert" class="function-alert ChanceGame win-chance" onclick="BonusEventHandler.closeMiniGameResult(this)">
+	    <div class="cash" id="miniGameCash">
+	        <div class="cashAmount">
+	            <span>₱</span>
+	            <div id="minSlotCashAmount">0</div>
+	        </div>
+	        <div class="slotCash" id="miniSlotCash">
+	            <span>₱</span>
+	            <div class="cashNum" id="minSlotCashNum">9999</div>
+	            X
+	            <div class="cashBonus" id="minSlotCashBonus">10000</div>
+	        </div>
+			<img class="slot-s" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/CHANCEGAME/slot-s.webp" alt=""/>
+			<img class="toast-bg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/toast-bg.webp" alt=""/>
+			<img class="bonus-win-gold" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/bonus-win-gold.webp" alt=""/>
+	    </div>
+    </div>
+
+
+	<div id="bonusEventTemplate" style="display:none">
+		<div id="rebatePageTemplate" class="REBATE-box">
+			<span class="countdown-txt" id="comingSoonTxt" style="display: none">Coming Soon</span>
+			<div class="section-tit">
+				<img id="platformImg" class="" src="">
+				<div class="txt-REBATE" id="infoHtml">
+				</div>
+				<div class="txt-info REBATE-info box-body">
+					<a class="btn-tooltip" href="javascript:void(0);">
+						<i class="icon-alert-circle"></i>
+						<span id="hintHtml">
+
+						</span>
+					</a>
+				</div>
+			</div>
+			<div class="section-time" id="activeHoursPeriodDiv" style="display: none">
+			</div>
+			<div class="section-ul">
+				<ul class="ul-gameList" id="rebateGameWrapper">
+				</ul>
+			</div>
+		</div>
+		<li id="bonusTicketTemplate">
+			<div class="div-tb list-item">
+				<div class="td ct list-number" id="ticketRowId">
+				</div>
+				<div class="td">
+					<div class="txt-ticketID" id="bonusTxId"></div>
+					<span class="txt-date" id="ticketUpdateTime"></span>
+				</div>
+
+     <div class="td rt" style="display:none" id="txnBonusDiv">
+		 <div class="freeSpinTag POPULAR" style="display:none" id="freeSpinBox" isNotShowMHB="true"
+			  onclick="GameHallHandler.openLoginPopup(this)">
+			 <img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/FREESPIN/freeSpinTag_popular.webp" alt="freeSpinTag">
+			 <div class="txt-balance  PHP" id="freeSpinAmt"></div>
+		 </div>
+        <span class="txt-bonus">
+            <small id="multiplication"></small>
+            <sup class="PHP"></sup>
+            <span id="ticketBonusAmt"></span>
+        </span>
+     </div>
+
+
+
+
+
+
+
+
+
+			</div>
+			<div class="div-tb " id="anotherBonusDesc">
+			</div>
+		</li>
+		<div class="td" id="challengingHint">
+			<div class="challenge-box" >
+				<div class="tag-challenge is-yet-achieved">
+					<b><span id="bonusMultiplierText"></span></b> Challenge
+					<div class="txt-clock">
+						<i class="icon-clock"></i> <span id="challengeCountDown"></span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="td" id="challengeSuccessHint">
+			<div class="challenge-box" >
+				<div class="tag-challenge is-pass">
+					<b><span id="bonusMultiplierText"></span></b> Challenge
+				</div>
+			</div>
+		</div>
+		<div class="td" id="challengeFailHint">
+			<div class="challenge-box" >
+				<div class="tag-challenge is-not-passed">
+					<b><span id="bonusMultiplierText"></span></b> Challenge
+				</div>
+			</div>
+		</div>
+		<div class="td" id="badgeBox">
+			<div class="tournament-badge-box" >
+				<div class="badge" id="badgeType">
+				<span>-1</span>
+				</div>
+			</div>
+		</div>
+
+		<li id="bonusEventGameTemplate" class="game item challenge-record-item" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="game-feature">
+				<span class="show-jackpot"></span>
+			</div>
+			<!--checked unchecked-->
+			<a href="javascript:void(0)">
+				<img id="gameImg" class="game-icon" src="">
+			</a>
+			<a class="btn-play" href="javascript:void(0);"/>
+		</li>
+		<li id="bonusEventRebateGameTemplate" class="" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box" id="gameTagArea">
+				<img class="game-icon" id="gameImg" src="">
+			</div>
+			<div class="ul-gameIcon-txt">
+				<p id="gameName" class="txt-gameName"></p>
+			</div>
+		</li>
+		
+		<li id="bonusEventRecordsGameTemplate" class="game" onclick="GameHallHandler.openLoginPopup(this)">
+		    <div class="game-feature"></div>
+		    <img id="gameImg" src="">
+		    <span id="ic_span"></span>
+		    <div id="gameCover" class="cover">
+		        <a class="info" href="javascript:void(0)">icon-info</a>
+		        <a class="play-bt" href="javascript:void(0)">Play Now</a>
+		        <span class="ratio"></span>
+		    </div>
+		    <p id="gameNameP" class="game_name"></p>
+		</li>
+
+		<div class="fix-sticker img-upload event-default" id="bonusEventStickerTemplate" onclick="BonusEventHandler.toggleBonusEvent(this)">
+			<div class="show-instant"></div>
+			<div class="show-bonus-event">
+				<div class="txt" id="timeStickerWrapper">::</div>
+			</div>
+			<div class="txt-bonus">
+				<small>TOTAL BONUS</small>
+				<sup class="PHP"></sup>
+				<b id="stickerTotalBonus"></b>
+			</div>
+		</div>
+		
+		<div class="fix-sticker section-REBATE img-upload event-default num-1 stickerSliding" id="rebateStickerTemplate" onclick="BonusEventHandler.toggleBonusEvent(this)">
+			<div class="show-bonus-rebate">
+				<small id="stickerRebateRatio"></small>
+			</div>
+			<div class="show-bonus-event">
+				<span class="countdown-txt">Coming Soon</span>
+				<span class="countdown-time" id="timeStickerWrapper"></span>
+			</div>
+			<div class="show-bonus-txt">
+				<span>Rebate NOW!</span>
+			</div>
+			<div class="show-platform" id="comingSoonPlatform">
+			</div>
+		</div>
+		
+		<div id="bonusEventSignupTemplate" class="signUp-bonus-btn"  onclick="BonusEventHandler.toggleBonusEvent(this)">
+	        <div class="bonus-box">
+				<img class="box" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/SIGNUP/SIGNUP-default.webp" alt=""/>
+			</div>
+	        <div class="btn">
+	            <a class="btn-bonus">
+	            	<div class="txt-freebonus">Free Bonus</div>
+	            	<div class="date" id="dateStickerWrapper"></div>
+            	</a>
+	        </div>
+  		</div>
+		<li id="BSDailyMissionTemplate" class="menu-item li-checkIn">
+			<img id="dailyMissionTemplateImg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/checkInBtn-BS.webp" alt="calendar">
+			<span id="dailyMissionDot" class="dot"></span>
+			<span>Daily Check In</span>
+		</li>
+        <button id="bonusEventDailyMissionTemplate" class="checkInBtn">
+            
+				<img id="dailyMissionTemplateImg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/checkInBtn-POPULAR.webp" alt="calendar">
+			
+            <span id="dailyMissionDot" class="dot"></span>
+        </button>
+		<span id="treasureBonusEventTag" class="show-bonus-event TREASURE_PICK"></span>
+        <span id="rouletteBonusEventTag" class="show-bonus-event ROULETTE"></span>
+		<span id="goldenEggBonusEventTag" class="show-bonus-event GOLDEN_EGG"></span>
+		<span id="goldenBoxBonusEventTag" class="show-bonus-event GOLDEN_BOX"></span>
+        <span id="raffleBonusEventTag" class="show-bonus-event RAFFLE"></span>
+        <span id="marioSlotBonusEventTag" class="show-bonus-event MARIOSLOT"></span>
+		<span id="autoRedeemBonusEventTag" class="show-bonus-event AUTO_REDEEM"></span>
+        <span id="signupBonusEventTag" class=""></span>
+        <span id="dailyMissionBonusEventTag" class=""></span>
+		<span id="rebateTag" class="REBATE-promoSticky">
+            <span id="tagRebateRatio"></span>
+        </span>
+		<div id="bonusEventPage" class="page-bonus-div img-upload no-tournament"><!--active-->
+			<input type="hidden" id="platform">
+			<input type="hidden" id="bonusMultiplier">
+			<input type="hidden" id="turnoverMultiplier">
+			<input type="hidden" id="multiplyExpireHours">
+			<input type="hidden" id="redeemDeadlineDate">
+			<input type="hidden" id="multiplyHtml">
+			<div class="page-bonus-header" id="bonusHeader">
+				<div class="header-lt">
+					<a id="backBtn" class="btn" href="javascript:void(0)" onclick="BonusEventHandler.toggleBonusEvent(this);">
+						<i class="icon-arrow-back-outline"></i>
+					</a>
+				</div>
+				<span class="brand-logo">
+					<img id="bonusHeaderImg">
+					<span>×</span>
+					<img src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MPS-logo.webp"/>
+				</span>
+				<div class="bonus-title">
+					<h3 id="totalBonusTitle" data-textshadow="TOTAL BONUS">TOTAL BONUS</h3>
+					<div id="headerBonusArea" class="txt-bonus">
+						<sup id="currency"></sup>
+						<b id="totalBonus"></b>
+					</div>
+					<p id="bonusEventTime" class="txt-date"></p>
+				</div>
+			</div>
+			<div class="page-bonus-body" >
+				<div class="bonus-result" id="bonusEventResultWrapper">
+					<div class="txt-ticket-all" id="ticketArea">
+						<i class="icon-ticket"></i>
+						x<span id="ticketCountSpan"></span>
+					</div>
+				</div>
+				<div class="bonus-group" id="rankReward" style="display: none">
+	                <div class="tournament-bonus-group">
+	                    <div class="tournament-badge-box" id="rewardType">
+						
+							<a class="daily" id="dailyReward" data-rewardtype="daily" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">
+								<i class="badge daily"></i>
+								<img src="https://img.bdimg.xyz/theme/images/src-common/TOURNAMENT-img/DAILY-badge.png">
+								<span class="num" id="dailyRewardCnt">0</span>
+							</a>
+						
+							<a class="weekly" id="weeklyReward" data-rewardtype="weekly" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">
+								<i class="badge weekly"></i>
+								<img src="https://img.bdimg.xyz/theme/images/src-common/TOURNAMENT-img/WEEKLY-badge.png">
+								<span class="num" id="weeklyRewardCnt">0</span>
+							</a>
+						
+	                    </div>
+	                </div>
+	                <div class="slot-box" id="rankRewardSlot">
+	                    <div id="stage" class="tournament-slot">
+							<img class="select" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/CHANCEGAME/tournament/slot-light.webp"/>
+							<img class="tournament-move" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/rocket.webp"/>
+							<div id="rotate" class="slotNum">
+								<div id="ring1" class="ring"></div>
+								<img class="slot-bg-blue" alt="" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/tournament/bonus-green-bg.webp"/>
+								<img class="slot-box" alt="" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/tournament/slot-box.webp"/>
+							</div>
+							<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/tournament/slot-bottom.webp" alt=""/>
+							<img class="select" alt=""
+								 src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/tournament/slot-light.webp"/>
+	                    </div>
+	                    <div class="bonus-info">
+	                        <span></span>
+	                    </div>
+	                </div>
+					<div class="tournament-animate">
+                        <div class="tournament-object" id="tournamentObject"></div>
+                    </div>
+					<img class="tournament-table"
+						 src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/tournament/tournament-table.webp"
+						 alt="">
+	            </div>
+				<div class="bonus-time">
+
+					<div class="challenge-box" id="challengeDesc" style="display: none">
+						<div class="tag-challenge">
+							Challenge
+						</div>
+						<div class="challenge-box-body" id="challengeCarouselWrapper">
+							<ul class="event-game-list" id="challengeGameWrapper"></ul>
+						</div>
+					</div>
+
+					<div class="main-event-box">
+						<div class="box-header">
+							<div class="txt" id="timePageWrapper">
+								<span></span>
+							</div>
+							<a class="btn-tooltip" href="javascript:void(0);">
+								<i class="icon-alert-circle"></i>
+								<span id="hintHtml"></span>
+							</a>
+						</div>
+						<div class="txt-info box-body">
+							<span id="bonusTurnoverDes"  class="txt-info-inner">
+							</span>
+							<a id="bonusDetailBtn" class="btn-detail" href="javascript:void(0);"
+							   onclick="GameHallHandler.openLoginPopup(this)">
+								<i class="icon-detail"></i>
+							</a>
+
+							<ul class="event-game-list" id="bonusEventGameWrapper"></ul>
+						</div>
+					</div>
+				</div>
+				<div class="info-box">
+					<div class="ticket-box" id="footerHtml"></div>
+				</div>
+			</div>
+		</div>
+
+		<!-- GOLDEN EGG-->
+		<div id="goldenEggPage" class="page-bonus-div img-upload no-tournament"><!--active-->
+			<input type="hidden" id="platform">
+			<input type="hidden" id="bonusMultiplier">
+			<input type="hidden" id="turnoverMultiplier">
+			<input type="hidden" id="multiplyExpireHours">
+			<input type="hidden" id="redeemDeadlineDate">
+			<input type="hidden" id="multiplyHtml">
+			<div class="page-bonus-header" id="bonusHeader">
+				<div class="header-lt">
+					<a id="backBtn" class="btn" href="javascript:void(0)" onclick="BonusEventHandler.toggleBonusEvent(this);">
+						<i class="icon-arrow-back-outline"></i>
+					</a>
+				</div>
+				<span class="brand-logo">
+					<img id="bonusHeaderImg">
+					<span>×</span>
+					<img src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MPS-logo.webp"/>
+				</span>
+				<div class="bonus-title">
+					<h3 id="totalBonusTitle" data-textshadow="TOTAL BONUS">TOTAL BONUS</h3>
+					<div id="headerBonusArea" class="txt-bonus">
+						<sup id="currency"></sup>
+						<b id="totalBonus"></b>
+					</div>
+					<p id="bonusEventTime" class="txt-date"></p>
+				</div>
+			</div>
+			<div class="page-bonus-body" >
+				<div class="bonus-result" id="bonusEventResultWrapper">
+
+				</div>
+				<div class="ticket-group">
+
+					<div class="txt-ticket-all" id="goldenEggTicket">
+						<img src="" alt="" class="ticket" id="ticketIcon">
+						<p>Total:
+							<span id="ticketCountSpan">0</span>
+						</p>
+					</div>
+					<div class="bonus-group" id="bonusGroup" style="display: none">
+						<div class="tournament-bonus-group"  id="rankReward"  style="display: none">
+							<div class="tournament-badge-box" id="rewardType">
+							
+								<a class="daily" id="dailyReward" data-rewardtype="daily" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">
+									<img src="https://img.bdimg.xyz/theme/images/src-common/TOURNAMENT-img/DAILY-badge.png">
+									<span class="num" id="dailyRewardCnt">0</span>
+								</a>
+							
+								<a class="weekly" id="weeklyReward" data-rewardtype="weekly" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">
+									<img src="https://img.bdimg.xyz/theme/images/src-common/TOURNAMENT-img/WEEKLY-badge.png">
+									<span class="num" id="weeklyRewardCnt">0</span>
+								</a>
+							
+							</div>
+						</div>
+
+						<div class="slot-box" id="rankRewardSlot" style="display: none">
+							<div id="stage" class="tournament-slot">
+								<div id="rotate" class="slotNum">
+								</div>
+								<img class="slot-object" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/GOLDENEGG/tournament-slot.webp" alt=""/>
+							</div>
+							<div class="bonus-info">
+								<span></span>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="bonus-time">
+
+					<div class="challenge-box" id="challengeDesc" style="display: none">
+						<div class="tag-challenge">
+							Challenge
+						</div>
+						<div class="challenge-box-body" id="challengeCarouselWrapper">
+							<ul class="event-game-list" id="challengeGameWrapper"></ul>
+						</div>
+					</div>
+
+					<div class="main-event-box">
+						<div class="box-header">
+							<div class="txt" id="timePageWrapper">
+								<span></span>
+							</div>
+							<a class="btn-tooltip" href="javascript:void(0);">
+								<i class="icon-alert-circle"></i>
+								<span id="hintHtml"></span>
+							</a>
+						</div>
+						<div class="txt-info box-body">
+							<span id="bonusTurnoverDes"  class="txt-info-inner">
+							</span>
+							<a id="bonusDetailBtn" class="btn-detail" href="javascript:void(0);"
+							   onclick="GameHallHandler.openLoginPopup(this)">
+								<i class="icon-detail"></i>
+							</a>
+
+							<ul class="event-game-list" id="bonusEventGameWrapper"></ul>
+						</div>
+					</div>
+				</div>
+				<div class="info-box">
+					<div class="ticket-box" id="footerHtml"></div>
+				</div>
+			</div>
+		</div>
+
+		
+		<!-- FOR SIGNUP  -->
+		<div id="bonusSignupEventPage" class="page-bonus-div img-upload no-tournament"><!--active-->
+			<input type="hidden" id="platform">
+			<input type="hidden" id="bonusMultiplier">
+			<input type="hidden" id="turnoverMultiplier">
+			<input type="hidden" id="multiplyExpireHours">
+			<input type="hidden" id="redeemDeadlineDate">
+			<input type="hidden" id="multiplyHtml">
+			<div class="page-bonus-header">
+				<div id="backBtn" class="dismiss" href="javascript:void(0)" onclick="BonusEventHandler.toggleBonusEvent(this);">
+					<span class="icon-close"></span>
+				</div>
+			</div>
+			<div class="page-bonus-body" >
+				<div class="bonus-result">
+					<div class="bonus-result-txt" id="bonusEventResultWrapper">
+	                   	<div class="welcome">
+	                    	Welcome to 
+	                    	<span class="brand-logo">
+	                   			<img src="/service/image/cache?type=LOGO&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1669957046570" alt="">
+	                   		</span>
+	                 	</div>
+	                    <div class="txt-date" id="bonusEventTime"></div>
+						<div id="signupBox" class="result-box default">
+	                        <div class="txt-number" id="signupAward" style="display:none">
+	                            <sup id="currency" class="₱"></sup>
+	                            <b id="totalBonus"></b>
+	                        </div>
+
+
+							<div class="freeSpinTag POPULAR"  id="signupFreeSpinAward" style="display: none;">
+								<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/FREESPIN/freeSpinTag_popular.webp" alt="freeSpinTag">
+								<div class="txt-balance PHP" id="totalFreeSpin"></div>
+							</div>
+
+	                        <a href="javascript:void(0);" class="bonus-img">
+								<img id="defaultBox" class="box" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/SIGNUP/SIGNUP-default.webp" alt="">
+								<img id="winBox" style="display:none" class="box" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/SIGNUP/SIGNUP-open.webp" alt="">
+							</a>
+	                    </div>
+						<div class="bonus-result-btn">
+	                        <div class="bonus-times">
+	                            <span class="icon-gift">
+	                            	<span class="icon-close" id="ticketCountSpan"></span>
+	                            </span>
+	                        </div>
+                    	</div>
+                    	<div class="bonus-time">
+	                        <div class="main-event-box">
+	                            <div class="txt-info box-body">
+	                                <a id="bonusDetailBtn" class="btn-detail" href="javascript:void(0);" 
+										onclick="GameHallHandler.openLoginPopup(this)">
+	                                    <i class="icon-detail"></i>
+                                	</a>
+                            	</div>
+                        	</div>
+                    	</div>
+						<div class="info-box">
+							<div class="ticket-box" id="footerHtml">
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="bonus-time">
+					<div class="challenge-box" id="challengeDesc" style="display: none">
+						<div class="tag-challenge">
+							Challenge
+						</div>
+						<div class="challenge-box-body" id="challengeCarouselWrapper">
+							<ul class="event-game-list" id="challengeGameWrapper"></ul>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+		<!-- FOR DAILY MISSION V2-->
+		<div class="page-bonus-div dailyCheckIn bonusPoints" id="bonusDailyMissionEventPage" presentType="DAILY_MISSION">
+
+			<!--free spin 抽屜-->
+			
+
+			<!--遮罩-->
+			<div class="dailyCheckIn-backdrop" id="dailyBackdrop"></div>
+
+			<!--Header-->
+			<div class="page-bonus-header">
+				<div class="header-lt">
+					<a class="btn" id="backBtn" href="javascript:void(0)" onclick="BonusEventHandler.toggleBonusEvent(this);">
+						<i class="icon-arrow-back-outline"></i>
+					</a>
+				</div>
+				<p class="txt-title">DAILY MISSION</p>
+			</div>
+
+			<!--body-->
+			<div class="page-bonus-body moreBox" id="dailyMissionArea">
+			</div>
+
+			<!-- 存放daily_mission 所有template -->
+			<template id="cumulativeBoxTemplate">
+				<li class="undone" id="cumulativeBox">
+					<div class="progressBox">
+						<span class="progress"></span>
+						<span class="days-completed" id="completedDays"></span>
+					</div>
+					<div class="pointBox" id="pointBox">
+						<div class="treasure undone" id="treasureDiv">
+							<img class="img-treasure" id="treasureImg" src="" alt="img-treasure">
+							<img class="img-light" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/dailyCheckIn-light.webp" alt="img-light">
+							<a class="btn-get" id="getBotton" href="javascript:void(0);">Get</a>
+							<div class="reward" id="rewardArea">
+
+							</div>
+						</div>
+						<span class="point"></span>
+						<span class="days-target" id="targetDays"></span>
+					</div>
+				</li>
+			</template>
+			<template id="moneyRewardTemplate">
+				<div class="money-box">
+					<img class="img-goldCoins" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/dailyCheckIn-goldCoins_star.webp" alt="img-goldCoins">
+					<div class="txt-amount">
+						<i class="icon-add"></i>
+						<span class="txt-bonus PHP" id="rewardBalance"></span>
+					</div>
+				</div>
+			</template>
+			<template id="pointRewardTemplate">
+				<div class="bonusPoints-box">
+					<img class="img-bonusPoints" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/VIPPOINTS/img-vipPoints.webp" alt="img-vipPoints">
+					<span id="rewardPoint"></span>
+				</div>
+			</template>
+			<template id="freeSpinRewardTemplate">
+				<div class="freeSpinTag " style="" id="freeSpinRewardDiv">
+					<img id="freeSpinRewardImg" src="" alt="freeSpinTag">
+					<div class="txt-balance PHP"  id="rewardFreeSpin">5</div>
+				</div>
+			</template>
+			<template id="calendarItemTemplate">
+				<li class="future undone">
+					<div class="calendar">
+						<p class="calendar-txt day">Day</p>
+						<p class="calendar-num"></p>
+						<i class="icon-checked"></i>
+					</div>
+					<div id="calendarReward" class="reward-alert">
+					</div>
+				</li>
+			</template>
+
+			<template id="dailyMissionTemplate">
+				<div class="task-item" id="dailyMissionContent" style="display:none">
+					<ul id="missionList" class="detail">
+					</ul>
+					<div id="treasureDiv" class="treasure">
+						<img class="img-treasure" id="treasureImg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/dailyCheckIn-treasure.webp" alt="" />
+						<img class="img-light" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/dailyCheckIn-light.webp" alt="" />
+						<a class="btn-get" href="javascript:void(0);" id="rewardGet">Get</a>
+						<div class="reward" id="taskReward">
+						</div>
+					</div>
+				</div>
+			</template>
+			<template id="missionTemplate">
+				<li class="">
+					<span class="task-txt" id="missionDesc"></span>
+					<span class="task-progress">
+				            (
+				            <span id="currentValue">0</span>
+				            /
+				            <span id="targetValue">0</span>
+				            )
+				        </span>
+					<a class="btn-gameList" href="javascript:void(0);" style="display:none" id="requiredGameListButton">
+						Play
+					</a>
+					<a class="btn-gameList dispatchDepositClass" href="javascript:void(0)"
+						style="display:none"
+						id="bankingDepositDispatchButton"
+						onclick="BonusEventHandler.openBank(this)"
+					>
+						Load
+					</a>
+				</li>
+			</template>
+			<template id="moneyBoxTemplate">
+				<div class="money-box">
+					<img class="img-goldCoins" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/DAILYCHECKIN/dailyCheckIn-goldCoins_star.webp" alt="" />
+					<div class="txt-amount">
+						<i class="icon-add"></i>
+						<span id="bonusAmt" class="txt-bonus PHP"></span>
+					</div>
+				</div>
+			</template>
+			<template id="pointBoxTemplate">
+				<div class="bonusPoints-box">
+					<img class="img-bonusPoints" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/VIPPOINTS/img-vipPoints.webp" alt="">
+					<span id="pointAmt"></span>
+				</div>
+			</template>
+			<template id="freespinsBoxTemplate">
+				<div class="freeSpinTag" id="freeSpinBox">
+				</div>
+			</template>
+			<template id="requiredGameListTemplate">
+				<div id="requiredGameList">
+					<div id="modalGamelistDailyMission" class="dailyCheckIn modal-box modal-gamelist hide">
+						<div class="modal-mask"></div>
+						<div class="modal-main">
+							<div class="modal-top">
+								<p>Daily Mission Game List</p>
+								<button type="button" class="close" aria-label="Close">
+									<i class="icon-close"></i>
+								</button>
+							</div>
+							<div class="modal-layout">
+								<div class="page-wrapper pop-gamelist">
+									<div class="page-body">
+										<ul id="dailyMissionPopUl" class="section-ul game-list-ul ul-gameList" isdone="true">
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</template>
+			<template id="dailyMissionInfoTemplate">
+				<div id="infoBox" class="dailyCheckIn modal-box modal-info-box hide">
+					<div class="modal-mask"></div>
+					<div class="modal-main">
+						<div class="modal-top">
+							<img class="img-platform" id="platformImg" alt="platform logo" />
+							<button type="button" class="close" aria-label="Close">
+								<i class="icon icon-close"></i>
+							</button>
+						</div>
+						<div class="modal-layout">
+							<div class="ticket-box">
+								<ul class="list-dot" id="infoText">
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</template>
+		</div>
+
+		<div id="treasurePickPresentTemplate" class="bonus-multi-btn">
+
+		</div>
+		<a id="boxTemplate" class="bonus-btn " href="javascript:void(0);">
+			<span class="txt-number"  id="ticketAmtWrapper"></span>
+
+			<div class="freeSpinTag " id="freeSpinBoxResult">
+
+				<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/FREESPIN/freeSpinTag_popular.webp" alt="">
+				<div class="txt-balance PHP" id="txtBalance"></div>
+
+			</div>
+			<img class="bonus-question" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/bonus-question.webp">
+			<img class="treasure-box-open" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/treasure-box-open.webp">
+			<img class="treasure-box-big" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/treasure-box-big.webp">
+			<img class="bonus-win-gold" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/TREASURE/bonus-win-gold.webp">
+		</a>
+
+
+		<div class="Roulette-box" id="roulettePresentTemplate">
+			<img class="tournament-top" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/tournament-top.webp">
+			<!-- END Congratulations -->
+			<div class="bonus-roulette-click" id="rouletteButton" onclick="GameHallHandler.openLoginPopup(this)">
+				<div class="bonus-roulette-hand">
+					<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/roulette-hand.webp" alt="pointer">
+				</div>
+				<div class="bonus-roulette-pointer">
+					<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/roulette-pointer.webp" alt="pointer">
+				</div>
+			</div>
+			<img class="tournament-leave" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/tournament/tournament-leave.webp">
+			<div class="bonus-roulette-rotate " id="rouletteWrapper"><!--num-X bonus-roulette-rotate-->
+			</div>
+
+		</div>
+		<span id="rouletteRow" class="txt-bonus"></span>
+
+		<div id="rafflePickPresentTemplate" class="bonus-multi-btn">
+			<img class="raffle-table" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/raffle-table.webp">
+        </div>
+
+        <a id="raffleBoxTemplate" class="bonus-btn " href="javascript:void(0);">
+			<img class="bonus-question" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-question.webp"/>
+			<img class="bonus-take" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-take.webp"/>
+			<img class="hole" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/hole.webp"/>
+			<img class="bonus-win-gold" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-win-gold.webp"/>
+        </a>
+
+        <a id="raffleMultiBoxTemplate" class="bonus-btn " href="javascript:void(0);">
+            <span class="txt-number"></span>
+			<img class="bonus-question-multi" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-question.webp"/>
+			<img class="bonus-take" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-take.webp"/>
+			<img class="hole" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/hole.webp"/>
+			<img class="bonus-win-gold" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/RAFFLE/bonus-win-gold.webp"/>
+        </a>
+
+        <a id="raffleMultiRefreshBtnTemplate" class="btn-refresh">
+        </a>
+
+        <div id="raffleBonusTemplate" class="raffle-bonus">
+
+        </div>
+        <div id="raffleBtnTemplate" class="raffle-btn" href="javascript:void(0);">
+            <span class="txt-number"></span>
+        </div>
+        
+        <!-- 小瑪莉 -->
+        <div id="marioSlotPresentTemplate" class="bonus-multi-btn">
+			<img class="stone-box-bg" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/MARIO/stone-box-bg.webp" alt=""/>
+        </div>
+        <div id="marioSlotTemplate" >
+        	<img class="award-role" src="" alt=""/>
+
+        	<sapn class="txt-number"></sapn>
+        </div>
+		<button type="button" id="roll-button">
+			<img class="bonus-title" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/MARIO/roll-btn.webp" alt=""/>
+            Play
+            <div class="txt-ticket-all">
+                <i class="icon-ticket"></i>
+                x<span id="ticketCountSpan">0</span>
+            </div>
+        </button>
+        
+        <div id="miniSlotTemplateStage" class="perspective-on SlotBonusGame ">
+			<img class="bonus-title" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/CHANCEGAME/bonus-title.webp" alt=""/>
+			<img class="roulette-slot-box.webp" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/roulette-slot-box.webp" alt=""/>
+			<div id="rotate" class="slotNum">
+				<div id="ring1" class="ring">
+				</div>
+			</div>
+    	</div>
+		
+		<div class="tt-box" id="rankRewardEffect">
+			<img class="tt-light" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/rocket.webp" alt=""/>
+			<img class="tournament-staff" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/ROULETTE/tournament/tournament-staff.webp" alt=""/>
+        	<span class="tt-light" id="rankRewardAnime"></span>
+        </div>
+        
+        <div id="signupPresentTemplate" class="result-box default">
+        </div>
+	</div>
+
+		<!--bonus-->
+		
+	<div id="divChallengeGameListTemplate" class="bonusEventChallengeGameInfo challenge-area" style="display:none;">
+		<div class="challenge-content">
+			<span class="txt-no">#1</span>
+			<!-- 挑戰票券到期時間 -->
+			<div class="ticket-top">
+				<div id="challengeCountDown" class="txt-clock"></div>
+			</div>
+			<!-- 內容（Bet, Get）、金額 -->
+			<div class="ticket-content">
+				<div class="txt-bonus PHP">
+					<b id="multipliedBonus" class="multipliedBonus"></b>
+				</div>
+			</div>
+			<div class="txt-rate-box">
+				<span>Bet</span>
+				<span id="remainderTurnover" class="txt-rate PHP"></span>
+				<span>to Collect</span>
+			</div>
+		</div>
+		<ul id="challengeRecordGames" class="ul-gameList"></ul>
+		<div id="challenge_ticket-id" class="ticket-id"></div>
+	</div>
+
+	<template id="bonusPointTemplate">
+		<div class="bonusPoints-entrance" id="shopBtn" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="bonusPoints-balance">
+		        <img class="img-bonusPoints" src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/VIPPOINTS/img-vipPoints.webp" alt="">
+		        <span id="point">$</span>
+	    	</div>
+		    <a class="bonusPoints-shopBtn" href="javascript:void(0)">
+		        <span>SHOP</span>
+		    </a>
+	    </div>
+	</template>
+
+<script>
+	I18N.setResource({
+		'gotChallenge':'<div class="content-img"><span>Congrats!</span></div><span class="content-txt">Play </span><span class="content-amount {0}"><b>{1}</b></span><br><span class="content-txt">on challenge games to claim </span><div class="txt-bonus {2}"><b>{3}</b></div>',
+		'challengeSuccess':'Challenge Success!',
+		'challengeFail':'Challenge Fail!',
+		'nextChallenge':'Next Challenge',
+		'winBonus':'Congratulations! You won',
+		'alertMsg':"Check the detail in lobby !",
+		'challengeGameList':'challenge games list',
+		'checkChallenge':'my challenge',
+		
+		'player.bonusEvent.missionType.depositAmount': 'Deposit amount',
+		
+		'player.bonusEvent.missionType.checkin': 'Check in',
+		
+		'player.bonusEvent.missionType.turnoverRequired': 'Bet amount',
+		
+		'player.bonusEvent.missionType.betCount': 'Bet Count',
+		
+		'player.bonusEvent.missionType.depositCount': 'Deposit times',
+		
+		'': '',
+		
+		'player.bonusEvent.missionType.appCheckin': 'Check in with APP',
+		'player.bonusEvent.text.totalBonus': 'TOTAL BONUS',
+		'player.bonusEvent.text.bonusEvent': "Bonus Event",
+		'totalBonus':'Total Bonus',
+		'totalFreeSpin':'Total FreeSpin',
+		'redeemed':'Redeemed',
+		'cumulativeDesc':'Complete daily tasks for {0} more days will earn a reward.',
+		'todayTask':'Today Task',
+		'dailyTask':'Daily Task',
+		'days':'Days',
+		'got':'Got',
+		'cumulativeMissionName':'Cumulative Mission',
+		'cumulativeInfo':'Complete all daily tasks will accumulate one day.'
+	});
+</script>
+
+</html>
+	
+
+	<script>
+		var $j = jQuery.noConflict();
+		$j(document).ready(function() {
+			// MenuHandler.init();
+			BridgeUtils.sendMessage(JSON.stringify({"sessionId":'E099D7A9B4ADDA46EA4F48DD2506C13E.cdweb05'}));	// for iOS bundleDeviceToken
+			BridgeUtils.sendMessage(JSON.stringify({"versionId":'appVersion'}));
+			BridgeUtils.sendMessage(JSON.stringify({"isShowHomeButton": "true"}));
+			BridgeUtils.sendMessage(JSON.stringify({'backUrl':'No String'}));
+			BridgeUtils.sendMessage(JSON.stringify({"lang": 'en'}));
+			BridgeUtils.sendMessage(JSON.stringify({"sessionKey": 'ab3c4aff-bdf0-4e34-b1cc-dde9eecaed1b'}));
+
+			LoginHandler.init();
+			GameHallHandler.init();
+			InboxUtils.getLoginAnnounce();
+
+			if(PageConfig.playerCurrency && PageConfig.jackpotPlatform) {
+				GameHallHandler.queryJackpotGames(PageConfig.playerCurrency,PageConfig.jackpotPlatform);
+				JackpotHandler.getJackpots(PageConfig.playerCurrency,PageConfig.jackpotPlatform);
+			}
+			document.querySelectorAll('.ul-gameList>li').forEach(function (gameLi) {
+				let game = {platform:gameLi.getAttribute('platform'),gameCode:gameLi.getAttribute('game_code')};
+				GameEleCache.put(game, gameLi);
+			});
+			if(PageConfig.hasBonusEvent) {
+				BonusEventHandler.init();
+			}
+
+			let gameMenuTabWrapper = $j("#gameMenuTabWrapper");
+			let tabs = gameMenuTabWrapper.find('li');
+			gameMenuTabWrapper.addClass('num-' + tabs.length);
+			//預設點第一個tab分類
+			$j('#gameMenuTabWrapper li:eq(0) a').click();
+
+			
+
+			$j('.promo-toogle-btn').on('click', function () {
+				$j('.game-list-promo').toggleClass('show-promo');
+			});
+
+			setTimeout(function(){
+				$j('.game-list-promo').toggleClass('show-promo');
+			}, 3000);
+
+			$j('.marquee').marquee({
+				speed: PageConfig.isMobile ? 45 : 55,
+				//gap in pixels between the tickers
+				gap: 200,
+				//time in milliseconds before the marquee will start animating
+				delayBeforeStart: 0,
+				//'left' or 'right'
+				direction: 'left',
+				//true or false - should the marquee be duplicated to show an effect of continues flow
+				duplicated: false
+			}).show();
+
+
+			socialMediaTooltip();
+			
+			GameHallHandler.buildQrcode(5);
+
+			if (PageConfig.isShowRace){
+				raceHandler.getCFRace();
+				$j("#pageBodyDiv").show();
+				$j("#raceDiv").show();
+			}
+
+			
+
+			//Banner swiper
+			new Swiper(".swiper-banner", {
+				slidesPerView: 1,
+				spaceBetween: 10,
+				effect: 'slide',
+				speed: 800,
+				pagination: {
+					el: ".swiper-pagination",
+					clickable: true
+				},
+				autoplay: {
+					delay: 3000,
+					disableOnInteraction: false
+				},
+				grabCursor: true,
+				slidesPerGroup: 1,
+				centeredSlides: false,
+				loop: true,
+				allowTouchMove: true,
+				breakpoints: {
+					720: {
+						effect: 'slide',
+						slidesPerView: 2.3,
+						slidesPerGroup: 1,
+						spaceBetween: 24,
+						centeredSlides: true,
+						loop: true,
+					},
+					1560: {
+						effect: 'slide',
+						slidesPerView: 3.2,
+						slidesPerGroup: 1,
+						spaceBetween: 24,
+						centeredSlides: true,
+						loop: true,
+					}
+				}
+			});
+		});
+
+		function socialMediaTooltip() {
+			$j(function(){
+				$j('.social-media [data-bs-toggle="tooltip"]').tooltip(
+						{
+							trigger : 'hover'
+						}
+				);
+			});
+		}
+		function stopYoutube(){
+			$j('#ytplayer')[0].contentWindow.postMessage('{"event":"command","func":"' + 'stopVideo' + '","args":""}', '*');
+		}
+	</script>
+	
+	
+</head>
+
+<style type="text/css">
+	body .site-background{
+		background-image: url("/service/image/cache?type=GAMEHALL_BACKGROUND&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1697269032600");
+	}
+</style>
+
+<body id="gameHallBody" class=" POPULAR MWCASH  device-PC en" >
+<div class="site-background"></div>
+
+<!-- Loading -->
+<div id="loadingMask" class="modal-box modal-loading hide" style="display: none">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-layout">
+			<div class="spinner">
+				<div class="cube1"></div>
+				<div class="cube2"></div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- Second important function -->
+<div id="second-menu" class="page-fix-rt">
+	<a class="btn" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">
+		<i class="icon-search"></i>
+	</a>
+</div>
+
+<div id="pageTop" class="header-navigation">
+	<div class="page-login-box">
+		<a class="btn-primary" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">Login</a>
+		
+		<a class="btn-secondary" href="javascript:void(0);" onclick="window.location='https://www.mwcash888.co/code/88mw09?isShowDownloadApp=' + PageConfig.isShowDownloadApp;">Sign Up
+			
+		</a>
+		
+	</div>
+	<div class="navigation-btn">
+		<div id="language" class="btn btn-language" onclick="GameHallHandler.openMenu()">
+			<a href="javascript:void(0)">
+				<img class="img-flag" src="https://img.bdimg.xyz/theme/images/src-common/FLAG-img/flag-gb.webp" alt="">
+				<span>EN</span>
+			</a>
+			<ul id="selectLang" class="lang-dropdown">
+				
+				<li>
+					<a lang="tl" onclick="GameHallHandler.changeLang('tl');" >
+						<img class="img-flag" src="https://img.bdimg.xyz/theme/images/src-common/FLAG-img/flag-ph.webp" alt="">
+						<span>TL</span>
+					</a>
+				</li>
+				
+				<li>
+					<a lang="en" onclick="GameHallHandler.changeLang('en');" >
+						<img class="img-flag" src="https://img.bdimg.xyz/theme/images/src-common/FLAG-img/flag-gb.webp" alt="">
+						<span>EN</span>
+					</a>
+				</li>
+				
+				<li>
+					<a lang="cn" onclick="GameHallHandler.changeLang('cn');" >
+						<img class="img-flag" src="https://img.bdimg.xyz/theme/images/src-common/FLAG-img/flag-cn.webp" alt="">
+						<span>CN</span>
+					</a>
+				</li>
+				
+
+			</ul>
+		</div>
+		<div id="player_inbox" class="btn btn-mail" onclick="GameHallHandler.openLoginPopup(this)">
+			<a class="icon-mail" href="javascript:void(0)">
+			</a>
+			<span id="inboxUnreadCount" class="dot" style="display: none;"></span>
+		</div>
+		<div class="btn btn-menu" onclick="GameHallHandler.openLoginPopup(this)">
+			<i class="icon-hamburger" href="javascript:void(0);">
+				<span id="menu_dot" class="dot" style="display: none;"></span>
+			</i>
+		</div>
+	</div>
+	<li class="marquee" style="display: none">
+		<ul >
+			<h1 style="font-size: 16px;">
+				<a href="javascript:void(0)">
+				
+					Welcome to MWCASH
+				</a>
+			</h1>
+		</ul>
+	</li>
+</div>
+
+
+<!-- Game Type Select start-->
+<nav id="gameMenuTabGroup">
+	<div class="logo" onclick="location.reload()">
+		<img src="/service/image/cache?type=LOGO&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1669957046570" alt="logo" />
+	</div>
+	<ul id="gameMenuTabWrapper">
+		<li id="homeTab" class="backHome select">
+			<a class="icon-home" href="javascript:void(0)" onclick="GameHallHandler.switchGamePage('home')">
+				<img class="HOME tab" src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/HOME.webp" />
+				Home
+			</a>
+		</li>
+		
+		<li id="liveTab">
+			
+			<a class="icon-live " href="javascript:void(0)" onclick="GameHallHandler.switchGamePage('live')">
+					
+					<img alt="" class="LIVE tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/LIVE.webp"/>
+					Casino
+				</a>
+		</li>
+		
+		<li id="sportsTab">
+			
+			<a class="icon-sports " href="javascript:void(0)" onclick="GameHallHandler.switchGamePage('sports')">
+					
+					<img alt="" class="SPORTS tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/SPORTS.webp"/>
+					Sports
+				</a>
+		</li>
+		
+		<li id="fhTab">
+			
+				<a class="icon-fh" href="javascript:void(0)" onclick="GameHallHandler.openGamePage('JILI','fh')">
+					
+					<img alt="" class="FH tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/FH.webp"/>
+					Fishing
+				</a>
+		</li>
+		
+		<li id="slotTab">
+			
+				<a class="icon-slot" href="javascript:void(0)" onclick="GameHallHandler.openGamePage('JILI','slot')">
+					
+					<img alt="" class="SLOT tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/SLOT.webp"/>
+					Slots
+				</a>
+		</li>
+		
+		<li id="arcadeTab">
+			
+				<a class="icon-arcade" href="javascript:void(0)" onclick="GameHallHandler.openGamePage('JILI','arcade')">
+					
+					<img alt="" class="ARCADE tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/ARCADE.webp"/>
+					Arcade
+				</a>
+		</li>
+		
+		<li id="rngtableTab">
+			
+				<a class="icon-rngtable" href="javascript:void(0)" onclick="GameHallHandler.openGamePage('JILI','rngtable')">
+					
+					<img alt="" class="RNGTABLE tab"
+						src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/RNGTABLE.webp"/>
+					Table
+				</a>
+		</li>
+		
+			
+			<li id="searchTab" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="icon-SAERCH" href="javascript:void(0);">
+					<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR/SEARCH.webp">
+					Search
+				</a>
+			</li>
+			
+
+
+	</ul>
+</nav>
+<!-- Game Type Select end-->
+<!-- Game Hall Banner start-->
+
+
+
+
+
+
+
+<div class="swiper swiper-banner">
+	<div class="swiper-wrapper">
+		<div class='swiper-slide'><a href='javascript:void(0)'><img src='https://img.mpsimg.com/Bonusevent/Banner/9337JILIPHPRA_DA.webp'></a></div><div class='swiper-slide'><a href='javascript:void(0)'><img src='https://img.mpsimg.com/Bonusevent/Banner/9379JDBPHPRA.webp'></a></div><div class='swiper-slide'><a href='javascript:void(0)'><img src='https://img.mpsimg.com/Bonusevent/Banner/9334JILIPHPSI.webp'></a></div><div class='swiper-slide'><img src='/service/image/cache?type=GAMEHALL_CAROUSEL_1&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1732982591833' alt=''></div>
+	</div>
+</div>
+
+<!-- Game Hall Banner end-->
+<!-- GameList start -->
+<section id="gameHallSection" class="game-wrap">
+	
+	
+	
+	
+
+
+
+
+
+
+
+<script type="text/javascript" src="/js/player/gameHall/raceWinEntranceHandler.js?v=202509011555"></script>
+<script type="text/javascript">
+    PageConfig.jdbSupReplayGameIds = '14033,14041,14042,14048,14052,14053,14054,14058,14059,14060,14061,14063,14064,14065,14067,14068,14070,14075,14077,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,14094,14092,14093,14095,14098,14099,66001,66002,66003,66004,66005,66006,66007,66008,66009';
+    PageConfig.jiliSupReplayGameIds = '21,30,35,37,38,47,49,77,91,100,103,109,76,198,191,209,171,214,226,228,208,252,51,110,134,223,193,258,300,403,399,299,301';
+    PageConfig.getRaceWinByShUrl = '/auth/player/getRaceWinBySh';
+    PageConfig.outsideDetail = '/service/player/transaction/getOutsideGameDetailForRankRecord';
+    PageConfig.hasRaceWinGameCode = [];
+    PageConfig.raceWinEntranceType = 'typeB';
+    PageConfig.shSyncUserId = '007b2c';
+    PageConfig.isLogin = false;
+    PageConfig.raceWinPrizeInfo = new Map();
+
+</script>
+
+<div id="raceWinArea" class="raceWin-box" style="display:none;" onclick="GameHallHandler.openLoginPopup(this)">
+    <div id="raceWinTop" class="raceWin-top">
+        <p class="raceWin-title">
+            <i class="icon-tournament"></i>
+            Race Win
+        </p>
+        <p class="raceWin-subTitle">The first one reach the single win amount will receive bonus immediately.</p>
+    </div>
+</div>
+
+
+
+<div id="raceWinAlert" class="function-alert win-bonus win-raceWin hide">
+    <div class="txt">
+            <span>
+                <div class="game-box">
+                    <img id="gameIcon" class="item-game" alt="game icon">
+                </div>
+                <span class="item-title">Race Win</span>
+                <div class="brand-logo">
+                    <img id="platformIcon">
+                    ×
+                    <img src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MPS-logo.webp">
+                </div>
+                <div class="tit">Congratulation! First player achieved the goal. You get Race Win bonus</div>
+                <span id="prize" class="txt-bonus PHP">200,000</span>
+            </span>
+    </div>
+    <img class="slot-s" src="https://img.mpsimg.com/theme/images/src-common/BONUSEVENT-img/bonus-win-gold.webp" alt="">
+    <img class="toast-bg" src="https://img.mpsimg.com/theme/images/src-common/BONUSEVENT-img/toast-bg.webp" alt="">
+</div>
+
+
+
+
+<template id="raceWinWinAmountTemplate" style="display: none">
+    <div id="raceWinContent" class="box">
+        <div class="game-box">
+            <i id="modalBtn" class="icon icon-info" onclick="RaceWinEntranceHandler.showModalFooter(this)"></i>
+            <img id="platformIcon" class="item-platform" alt="platform logo">
+            <img id="gameIcon" class="item-game" alt="game icon">
+        </div>
+        <ul id="contentList" class="raceWin-list">
+        </ul>
+    </div>
+</template>
+
+<template id="raceWinLiTemplate" style="display: none">
+    <li id="raceWinLi">
+        <span id="prize" class="info-prize"></span>
+        <span class="info-goal">
+        <i class="icon-lock"></i>
+        <span id="rankText">1st</span>
+        <span id="targetAmt" class="txt-currency">100M</span>
+            winner
+		</span>
+        <span id="infoStamp" class="info-stamp" style="display: none">
+		    <span class="stamp-txt">Taken by</span>
+            <span id="stampUser" class="stamp-player">aaa***</span>
+            <i id="replayBtn" class="info-btn icon-link" style="display: none"></i>
+        </span>
+    </li>
+</template>
+
+<template id="raceWinComingSoonTemplate" style="display: none">
+    <div id="raceWinComingSoon" class="box coming-soon">
+        <div class="raceWin-countdown">
+            <span class="countdown-txt">coming soon</span>
+            <span id="countDownArea" class="countdown-time">
+				<span id="clockHour">02</span>:
+				<span id="clockMinute">56</span>:
+				<span id="clockSecond">55</span>
+			</span>
+        </div>
+        <div class="game-box">
+            <i id="modalBtn" class="icon icon-info" data-bs-toggle="modal" data-bs-target="#raceWinDemo"></i>
+            <img id="platformIcon" class="item-platform" alt="platform logo">
+            <img id="gameIcon" class="item-game" alt="game icon">
+        </div>
+    </div>
+</template>
+
+<template id="raceWinModalTemplate" style="display: none">
+    <div id="raceWinModal" class="modal-box modal-raceWin hide">
+        <div class="modal-mask" id="modalMask"></div>
+        <div class="modal-main">
+            <div class="modal-top">
+                <div class="modal-title">Race Win</div>
+                <button id="closeBtn" type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#raceWinModal')">
+                    <i class="icon-close"></i>
+                </button>
+            </div>
+            <div class="modal-layout">
+                <div class="modal-game-box">
+                    <img id="platformIcon" class="item-platform" alt="platform logo">
+                    <img id="gameIcon" class="item-game" alt="game icon">
+                </div>
+                <table>
+                    <thead>
+                    <tr>
+                        <th width="" class="lt">Player</th>
+                        <th width="35%" class="rt">Bet win</th>
+                        <th width="35%" class="rt">Reward</th>
+                    </tr>
+                    </thead>
+                    <tbody id="content">
+                    </tbody>
+                </table>
+                <div id='modalFooter' class="modal-footer">
+                    <a id="btnPlay" href="javascript:void(0);" class="btn-play">Play</a>
+                    <div class="info-box">
+                        <div id="description" class="ticket-box">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>
+
+<template id="raceWinDetailTemplate" style="display: none">
+
+    <tr id='raceWinDetail'>
+        <td id="userTd">
+            <span class="info-txt"> Available </span>
+            <span id="infoStamp" class="info-stamp" style="display: none">
+                <span class="stamp-txt">Taken by</span>
+                <span id="stampUser" class="stamp-player">Aaa***</span>
+                <i id="replayBtn" class="info-btn icon-link" style="display: none"></i>
+            </span>
+        </td>
+        <td class="rt">
+            <span id="targetAmt" class="txt-currency PHP">100</span>
+        </td>
+        <td class="rt">
+            <span id="prize" class="info-prize PHP">150,000</span>
+        </td>
+    </tr>
+</template>
+
+<template id="raceWinNextRankComingSoonTemplate" style="display: none">
+    <span class="info-next" id ="raceWinNextRankComingSoonDetail">
+        <span class="countdown-txt">Next</span>
+        <span class="countdown-time">
+            <span id="clockHour">02</span>:
+            <span id="clockMinute">55</span>:
+            <span id="clockSecond">45</span>
+        </span>
+    </span>
+</template>
+
+
+	
+	<div id="rankRecordSection">
+		<div id="gameGroup" class="group-content no-tournament ">
+			
+			
+			
+			<div id='EXCLUSIVETab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn MWCASH EXCLUSIVE" >
+					<img src="/service/image/cache?type=LOGO&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1669957046570" alt="">
+					<p>Exclusive Game</p>
+				</a>
+			</div>
+				
+			<div id='SCRATCHCARDTab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn SCRATCHCARD" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/SCRATCHCARD.webp" alt="">
+					<p>Scratchcard Game</p>
+				</a>
+			</div>
+			
+			<div id='MINETab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn MINE" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/MINE.webp" alt="">
+					<p>Mine Game</p>
+				</a>
+			</div>
+			
+			<div id='BINGOGAMETab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn BINGOGAME" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/BINGOGAME.webp" alt="">
+					<p>Bingo Game</p>
+				</a>
+			</div>
+			
+			<div id='FIRSTPERSONTab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn FIRSTPERSON" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/FIRSTPERSON.webp" alt="">
+					<p>First Person</p>
+				</a>
+			</div>
+			
+			<div id='MUSTHITBYTab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn MUSTHITBY" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/MUSTHITBY.webp" alt="">
+					<p>Must Hit By</p>
+				</a>
+			</div>
+			
+			<div id='CRASHTab' class="item" onclick="GameHallHandler.openLoginPopup(this)">
+				<a class="tab-btn CRASH" >
+					<img src="https://img.bdimg.xyz/theme/images/src-common/FEATURE-img/POPULAR/CRASH.webp" alt="">
+					<p>Crash Game</p>
+				</a>
+			</div>
+			
+			
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="/js/player/gameHall/rankRecordEntranceHandler.js?v=202509011555"></script>
+<script type="text/javascript">
+	PageConfig.jdbSupReplayGameIds = '14033,14041,14042,14048,14052,14053,14054,14058,14059,14060,14061,14063,14064,14065,14067,14068,14070,14075,14077,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,14094,14092,14093,14095,14098,14099,66001,66002,66003,66004,66005,66006,66007,66008,66009';
+	PageConfig.jiliSupReplayGameIds = '21,30,35,37,38,47,49,77,91,100,103,109,76,198,191,209,171,214,226,228,208,252,51,110,134,223,193,258,300,403,399,299,301';
+	PageConfig.playerGetRankRecordInterval = '15000';
+	PageConfig.getRankRecord = '/auth/player/getRankRecordBySh';
+	PageConfig.rankRecordUrl = '/page/player/playerRankRecord.jsp';
+	PageConfig.outsideDetail = '/service/player/transaction/getOutsideGameDetailForRankRecord';
+	PageConfig.isLogin = false;
+	PageConfig.isNeedToChange = false;
+	PageConfig.topGameInfo = {"2142":[{"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/SuperAce.webp?t=1751361247925","gameType":"SLOT","gameCode":"49","gameKey":"SuperAce","platform":"JILI"},{"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/GoldenEmpire.webp?t=1751352309578","gameType":"SLOT","gameCode":"103","gameKey":"GoldenEmpire","platform":"JILI"},{"imgUrl":"https://img.bdimg.xyz/theme/images/gameIcon/JILI/FortuneGems.webp?t=1750216153796","gameType":"SLOT","gameCode":"109","gameKey":"FortuneGems","platform":"JILI"}]};
+    PageConfig.hasTouranmentPlatform = [];
+    PageConfig.chosenCurrency = 'PHP';
+    PageConfig.isOpenFromRankRecordEntrance = false;
+
+	I18N.setResource({
+    	'player.menu.tournament':'Tournament',
+    	'player.menu.tournamentHistory':'Tournament History',
+    	'player.rankRecord.turnover':'Turnover',
+    	'player.rankRecord.winAmount':'WIN AMOUNT',
+    	'player.rankRecord.winRatio':'WIN RATIO'
+    });
+</script>
+
+
+    <div id="rankRecordArea" class="tournament-box both" style="display:none" onclick="GameHallHandler.openLoginPopup(this)">
+        <div class="tournament-title">
+            <p data-textshadow="Leader Board">Leader Board</p>
+        </div>
+
+        <div id="firstTab" style="display:none">
+            <div class="tournament-base">
+                <div id="firstTabPlatformLogo" class="tournament-platform">
+                </div>
+                <div id="firstTabTournamentDate" class="tournament-date" style="display:none"></div>
+            </div>
+            <div class="tournament-subTitle">
+                <p id="firstTabSubTitle"></p>
+                <div id="firstTabClock" class="tournament-countdown">
+                    <span id="clockHour">00</span>:
+                    <span id="clockMinute">00</span>:
+                    <span id="clockSecond">00</span>
+                </div>
+            </div>
+            <ul id="firstTabTournamentList" class="tournament-list">
+            </ul>
+        </div>
+
+        <div id="secondTab" style="display:none">
+            <div class="tournament-base">
+                <div id="secondTabPlatformLogo" class="tournament-platform">
+                </div>
+                <div id="secondTabTournamentDate" class="tournament-date" style="display:none"></div>
+            </div>
+            <div class="tournament-subTitle">
+                <p id="secondTabSubTitle"></p>
+                <div id="secondTabClock" class="tournament-countdown">
+                    <span id="clockHour">00</span>:
+                    <span id="clockMinute">00</span>:
+                    <span id="clockSecond">00</span>
+                </div>
+            </div>
+            <ul id="secondTabTournamentList" class="tournament-list">
+            </ul>
+        </div>
+        
+        <div id="historyBox" class="history-box">
+            <div class="history-title" onclick=>
+                <span class="icon-lotto-search_data"></span>
+                <p>History Leader Board</p>
+            </div>
+            <div id="historyDataList" class="date-list">
+            </div>
+        </div>
+        
+    </div>
+
+
+
+<li id="rankTemplate" style="display:none">
+   <span id="rankNo" class="item-rank"></span>
+   <div id="gameIconDiv" class="item-game" isNotShowMHB="true">
+      <img id="imgUrl" class="game-icon" id="gameImg">
+   </div>
+   <div class="item-info">
+      <span id="userName" class="info-player"></span>
+      <span id="winAmt" class="txt-bonus PHP"></span>
+      <span id="prize" class="info-prize PHP"></span>
+      <span id="btnReplay" class="info-btn icon-link"></span>
+   </div>
+</li>
+
+
+			
+		</div>
+	</div>
+	
+
+	
+	<div id="localGame" class="local-game" >
+		<dl id="localDL">
+			<dt id="localIcon" class="icon-local ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/FLAG-img/flag-ph-o.webp" alt="">
+				
+				Local Game
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="localGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="newGame" class="new-game" >
+		<dl id="newDL">
+			<dt id="newIcon" class="icon-new ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/NEW.webp" alt="">
+				
+				New Games
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="newGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="slotGame" class="slot-game" >
+		<dl id="slotDL">
+			<dt id="slotIcon" class="icon-slot ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/SLOT.webp" alt="">
+				
+				Slots
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="slotGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="arcadeGame" class="arcade-game" >
+		<dl id="arcadeDL">
+			<dt id="arcadeIcon" class="icon-arcade ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/ARCADE.webp" alt="">
+				
+				Arcade
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="arcadeGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="jackpotGame" class="MEGAJACKPOT" style="display:none">
+		<dl id="jackpotDL">
+			<dt id="jackpotIcon" class="icon-jackpot">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/JACKPOT.webp" alt="">
+				
+				Jackpot
+			</dt>
+		</dl>
+	</div>
+	
+	
+	
+
+	
+	<div id="livetableGame" class="LIVETABLE" style="display:none">
+		<dl>
+			<dt class="icon-fire">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/LIVETABLE.webp" alt="">
+				
+				HOT TABLE
+			</dt>
+		</dl>
+		<div class="table-group" id="hotTableList">
+			<div class="swiper-container">
+				<div class="swiper swiper-table" id="hotTable_swiper">
+					<div class="swiper-wrapper" id="hotTableDiv">
+					</div>
+				</div>
+				<div id="hotTable_swiper_button_next" class="swiper-button-next"></div>
+				<div id="hotTable_swiper_button_prev" class="swiper-button-prev"></div>
+			</div>
+		</div>
+	</div>
+	
+	
+
+	
+	<div id="liveGame" class="live-game" >
+		<dl id="liveDL">
+			<dt id="liveIcon" class="icon-live ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/LIVE.webp" alt="">
+				
+				Casino
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="liveGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="fhGame" class="fh-game" >
+		<dl id="fhDL">
+			<dt id="fhIcon" class="icon-fh ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/FH.webp" alt="">
+				
+				Fishing
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="fhGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="sportsGame" class="sports-game" >
+		<dl id="sportsDL">
+			<dt id="sportsIcon" class="icon-sports ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/SPORTS.webp" alt="">
+				
+				Sports
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="sportsGameUl">
+
+		</ul>
+	</div>
+	
+	
+
+	
+	<div id="rngtableGame" class="rngtable-game" >
+		<dl id="rngtableDL">
+			<dt id="rngtableIcon" class="icon-rngtable ">
+				
+				<img src="https://img.bdimg.xyz/theme/images/src-common/GAMETYPE-img/POPULAR-TOPMENU/RNGTABLE.webp" alt="">
+				
+				Table
+			</dt>
+		</dl>
+		<ul class="game-icon btn-effect ul-gameList" id="rngtableGameUl">
+
+		</ul>
+	</div>
+	
+	
+</section>
+
+<!-- jackpot-box template -->
+<div id="gameHallJackpotDiv" style="display: none;">
+	<div class="platform-logo" id = "jackpotLogo">
+		<img class="" src="" alt="" id= "jackpotImg">
+	</div>
+	<div class="big-jackpot">
+		<!-- add jackpot-tag -->
+		<div id="jackpotTag" class="jackpot-tag" style="display:none;">
+			<span id="jackpotTagValue"></span>
+		</div>
+		<!-- add jackpot-tag -->
+		<a href="javascript:void(0)" id = "jackpotWinner" class="jackpotList-btn">
+			<span id="Grand" class="930"></span>
+		</a>
+	</div>
+	<span id="MajorSpan" class="major-tit" ></span>
+	<div id="Major" class="major"></div>
+</div>
+
+
+<!-- Game-Wrap & Jackpot -->
+<div id="gamePageDiv">
+	
+	<section id="fhGameSection" class="game-wrap" style="display:none;">
+		<div id="fhGameDiv" class="fh-game">
+			<div class="sub-menu-box">
+				<ul id="fhGameTabUl" class="sub-menuLv2 num-4">
+					
+					<li id="fh_logo_JILI">
+						<a class="img-platform-logo" data-value="JILI" gameType-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JILI','fh');">
+							<img class="img-platform icon-JILI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp"/>
+							<p>JILI</p>
+						</a>
+					</li>
+					
+					<li id="fh_logo_JDB">
+						<a class="img-platform-logo" data-value="JDB" gameType-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JDB','fh');">
+							<img class="img-platform icon-JDB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp"/>
+							<p>JDB</p>
+						</a>
+					</li>
+					
+					<li id="fh_logo_FACHAI">
+						<a class="img-platform-logo" data-value="FACHAI" gameType-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('FACHAI','fh');">
+							<img class="img-platform icon-FACHAI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp"/>
+							<p>FACHAI</p>
+						</a>
+					</li>
+					
+					<li id="fh_logo_ACEWIN">
+						<a class="img-platform-logo" data-value="ACEWIN" gameType-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ACEWIN','fh');">
+							<img class="img-platform icon-ACEWIN" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp"/>
+							<p>Ace Win</p>
+						</a>
+					</li>
+					
+				</ul>
+			</div>
+			
+		</div>
+	</section>
+	
+	<section id="slotGameSection" class="game-wrap" style="display:none;">
+		<div id="slotGameDiv" class="slot-game">
+			<div class="sub-menu-box">
+				<ul id="slotGameTabUl" class="sub-menuLv2 num-21">
+					
+					<li id="slot_logo_JILI">
+						<a class="img-platform-logo" data-value="JILI" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JILI','slot');">
+							<img class="img-platform icon-JILI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp"/>
+							<p>JILI</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_PP">
+						<a class="img-platform-logo" data-value="PP" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('PP','slot');">
+							<img class="img-platform icon-PP" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/PP-logo.webp"/>
+							<p>PP</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_POCKET">
+						<a class="img-platform-logo" data-value="POCKET" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('POCKET','slot');">
+							<img class="img-platform icon-POCKET" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/POCKET-logo.webp"/>
+							<p>PGSoft</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_FACHAI">
+						<a class="img-platform-logo" data-value="FACHAI" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('FACHAI','slot');">
+							<img class="img-platform icon-FACHAI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp"/>
+							<p>FACHAI</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_JDB">
+						<a class="img-platform-logo" data-value="JDB" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JDB','slot');">
+							<img class="img-platform icon-JDB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp"/>
+							<p>JDB</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_BNG">
+						<a class="img-platform-logo" data-value="BNG" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('BNG','slot');">
+							<img class="img-platform icon-BNG" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/BNG-logo.webp"/>
+							<p>BNG</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_YB">
+						<a class="img-platform-logo" data-value="YB" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('YB','slot');">
+							<img class="img-platform icon-YB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/YB-logo.webp"/>
+							<p>YB</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_HACKSAW">
+						<a class="img-platform-logo" data-value="HACKSAW" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('HACKSAW','slot');">
+							<img class="img-platform icon-HACKSAW" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/HACKSAW-logo.webp"/>
+							<p>Hacksaw</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_NOLIMITCITY">
+						<a class="img-platform-logo" data-value="NOLIMITCITY" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('NOLIMITCITY','slot');">
+							<img class="img-platform icon-NOLIMITCITY" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/NOLIMITCITY-logo.webp"/>
+							<p>Nolimit City</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_MGGAMING">
+						<a class="img-platform-logo" data-value="MGGAMING" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('MGGAMING','slot');">
+							<img class="img-platform icon-MGGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MGGAMING-logo.webp"/>
+							<p>MG Gaming</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_YGG">
+						<a class="img-platform-logo" data-value="YGG" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('YGG','slot');">
+							<img class="img-platform icon-YGG" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/YGG-logo.webp"/>
+							<p>YGG</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_ILOVEU">
+						<a class="img-platform-logo" data-value="ILOVEU" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ILOVEU','slot');">
+							<img class="img-platform icon-ILOVEU" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ILOVEU-logo.webp"/>
+							<p>ILOVEU</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_RELAX">
+						<a class="img-platform-logo" data-value="RELAX" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('RELAX','slot');">
+							<img class="img-platform icon-RELAX" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/RELAX-logo.webp"/>
+							<p>RELAX</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_BGAMING">
+						<a class="img-platform-logo" data-value="BGAMING" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('BGAMING','slot');">
+							<img class="img-platform icon-BGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/BGAMING-logo.webp"/>
+							<p>BGaming</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_PLAYSTAR">
+						<a class="img-platform-logo" data-value="PLAYSTAR" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('PLAYSTAR','slot');">
+							<img class="img-platform icon-PLAYSTAR" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/PLAYSTAR-logo.webp"/>
+							<p>PlayStar</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_ACEWIN">
+						<a class="img-platform-logo" data-value="ACEWIN" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ACEWIN','slot');">
+							<img class="img-platform icon-ACEWIN" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp"/>
+							<p>Ace Win</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_OCTOPLAY">
+						<a class="img-platform-logo" data-value="OCTOPLAY" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('OCTOPLAY','slot');">
+							<img class="img-platform icon-OCTOPLAY" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/OCTOPLAY-logo.webp"/>
+							<p>OCTOPLAY</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_JOLLIPLAY">
+						<a class="img-platform-logo" data-value="JOLLIPLAY" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JOLLIPLAY','slot');">
+							<img class="img-platform icon-JOLLIPLAY" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JOLLIPLAY-logo.webp"/>
+							<p>JOLLIPLAY</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_IDEALGAMING">
+						<a class="img-platform-logo" data-value="IDEALGAMING" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('IDEALGAMING','slot');">
+							<img class="img-platform icon-IDEALGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/IDEALGAMING-logo.webp"/>
+							<p>iDG</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_EVOPLAY">
+						<a class="img-platform-logo" data-value="EVOPLAY" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('EVOPLAY','slot');">
+							<img class="img-platform icon-EVOPLAY" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/EVOPLAY-logo.webp"/>
+							<p>EVOPLAY</p>
+						</a>
+					</li>
+					
+					<li id="slot_logo_KINGMIDAS">
+						<a class="img-platform-logo" data-value="KINGMIDAS" gameType-value="SLOT" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('KINGMIDAS','slot');">
+							<img class="img-platform icon-KINGMIDAS" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/KINGMIDAS-logo.webp"/>
+							<p>King Midas</p>
+						</a>
+					</li>
+					
+				</ul>
+			</div>
+			
+		</div>
+	</section>
+	
+	<section id="arcadeGameSection" class="game-wrap" style="display:none;">
+		<div id="arcadeGameDiv" class="arcade-game">
+			<div class="sub-menu-box">
+				<ul id="arcadeGameTabUl" class="sub-menuLv2 num-16">
+					
+					<li id="arcade_logo_JILI">
+						<a class="img-platform-logo" data-value="JILI" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JILI','arcade');">
+							<img class="img-platform icon-JILI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp"/>
+							<p>JILI</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_YB">
+						<a class="img-platform-logo" data-value="YB" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('YB','arcade');">
+							<img class="img-platform icon-YB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/YB-logo.webp"/>
+							<p>YB</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_JDB">
+						<a class="img-platform-logo" data-value="JDB" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JDB','arcade');">
+							<img class="img-platform icon-JDB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp"/>
+							<p>JDB</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_FACHAI">
+						<a class="img-platform-logo" data-value="FACHAI" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('FACHAI','arcade');">
+							<img class="img-platform icon-FACHAI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp"/>
+							<p>FACHAI</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_HACKSAW">
+						<a class="img-platform-logo" data-value="HACKSAW" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('HACKSAW','arcade');">
+							<img class="img-platform icon-HACKSAW" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/HACKSAW-logo.webp"/>
+							<p>Hacksaw</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_KINGMIDAS">
+						<a class="img-platform-logo" data-value="KINGMIDAS" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('KINGMIDAS','arcade');">
+							<img class="img-platform icon-KINGMIDAS" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/KINGMIDAS-logo.webp"/>
+							<p>King Midas</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_GEMINI">
+						<a class="img-platform-logo" data-value="GEMINI" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('GEMINI','arcade');">
+							<img class="img-platform icon-GEMINI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/GEMINI-logo.webp"/>
+							<p>Gemini</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_PP">
+						<a class="img-platform-logo" data-value="PP" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('PP','arcade');">
+							<img class="img-platform icon-PP" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/PP-logo.webp"/>
+							<p>PP</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_BUFFALO">
+						<a class="img-platform-logo" data-value="BUFFALO" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('BUFFALO','arcade');">
+							<img class="img-platform icon-BUFFALO" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/BUFFALO-logo.webp"/>
+							<p>Buffalo</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_MGGAMING">
+						<a class="img-platform-logo" data-value="MGGAMING" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('MGGAMING','arcade');">
+							<img class="img-platform icon-MGGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/MGGAMING-logo.webp"/>
+							<p>MG Gaming</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_BGAMING">
+						<a class="img-platform-logo" data-value="BGAMING" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('BGAMING','arcade');">
+							<img class="img-platform icon-BGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/BGAMING-logo.webp"/>
+							<p>BGaming</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_EVOPLAY">
+						<a class="img-platform-logo" data-value="EVOPLAY" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('EVOPLAY','arcade');">
+							<img class="img-platform icon-EVOPLAY" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/EVOPLAY-logo.webp"/>
+							<p>EVOPLAY</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_POCKET">
+						<a class="img-platform-logo" data-value="POCKET" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('POCKET','arcade');">
+							<img class="img-platform icon-POCKET" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/POCKET-logo.webp"/>
+							<p>PGSoft</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_ACEWIN">
+						<a class="img-platform-logo" data-value="ACEWIN" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ACEWIN','arcade');">
+							<img class="img-platform icon-ACEWIN" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp"/>
+							<p>Ace Win</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_ILOVEU">
+						<a class="img-platform-logo" data-value="ILOVEU" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ILOVEU','arcade');">
+							<img class="img-platform icon-ILOVEU" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ILOVEU-logo.webp"/>
+							<p>ILOVEU</p>
+						</a>
+					</li>
+					
+					<li id="arcade_logo_RELAX">
+						<a class="img-platform-logo" data-value="RELAX" gameType-value="ARCADE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('RELAX','arcade');">
+							<img class="img-platform icon-RELAX" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/RELAX-logo.webp"/>
+							<p>RELAX</p>
+						</a>
+					</li>
+					
+				</ul>
+			</div>
+			
+		</div>
+	</section>
+	
+	<section id="rngtableGameSection" class="game-wrap" style="display:none;">
+		<div id="rngtableGameDiv" class="rngtable-game">
+			<div class="sub-menu-box">
+				<ul id="rngtableGameTabUl" class="sub-menuLv2 num-11">
+					
+					<li id="rngtable_logo_JILI">
+						<a class="img-platform-logo" data-value="JILI" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JILI','rngtable');">
+							<img class="img-platform icon-JILI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp"/>
+							<p>JILI</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_KINGMIDAS">
+						<a class="img-platform-logo" data-value="KINGMIDAS" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('KINGMIDAS','rngtable');">
+							<img class="img-platform icon-KINGMIDAS" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/KINGMIDAS-logo.webp"/>
+							<p>King Midas</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_JDB">
+						<a class="img-platform-logo" data-value="JDB" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JDB','rngtable');">
+							<img class="img-platform icon-JDB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp"/>
+							<p>JDB</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_PP">
+						<a class="img-platform-logo" data-value="PP" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('PP','rngtable');">
+							<img class="img-platform icon-PP" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/PP-logo.webp"/>
+							<p>PP</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_POCKET">
+						<a class="img-platform-logo" data-value="POCKET" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('POCKET','rngtable');">
+							<img class="img-platform icon-POCKET" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/POCKET-logo.webp"/>
+							<p>PGSoft</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_FACHAI">
+						<a class="img-platform-logo" data-value="FACHAI" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('FACHAI','rngtable');">
+							<img class="img-platform icon-FACHAI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp"/>
+							<p>FACHAI</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_RELAX">
+						<a class="img-platform-logo" data-value="RELAX" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('RELAX','rngtable');">
+							<img class="img-platform icon-RELAX" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/RELAX-logo.webp"/>
+							<p>RELAX</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_ACEWIN">
+						<a class="img-platform-logo" data-value="ACEWIN" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ACEWIN','rngtable');">
+							<img class="img-platform icon-ACEWIN" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp"/>
+							<p>Ace Win</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_YGG">
+						<a class="img-platform-logo" data-value="YGG" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('YGG','rngtable');">
+							<img class="img-platform icon-YGG" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/YGG-logo.webp"/>
+							<p>YGG</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_ILOVEU">
+						<a class="img-platform-logo" data-value="ILOVEU" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('ILOVEU','rngtable');">
+							<img class="img-platform icon-ILOVEU" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ILOVEU-logo.webp"/>
+							<p>ILOVEU</p>
+						</a>
+					</li>
+					
+					<li id="rngtable_logo_BGAMING">
+						<a class="img-platform-logo" data-value="BGAMING" gameType-value="RNGTABLE" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('BGAMING','rngtable');">
+							<img class="img-platform icon-BGAMING" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/BGAMING-logo.webp"/>
+							<p>BGaming</p>
+						</a>
+					</li>
+					
+				</ul>
+			</div>
+			
+		</div>
+	</section>
+	
+	<!--game template-->
+	<div style="display:none" id="HTMLTemplate">
+		<span id="challengeBonusEventTag" class="show-challenge-mode">
+			Challenge
+			<div class="txt-bonus PHP">
+				<b></b>
+			</div>
+		</span>
+		<div id="treasureBonusEventTag" class="show-bonus-event TREASURE_PICK"></div>
+		<div id="rouletteBonusEventTag" class="show-bonus-event ROULETTE"></div>
+		<div id="goldenEggBonusEventTag" class="show-bonus-event GOLDEN_EGG"></div>
+		<div id="goldenBoxBonusEventTag" class="show-bonus-event GOLDEN_BOX"></div>
+		<div id="raffleBonusEventTag" class="show-bonus-event RAFFLE"></div>
+		<div id="marioSlotBonusEventTag" class="show-bonus-event MARIOSLOT"></div>
+		<div id="autoRedeemBonusEventTag" class="show-bonus-event AUTO_REDEEM"></div>
+		<span id="signupBonusEventTag" class=""></span>
+		<span id="dailyMissionBonusEventTag" class=""></span>
+		<span id="rebateTag" class="REBATE-promoSticky">
+            <span id="tagRebateRatio"></span>
+        </span>
+		<span id="noWagerCountTag" class="show-wager"></span>
+		<li id="jackpotGameTemplate" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box 4" id="gameTagArea">
+				<img id="liImg" class="game-icon" src="" />
+				<span class="show-jackpot-MHB">
+					<p class="txt-MHB" id="targetAmt"></p>
+					<p class="txt-number" id="accumulatedAmt"></p>
+				</span>
+			</div>
+			<div class="ul-gameIcon-txt 4" id="gameTxtArea">
+				<p id="gameNameP" class="txt-gameName"></p>
+			</div>
+		</li>
+
+		<div id="gameJackpotTemplate" style="display:none">
+			<!-- tab jackpot -->
+			<div id="jackpotBoxTemplate" class="txt-number" >
+				<b id="stickerGrandTemplate" platform="" gameType=""></b>
+			</div>
+			<div id="jackpotTabTemplate" class="nav-item nav-link" href="#firsttab" data-bs-toggle="tab" data-bs-toggle="tab" role="tab" aria-selected="true" onclick="JackpotHandler.setJackpotSticker(this)">
+				<div id='imgPlatformLogo' class="img-platform-logo">
+					<i id="platformIcon" class=""></i>
+				</div>
+				<i id="gameHallGameTypeIcon"></i>
+			</div>
+			<div class="tab-pane fade" id="tabContentTemplate" role="tabpanel">
+				<ul id="gameWrapperUl" class="section-ul game-list-ul ul-gameList"></ul>
+			</div>
+			<li id="tabJackpotGameTemplate" onclick="GameHallHandler.openLoginPopup(this)" >
+				<div class="ul-gameIcon-box" id="gameTagArea">
+				<span class="show-jackpot-MHB">
+					<p class="txt-MHB" id="targetAmt"></p>
+					<p class="txt-number" id="accumulatedAmt"></p>
+				</span>
+					<img id="gameImg" class="game-icon" src="">
+				</div>
+				<div class="ul-gameIcon-txt 5" id="gameTxtArea">
+					<p id="platformNameP" class="txt-platform-name"></p>
+					<p id="gameName" class="txt-gameName"></p>
+				</div>
+			</li>
+			<!-- tab jackpot -->
+		</div>
+
+		<div class="div-tb" id="jackpotDivTb"></div>
+		<div class="td" id="jackpotTd">
+			<div class="big-jackpot" id="jackpotTemplate">
+				<div class="JP-promoSticky" id="jpStickyDiv" style="display: none"></div>
+				<i id="platformIcon"></i>
+				<a href="javascript:void(0)" id="jackpotWinner" class="jackpotList-btn">
+					<img id="gameHallGameTypeIcon" src="" alt="" class="icon-ball"/>
+					<span id="gameHallGrand_Platform_GameType" class="1024">0</span>
+				</a>
+			</div>
+			<div class="section-ul" id="jackpotGamePage">
+				<ul class="game-icon ul-gameList" id="jackpotGameUl">
+				</ul>
+			</div>
+		</div>
+
+		<div id="homeGameTemplate" class="">
+			<dl id="homeGameDL">
+				<dt id="homeGameDT" style="display:none;"></dt>
+			</dl>
+			<ul class="game-icon btn-effect ul-gameList" id="homeGameUL">
+			</ul>
+		</div>
+		<div class="swiper-slide" id="hotTableGameTemplate" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box" id="gameTagArea">
+				<img id="tableImg" data-src="" class="game-icon swiper-lazy">
+			</div>
+			<div class="ul-gameIcon-txt 6" id="gameTxtArea">
+				<p id="tableNameP" class="txt-gameName"></p>
+				<p id="currencyRatio" class="txt-rate  PHP"></p>
+			</div>
+		</div>
+
+
+		<dd id="moreGameDD">
+			<a id="moreGame" href="javascript:void(0)" >More Games</a>
+		</dd>
+		<span id="jackpotGameTag" class="show-jackpot"></span>
+		<span id="hotIcon" class="show-hot"></span>
+		<span id="newIcon" class="show-new"></span>
+		<li id="gameTemplate" class="game" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box 1" id="gameTagArea">
+				<img id="liImg" class="game-icon" src="" />
+			</div>
+			<div class="ul-gameIcon-txt 1" id="gameTxtArea">
+				<p id="platformName" class="txt-platform-name"></p>
+				<p id="gameNameP" class="txt-gameName"></p>
+			</div>
+		</li>
+		<li id="casinoTableTemplate" class="" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box" id="gameTagArea">
+
+				<p id='imgPlatformLogo' class="img-logo"></p>
+				
+				<p id="tableNameP" class="txt-gameName"></p>
+				<img id="tableImg" class="game-icon" src="">
+			</div>
+			<div class="ul-gameIcon-txt" id="gameTxtArea">
+			</div>
+		</li>
+
+		<p id="platformNameTemplate" class="txt-platform-name"></p>
+		<li id="entryGameTemplate" onclick="GameHallHandler.openLoginPopup(this)">
+			<div class="ul-gameIcon-box" id="gameTagArea">
+				<img id="liImg" class="game-icon" src="" />
+			</div>
+		</li>
+
+	</div>
+</div>
+
+<div class="social-media-Box" >
+	
+	
+	<ul class="contact-menu social-media">
+		
+		<li id="contact-menu0" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-html="true" title='MWCASH WHATSAPP<br>'>
+			<div style="display:none" id="qrcode0" value="https://chat.whatsapp.com/JhWohpJftvT3GEN2EstaWp"></div>
+			<a href="javascript:void(0)" onclick="window.open('https://chat.whatsapp.com/JhWohpJftvT3GEN2EstaWp')">
+				
+				<i class="icon icon-whatsapp"></i>
+				
+				<div class="tit">WhatsApp</div>
+				<span>MWCASH WHATSAPP</span>
+			</a>
+		</li>
+		
+		<li id="contact-menu1" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-html="true" title='MWCASH FB<br>'>
+			<div style="display:none" id="qrcode1" value="https://www.facebook.com/mwcashofficial"></div>
+			<a href="javascript:void(0)" onclick="window.open('https://www.facebook.com/mwcashofficial')">
+				
+				<i class="icon icon-facebook"></i>
+				
+				<div class="tit">Facebook</div>
+				<span>MWCASH FB</span>
+			</a>
+		</li>
+		
+		<li id="contact-menu2" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-html="true" title='MWCASH VIBER<br>'>
+			<div style="display:none" id="qrcode2" value="https://invite.viber.com/?g2=AQB26gRH3ZN9SFFwYsj%2BFs97bunVKmnocdg%2Ba7MXGvD8ddOsvqJOQQHIEx%2BrK6Yv"></div>
+			<a href="javascript:void(0)" onclick="window.open('https://invite.viber.com/?g2=AQB26gRH3ZN9SFFwYsj%2BFs97bunVKmnocdg%2Ba7MXGvD8ddOsvqJOQQHIEx%2BrK6Yv')">
+				
+				<i class="icon icon-viber"></i>
+				
+				<div class="tit">Viber</div>
+				<span>MWCASH VIBER</span>
+			</a>
+		</li>
+		
+		<li id="contact-menu3" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-html="true" title='MWCASH TG<br>'>
+			<div style="display:none" id="qrcode3" value="https://t.me/MWCashofficial2"></div>
+			<a href="javascript:void(0)" onclick="window.open('https://t.me/MWCashofficial2')">
+				
+				<i class="icon icon-telegram"></i>
+				
+				<div class="tit">Telegram</div>
+				<span>MWCASH TG</span>
+			</a>
+		</li>
+		
+		<li id="contact-menu4" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-html="true" title='MWCASH IG<br>'>
+			<div style="display:none" id="qrcode4" value="https://www.instagram.com/mwcash_official"></div>
+			<a href="javascript:void(0)" onclick="window.open('https://www.instagram.com/mwcash_official')">
+				
+				<i class="icon icon-instagram"></i>
+				
+				<div class="tit">Instagram</div>
+				<span>MWCASH IG</span>
+			</a>
+		</li>
+		
+	</ul>
+	
+</div>
+<!-- ============================= -->
+<div class="modal-box hide" id="platform-modal">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<h5 class="modal-title" id="modalLabel">Please select bet limit</h5>
+			<button type="button" class="close" onclick = "PopupUtil.closeModal('#platform-modal')">
+				<i class="icon icon-close"></i>
+			</button>
+		</div>
+	</div>
+</div>
+
+
+<!-----Jackpot-winner-List----->
+<div class="modal-box modal-jpList hide" id="jackpotWinnerList">
+	<!-- ------------------------ -->
+	<!-- Modal Mask -->
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<div class="modal-main-title" id="jpTitle">
+				<i id="gameTypeIcon"></i>
+				<img src="https://img.bdimg.xyz/theme/images/src-common/JACKPOT-img/jackpotList_title.webp" alt="">
+			</div>
+			<button type="button" class="close" aria-label="Close" id="closeBtn">
+				<img src="https://img.bdimg.xyz/theme/images/src-common/JACKPOT-img/jackpot-close.webp" alt="">
+			</button>
+		</div>
+		<div class="modal-layout" id="jpWinnerLayout">
+			<ul class="modal-layoutList" id="jpWinnerLayoutList">
+				<div class="modal-subTitle">
+					<p>Name / Date</p>
+					<p>Jackpot Win</p>
+					<p class="extraBonusDiv">Extra Bonus</p>
+				</div>
+				<li class="modal-layoutItem" id="templateWinnerInfo" style = "display:none">
+					<div>
+						<span id="templateJpWinName" class="txt-player"></span>
+						<span id="templateJpWinDate" class="txt-date"></span>
+					</div>
+					<div class="win-bonus" id="templateWinbonus">
+						<p id="templateCurrencySymbol" class="txt-bonus">
+						</p>
+					</div>
+					<div class="win-percent" id="winPercent">
+						<p class="txt-percent" id="jackpotExtraRatio"></p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!-- ============================= -->
+
+<ul id="ulGameIconTemplate" class="normalGameList game-icon ul-gameList col-7" style="display:none;"></ul>
+<ul id="casinoTableWrapperTemplate" class="game-icon btn-effect list-gametable ul-gameList"></ul>
+
+<div class="modal-box modal-loginBox hide" id="modal-loginNew" style="display: none;">
+	<div class="modal-mask"></div>
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+	$j(document).ready(function () {
+		$j("#closeModalLogin").click(function(){
+			const modalLogin = $j('#modal-loginNew');
+			if(modalLogin.length > 0){
+				PopupUtil.closeModal('#modal-loginNew');
+
+				const swiperEl = $j("#featureSwiper");
+				const slidesCount = swiperEl.find(".swiper-slide").length;
+
+				if (slidesCount < 5) {
+					swiperEl.find(".swiper-slide").css({justifyContent: 'center'});
+				}
+				const useLoop = slidesCount >= 5;
+				new Swiper("#featureSwiper", {
+					slidesPerView: Math.min(slidesCount, 5),
+					spaceBetween: 10,
+					centeredSlides: useLoop,
+					loop: useLoop,
+					// 關鍵修改：大幅增加 loopedSlides 數量
+					loopedSlides: useLoop ? Math.max(slidesCount * 2, 10) : undefined,
+					speed: useLoop ? 3500 : 300,
+					autoplay: useLoop ? {
+						delay: 0,
+						disableOnInteraction: false,
+					} : false,
+
+					freeMode: !useLoop && slidesCount > 5,
+					freeModeMomentum: false,
+
+					allowTouchMove: true,
+					touchRatio: slidesCount <= 5 ? 0.5 : 1,
+					resistance: false,
+
+					watchSlidesProgress: true,
+					watchSlidesVisibility: true,
+
+					breakpoints: {
+						768: {
+							slidesPerView: Math.min(slidesCount, 7),
+							freeMode: !useLoop && slidesCount > 8,
+							touchRatio: slidesCount <= 7 ? 0.5 : 1,
+							// 桌面版也增加
+							loopedSlides: useLoop ? Math.max(slidesCount * 2, 14) : undefined,
+						}
+					}
+				});
+			}
+		})
+
+		buildLoginQrcode(5);
+
+	});
+
+	function changeLanguage(el) {
+		let lang = $j(el).val();
+		window.onbeforeunload = null;
+		window.location = '/index.jsp' + '?lang=' + lang;
+	}
+
+	function buildLoginQrcode(count) {
+		for (let i = 0; i < count; i++) {
+			let qrCodeId = "#loginQrcode" + i;
+			$j(qrCodeId).qrcode({
+				text: $j(qrCodeId).attr("value"),
+				render: "image",
+				size: "100",
+				quiet: 2,
+				id: "loginQrcode-image" + i
+			});
+		}
+	}
+
+	
+
+	
+</script>
+<div class="modal-main" >
+	<div class="modal-top">
+		<div class="language-select">
+			<select id="selectLang" class="form-control language" onchange="changeLanguage(this)">
+				
+				<option value="en" selected> English </option>
+				
+				<option value="cn" > 中文 </option>
+				
+				<option value="tl" > Tagalog </option>
+				
+			</select>
+		</div>
+		<button type="button" class="close" aria-label="Close"  id="closeModalLogin">
+			<i class="icon-close"></i>
+		</button>
+	</div>
+	<div class="modal-layout">
+		<img class="img-logo" src="/service/image/cache?type=LOGO&lang=en&isMobile=0&isAgent=0&brand=MWCASH&v=1669957046570" alt="logo">
+		
+
+		<div class="tab-content">
+			<!-- /password -->
+			<div class="tab-pane fade show active" id="login" role="tabpanel" aria-labelledby="password-tab">
+				<div class="form-group">
+
+					<label for="account">Login Name</label>
+					<input type="text" id="account" class="form-control" placeholder="Login Name" tabindex="1" maxlength="20">
+					<label class="control-btn">
+						<input type="checkbox" id="rememberMe" tabindex="3" checked="checked"/>
+						<i class="icon-checked"></i>
+						<span class="txt-tooltip">
+                           Remember Me
+                        </span>
+					</label>
+				</div>
+				<div class="form-group">
+					<label for="password">Password</label>
+					<input type="password" id="password" class="form-control" tabindex="2" placeholder="Password" maxlength="15"/>
+					<label class="control-btn">
+						<input type="checkbox" id="toggleBtn"/>
+						<i class="icon-eye"></i>
+					</label>
+				</div>
+				
+				<a class="txt-link" href="/page/login/forgotPassword.jsp?lang=en">Forgot Password ?</a>
+				
+			</div>
+			<!-- /password -->
+
+			
+		</div>
+		<!-- 錯誤訊息 -->
+		<div class="txt-error" style="display: none">
+			<i class="icon-alert-triangle"></i>
+			<p id="errorMsg"></p>
+		</div>
+
+		<input type="hidden" name="valid" id="sessionKey" value="ab3c4aff-bdf0-4e34-b1cc-dde9eecaed1b"/>
+		<input type="hidden" id="webSite" name="webSite" value="MWCASH"/>
+
+		<!-- 登入按鈕 -->
+		<div class="btn-list">
+			<button id="loginBtn" class="btn btn-logIn" type="submit" value="submit" onclick="LoginHandler.playerLoginCheck()">
+				Login
+			</button>
+
+			
+			<button class="btn btn-signUp" id="signUpBtn"  onclick="window.location = 'https://www.mwcash888.co/code/88mw09?isShowDownloadApp=' + PageConfig.isShowDownloadApp; ">
+				
+				<i class="icon icon-user-plus"></i>
+				Sign Up
+			</button>
+			
+
+			
+		</div>
+
+		<!-- Social Media Links -->
+		
+		<ul class="social-media num-5">
+			
+
+			<li id="contact-menu0">
+				<a href="javascript:void(0)"
+					onclick="window.open('https://chat.whatsapp.com/JhWohpJftvT3GEN2EstaWp')">
+					
+					<i class="icon icon-whatsapp"></i>
+					
+					<div class="tit">WhatsApp</div>
+					<span>whatsapp</span>
+				</a>
+				<div class="contact-box" id="loginQrcode0" value="https://chat.whatsapp.com/JhWohpJftvT3GEN2EstaWp">
+					<div class="arrow"></div>
+					<div class="contact-box-inner">
+						whatsapp
+						<img class="" id="loginQrcode-image0" />
+					</div>
+				</div>
+
+			</li>
+
+			
+
+			<li id="contact-menu1">
+				<a href="javascript:void(0)"
+					onclick="window.open('https://www.facebook.com/mwcashofficial')">
+					
+					<i class="icon icon-facebook"></i>
+					
+					<div class="tit">Facebook</div>
+					<span>facebook</span>
+				</a>
+				<div class="contact-box" id="loginQrcode1" value="https://www.facebook.com/mwcashofficial">
+					<div class="arrow"></div>
+					<div class="contact-box-inner">
+						facebook
+						<img class="" id="loginQrcode-image1" />
+					</div>
+				</div>
+
+			</li>
+
+			
+
+			<li id="contact-menu2">
+				<a href="javascript:void(0)"
+					onclick="window.open('https://invite.viber.com/?g2=AQB26gRH3ZN9SFFwYsj%2BFs97bunVKmnocdg%2Ba7MXGvD8ddOsvqJOQQHIEx%2BrK6Yv')">
+					
+					<i class="icon icon-viber"></i>
+					
+					<div class="tit">Viber</div>
+					<span>viber</span>
+				</a>
+				<div class="contact-box" id="loginQrcode2" value="https://invite.viber.com/?g2=AQB26gRH3ZN9SFFwYsj%2BFs97bunVKmnocdg%2Ba7MXGvD8ddOsvqJOQQHIEx%2BrK6Yv">
+					<div class="arrow"></div>
+					<div class="contact-box-inner">
+						viber
+						<img class="" id="loginQrcode-image2" />
+					</div>
+				</div>
+
+			</li>
+
+			
+
+			<li id="contact-menu3">
+				<a href="javascript:void(0)"
+					onclick="window.open('https://t.me/MWCashofficial2')">
+					
+					<i class="icon icon-telegram"></i>
+					
+					<div class="tit">Telegram</div>
+					<span>telegram</span>
+				</a>
+				<div class="contact-box" id="loginQrcode3" value="https://t.me/MWCashofficial2">
+					<div class="arrow"></div>
+					<div class="contact-box-inner">
+						telegram
+						<img class="" id="loginQrcode-image3" />
+					</div>
+				</div>
+
+			</li>
+
+			
+
+			<li id="contact-menu4">
+				<a href="javascript:void(0)"
+					onclick="window.open('https://www.instagram.com/mwcash_official')">
+					
+					<i class="icon icon-instagram"></i>
+					
+					<div class="tit">Instagram</div>
+					<span>instagram</span>
+				</a>
+				<div class="contact-box" id="loginQrcode4" value="https://www.instagram.com/mwcash_official">
+					<div class="arrow"></div>
+					<div class="contact-box-inner">
+						instagram
+						<img class="" id="loginQrcode-image4" />
+					</div>
+				</div>
+
+			</li>
+
+			
+
+		</ul>
+		
+
+		<div class="badge-group">
+			<p>Our platform is most compatible with:</p>
+			<span class="badge">
+       			 <i class="icon icon-googlechrome"></i>
+       			 Google Chrome
+			</span>
+			<span class="badge">
+        		<i class="icon icon-safari"></i>
+        		Safari
+    		</span>
+		</div>
+	</div>
+</div>
+</div>
+
+<div class="fix-sticker-group" id="bonusEventListSticker"></div>
+
+<!-- POP Up Announcement -->
+<div class="modal-box modal-announcement hide" id="modal-announcement">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<label class="inputCheckbox" for="dont-show">
+				<input id="dont-show" type="checkbox" onclick="InboxUtils.readLoginAnnounce()">
+				<span>I've read</span>
+			</label>
+			<button type="button" class="close" aria-label="Close"  onclick="InboxUtils.closeLoginAnnounce()">
+				<i class="icon icon-close"></i>
+			</button>
+		</div>
+
+		<div id="announceContent" class="modal-layout">
+		</div>
+		
+	</div>
+</div>
+<dl id="announceTemplate">
+	<dt><span></span></dt>
+	<dd>
+		<a href="javascript:void(0)" style="display: none;"><img alt="" src="" style="display: none;"></a>
+		<p style="display: none;"></p>
+	</dd>
+</dl>
+
+<footer>
+	
+	<div class="footer-platform num-33">
+		
+		<img class='ACEWIN' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/ACEWIN-logo.webp'>
+		
+		<img class='BGAMING' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/BGAMING-logo.webp'>
+		
+		<img class='BNG' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/BNG-logo.webp'>
+		
+		<img class='BUFFALO' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/BUFFALO-logo.webp'>
+		
+		<img class='DG' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/DG-logo.webp'>
+		
+		<img class='EVOLUTION' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/EVOLUTION-logo.webp'>
+		
+		<img class='EVOPLAY' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/EVOPLAY-logo.webp'>
+		
+		<img class='FACHAI' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/FACHAI-logo.webp'>
+		
+		<img class='FANCYSPORT' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/FANCYSPORT-logo.webp'>
+		
+		<img class='GEMINI' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/GEMINI-logo.webp'>
+		
+		<img class='HACKSAW' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/HACKSAW-logo.webp'>
+		
+		<img class='HRG' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/HRG-logo.webp'>
+		
+		<img class='IDEALGAMING' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/IDEALGAMING-logo.webp'>
+		
+		<img class='ILOVEU' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/ILOVEU-logo.webp'>
+		
+		<img class='JDB' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/JDB-logo.webp'>
+		
+		<img class='JILI' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/JILI-logo.webp'>
+		
+		<img class='JOLLIPLAY' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/JOLLIPLAY-logo.webp'>
+		
+		<img class='JOLLISPORTS' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/JOLLISPORTS-logo.webp'>
+		
+		<img class='KINGMIDAS' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/KINGMIDAS-logo.webp'>
+		
+		<img class='MGGAMING' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/MGGAMING-logo.webp'>
+		
+		<img class='MGLIVE' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/MGLIVE-logo.webp'>
+		
+		<img class='NOLIMITCITY' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/NOLIMITCITY-logo.webp'>
+		
+		<img class='OCTOPLAY' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/OCTOPLAY-logo.webp'>
+		
+		<img class='POCKET' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/POCKET-logo.webp'>
+		
+		<img class='PLAYSTAR' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/PLAYSTAR-logo.webp'>
+		
+		<img class='PP' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/PP-logo.webp'>
+		
+		<img class='PPCASINO' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/PPCASINO-logo.webp'>
+		
+		<img class='RELAX' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/RELAX-logo.webp'>
+		
+		<img class='SEXYBCRT' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/SEXYBCRT-logo.webp'>
+		
+		<img class='WINFINITY' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/WINFINITY-logo.webp'>
+		
+		<img class='WM' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/WM-logo.webp'>
+		
+		<img class='YB' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/YB-logo.webp'>
+		
+		<img class='YGG' src='https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/120x80-fullname/YGG-logo.webp'>
+		
+	</div>
+	<div class="page-wrapper"><div class="page-footer-copyright"><div class="page-footer-promo-s"><span class="bank-transfer"><img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/LICENSE-POLICY-img/BANK-TRANSFER.png" alt=""></span><span class="GCash"><img src="https://img.bdimg.xyz/theme/images/src-common/PAYMENT-img/LOGO/GCASH-txt.png" alt=""></span><span class="PayMaya"><img src="https://img.bdimg.xyz/theme/images/src-common/PAYMENT-img/LOGO/PAYMAYA-txt.png" alt=""></span></div><div class="page-footer-promo-s"><a class="btn-img gamCare" href="https://www.gamcare.org.uk/" ><img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/LICENSE-POLICY-img/GAMECARE.png" alt=""></a><a class="btn-img BMM" href="https://bmm.com/" ><img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/LICENSE-POLICY-img/BMM.png" alt=""></a><a class="btn-img gameAssociate" href="https://gamingassociates.com/" ><img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/LICENSE-POLICY-img/GAMINGASSOCIATES.png" alt=""></a></div><div class="page-footer-promo-s"><!-- <div class="txt-support">Our platform is most compatible with the following program : <br/><span class="badge"> <img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/browser/chrome.png"> Google Chrome</span><span class="badge"> <img src="https://img.bdimg.xyz/theme/images/src-common/FOOTER-img/browser/safari.png"> Safari</span></div> --><div class="policy-area-menu"><a class="txt-link" onclick="GameHallUtils.openFooterIframe('RGP')" >Responsible Gaming Policy</a><a class="txt-link" onclick="GameHallUtils.openFooterIframe('21PLUS')" ><b>21+</b>Responsible Gaming</a><a class="txt-link" onclick="GameHallUtils.openFooterIframe('FAQ')" >FAQs</a></div><div class="page-footer-promo-s"><div class="txt-copyright">© MWCASH All rights Reserved</div><div class="web-function"><i class="icon-monitor"></i><i class="icon-tablet"></i><i class="icon-smartphone"></i><i class="icon-ios"></i><i class="icon-android"></i><i class="icon-windows"></i></div></div></div></div></div>
+</footer>
+
+
+
+
+<div class="modal-box modal-brandInfo hide" id="modal-FAQ">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<p>FAQs</p>
+			<button type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#modal-FAQ')">
+				<i class="icon-close"></i>
+			</button>
+		</div>
+		<div class="modal-layout">
+			<iframe frameborder="0" width="100%" height="500"></iframe>
+		</div>
+	</div>
+</div>
+
+
+
+
+<div class="modal-box modal-brandInfo hide" id="modal-21">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<p>21+ Responsible Gaming</p>
+			<button type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#modal-21')">
+				<i class="icon-close"></i>
+			</button>
+		</div>
+		<div class="modal-layout">
+			<iframe frameborder="0" width="100%" height="500"></iframe>
+		</div>
+	</div>
+</div>
+<div class="modal-box modal-brandInfo hide" id="modal-RGP">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<p>Responsible Gaming Policy</p>
+			<button type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#modal-RGP')">
+				<i class="icon-close"></i>
+			</button>
+		</div>
+		<div class="modal-layout">
+			<iframe frameborder="0" width="100%" height="500"></iframe>
+		</div>
+	</div>
+</div>
+
+
+
+<script type="text/javascript">
+	PageConfig.showBrandAppLink = false;
+	PageConfig.isShowDownloadApp = true;
+	
+	$j(document).ready(async function() {
+		let showDownloadAppPopup = true;
+		let downloadAppFooterLinkCount = 1;
+		let isInstallPWA = false;
+		const showInstallPWA = (event) => {
+			if (!isInstallPWA) {
+				$j('#downloadAppBox').prepend(`
+				<div class="app-group BRAND PWA">
+					<a class="downloadAPP" id="installPWA" href="javascript:void(0);">
+						<img src="https://img.bdimg.xyz/theme/media/APP-img/MWCASH/MWCASH.webp">
+						<span class="txt">Install Web APP</span>
+					</a>
+				</div>`);
+
+				$j('#downloadAppFooter').removeClass(`num-${downloadAppFooterLinkCount++}`)
+					.addClass(`num-${downloadAppFooterLinkCount}`);
+				isInstallPWA = true;
+			}
+			$j('#installPWA').off('click');
+			$j('#installPWA').click(event);
+		}
+		
+		if (typeof window.onbeforeinstallprompt === 'object' && !isPWA()) {
+			const installPWAPromise = new Promise(resolve => {
+				// 1. 宣告變數儲存事件
+				var deferredPrompt = null;
+				const hideInstallPWA = () => {
+					// 事件用過就不能再用了
+					deferredPrompt = null;
+					if (isInstallPWA) {
+						$j('#installPWA').parent().remove();
+						$j('#downloadAppFooter').removeClass(`num-${downloadAppFooterLinkCount--}`)
+							.addClass(`num-${downloadAppFooterLinkCount}`);
+						isInstallPWA = false;
+					}
+				}
+				window.addEventListener("beforeinstallprompt", (e) => {
+					console.log("PWA deferredPrompt init");
+					// 2. 停用 Chrome 67 前的公版提示視窗
+					e.preventDefault();
+					// 3. 記得把事件存起來，後續在安裝的流程上會需要
+					deferredPrompt = e;
+					const installPWAEvent = () => {
+						// 5. 點選按鈕後才觸發提示視窗
+						deferredPrompt.prompt();
+						// 6. 等待使用者確認或拒絕
+						deferredPrompt.userChoice.then((choiceResult) => {
+							// 7. 從 userChoice 的結果判斷是否安裝成功
+							if (choiceResult.outcome === "accepted") {
+								console.log("User accepted the A2HS prompt");
+								// 8. 點選後 "安裝按鈕" 隱藏 (也可以停用)
+								hideInstallPWA();
+								
+								$j(".VPN1111").hide();
+								
+							} else {
+								console.log("User dismissed the A2HS prompt");
+							}
+						});
+					}
+					// 4. 讓 "安裝按鈕" 顯示
+					showInstallPWA(installPWAEvent);
+					resolve();
+				});
+				// 透過網址列、瀏覽器元件自動的提示、瀏覽器中的選單進行安裝的話，開發者無法知道是否 App 已經被安裝，所以需要透過 appinstalled 這個事件。
+				window.addEventListener("appinstalled", () => {
+					// 安裝成功
+					console.log("PWA was installed");
+					// "安裝按鈕" 隱藏 (也可以停用)
+					hideInstallPWA();
+					
+					$j(".VPN1111").hide();
+					
+				});
+			});
+			const delayPromise = new Promise((resolve) => setTimeout(resolve, 5000));
+			await Promise.any([installPWAPromise, delayPromise])
+		}
+		
+		if (showDownloadAppPopup && downloadAppFooterLinkCount > 0 && true){
+			GameHallUtils.showDownloadAppFooter();
+		}
+	});
+</script>
+
+<!-- download-info -->
+<div id="downloadAppFooter" class="toast download-info num-1" role="alert" aria-live="assertive" aria-atomic="true"
+	data-autohide="false" style="display:none">
+	<a href="javascript:void(0);" class="close" data-bs-dismiss="toast" aria-label="Close"
+		onclick="GameHallUtils.closeDownloadAppFooter()">
+		<i class="icon-close"></i>
+	</a>
+	<div class="app-box" id="downloadAppBox">
+		
+		
+		<div class="app-group VPN1111">
+			<div class="tit">Boost your Speed for a Safer Surf !</div>
+			<a class="downloadAPP" onclick="GameHallUtils.openDownloadAppModal('modal-APP', '/page/login/downloadVpn1111.jsp')">
+				<img src="https://img.bdimg.xyz/theme/images/src-common/VPN1111/app-VPN1111.webp" alt="">
+				<span class="txt">Download APP</span>
+			</a>
+		</div>
+		
+	</div>
+</div>
+<div class="modal-box modal-brandInfo hide" id="modal-APP">
+	<div class="modal-mask"></div>
+	<div class="modal-main">
+		<div class="modal-top">
+			<p>Download APP</p>
+			<button type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#modal-APP')">
+				<i class="icon-close"></i>
+			</button>
+		</div>
+		<div class="modal-layout">
+			<iframe frameborder="0" width="100%" height="500"></iframe>
+		</div>
+	</div>
+</div>
+
+
+
+<div id="banking-btn" class="page-fix-bt">
+
+	
+	<button class="btn btn-promo" onclick="window.open('/page/login/promotionDispatch.jsp');">
+		<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/PROMO/gift-POPULAR.webp" alt="Promo">
+		<span>Promotion</span>
+	</button>
+	
+	
+	<button class="btn btn-reward" onclick="GameHallHandler.openLoginPopup(this)">
+		<img src="https://img.bdimg.xyz/theme/images/src-common/BONUSEVENT-img/REWARD/medal-POPULAR.webp" alt="Reward">
+		<span>Reward</span>
+	</button>
+	
+	
+	<button class="btn btn-deposit" onclick="GameHallHandler.openLoginPopup(this)">
+		<i class="icon icon-deposit"></i>
+		<span>CASH IN</span>
+	</button>
+	<button class="btn btn-withdraw" onclick="GameHallHandler.openLoginPopup(this)">
+		<i class="icon icon-receive"></i>
+		<span>CASH OUT</span>
+	</button>
+	
+	
+	<button class="btn btn-affiliate" path="/page/login/playerReferFriendsProgram.jsp" value="Refer a friend"
+			onclick="GameHallHandler.openLoginPopup(this)">
+		<img src="https://img.bdimg.xyz/theme/images/src-function/affiliate/refer-a-friend.webp" alt="Refer a Friend">
+		<span>Refer a friend</span>
+	</button>
+	
+	
+	
+</div>
+
+
+<script>
+	$j("li").on('click', function(){
+		if ($j(this)[0].hasAttribute("platform")) {
+			var s1 = $j(this).attr('platform')
+			gtag('event', 'click', {
+				'event_category': 'game_icon',
+				'event_label': s1.concat('_', $j(this).attr('game_code')),
+				'value': '' })
+		} else if ($j(this)[0].hasAttribute("class")) {
+			var s1 = $j(this).attr('class');
+			gtag('event', 'click', {
+				'event_category': 'menu',
+				'event_label': s1.concat('_', $j(this).attr('id')),
+				'value': '' })
+		}
+	});
+
+	$j(function () {
+		$j('.btn-close, .pop-overlay').click(function () {
+			$j('.pop_up-wrap, .pop-overlay').fadeOut();
+		});
+	});
+</script>
+
+
+
+
+
+
+
+<script id="liveChatScript" type="text/javascript">
+  window.__lc = window.__lc || {};
+  window.__lc.license = 14077068;
+  ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)};
+  var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){
+  i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},
+  get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");
+  return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){
+  var n=t.createElement("script");
+  n.async=!0,n.type="text/javascript",
+  n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};
+  !n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+</script>
+<noscript>
+<a href="https://www.livechatinc.com/chat-with/14077068/" rel="nofollow">Chat with us</a>,
+powered by <a href="https://www.livechatinc.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a>
+</noscript>
+
+
+<script type="text/javascript" defer src="/js/common/jscompKeeper.js?v=202509011555"></script>
+</body>
+
+<script type="text/javascript">
+	I18N.setResource({
+		
+		'gamehall.tab.livearenagames' : "Live Arena",
+		
+		'gamehall.tab.featuregames' : "gamehall.tab.featuregames",
+		
+		'gamehall.tab.livetablegames' : "gamehall.tab.livetablegames",
+		
+		'gamehall.tab.livegames' : "Casino",
+		
+		'gamehall.tab.jackpotgames' : "Jackpot",
+		
+		'gamehall.tab.newgames' : "New Games",
+		
+		'gamehall.tab.slotgames' : "Slots",
+		
+		'gamehall.tab.fhgames' : "Fishing",
+		
+		'gamehall.tab.rngtablegames' : "Table",
+		
+		'gamehall.tab.sportsgames' : "Sports",
+		
+		'gamehall.tab.lotterygames' : "Lottery",
+		
+		'gamehall.tab.arcadegames' : "Arcade",
+		
+		'gamehall.tab.mix_gametype_topgames' : "gamehall.tab.mix_gametype_topgames",
+		
+		'gamehall.tab.gametype_anchorgames' : "gamehall.tab.gametype_anchorgames",
+		
+		'gamehall.tab.challengegames' : "gamehall.tab.challengegames",
+		
+		'gamehall.tab.rankrecordgames' : "gamehall.tab.rankrecordgames",
+		
+		'gamehall.tab.freespingames' : "gamehall.tab.freespingames",
+		
+		'gamehall.tab.promogames' : "gamehall.tab.promogames",
+		
+		'gamehall.tab.mybonusgames' : "gamehall.tab.mybonusgames",
+		
+		'gamehall.tab.localgames' : "Local Game",
+		
+		'gamehall.tab.rewardgames' : "gamehall.tab.rewardgames",
+		
+		'gamehall.tab.searchgames' : "gamehall.tab.searchgames",
+		
+		'gamehall.tab.exclusivegames' : "EXCLUSIVE",
+		
+		'gamehall.tab.easy_svcasinogames' : "gamehall.tab.easy_svcasinogames",
+		
+		'gamehall.text.turnoverRequired':"Bet <b>{0}</b> before withdraw",
+		'player.menu.tournament':'Tournament',
+		'msg.error.account.passwordEmpty': "password is empty",
+		'msg.error.account.accountEmpty': "Username is empty",
+		'text.inbox.resend': "Resend",
+		'player.register.otpMessage': "A six digital code has sent to {0}. Please verify within 5mins.",
+		'player.register.otpNoticeInfo': "Please input OTP Code.",
+		'player.register.otpFormatInfo': "OTP Code must be 6 numeric characters.",
+		"month_1": 'Jan',
+		"month_2": 'Feb',
+		"month_3": 'Mar',
+		"month_4": 'Apr',
+		"month_5": 'May',
+		"month_6": 'Jun',
+		"month_7": 'Jul',
+		"month_8": 'Aug',
+		"month_9": 'Sep',
+		"month_10": 'Oct',
+		"month_11": 'Nov',
+		"month_12": 'Dec',
+		"month_0": 'Dec',
+		'msg.error.account.passwordEmpty': "password is empty",
+		'msg.error.account.accountEmpty': "Username is empty",
+		"week0": 'Sunday',
+		"week1": 'Monday',
+		"week2": 'Tuesday',
+		"week3": 'Wednesday',
+		"week4": 'Thursday',
+		"week5": 'Friday',
+		"week6": 'Saturday',
+		'player.live.enterlobby':'Enter the Lobby',
+		"cockfight.calendar" : 'Cockfight Calendar'
+	});
+</script>
+</html>
