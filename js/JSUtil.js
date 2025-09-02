@@ -246,7 +246,8 @@ var postAjax = function(options){
 
 		// possible session timeout reload page
 		if ( /html/.test(response.responseText) || /true/i.test(response.getResponseHeader('refreshPage'))) {
-			location.reload();
+			// location.reload(); // Disabled to prevent auto reload
+			console.log('Auto reload prevented - session timeout detected');
 		}
 		
 		// reset session key
@@ -588,7 +589,7 @@ if (typeof (ScrollUtil) == 'undefined') {
 
 	ScrollUtil.ScrollToTopAndRefreshPage = function(){
 		window.scrollTo({ top: 0, behavior: 'smooth' });
-		setTimeout(function(){ window.location.reload(); }, 500);
+		// setTimeout(function(){ window.location.reload(); }, 500); // Disabled to prevent auto reload
 	}
 }());
 
