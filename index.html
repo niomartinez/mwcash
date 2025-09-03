@@ -4532,12 +4532,44 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 			sessionStorage.setItem('mwcash_username', username);
 			sessionStorage.setItem('mwcash_remember', rememberMe);
 			
-			// Open MWCASH login page
+			// Open MWCASH login page with potential modal triggers
 			setTimeout(() => {
-				const mwcashUrl = 'https://www.mwcash888.com/';
-				window.open(mwcashUrl, '_blank', 'width=1200,height=800,scrollbars=yes,resizable=yes');
+				// Try different URL patterns that might open their login modal
+				const urlPatterns = [
+					'https://www.mwcash888.com/#modal-loginNew', // Try exact modal ID
+					'https://www.mwcash888.com/#login',
+					'https://www.mwcash888.com/?autoLogin=true',
+					'https://www.mwcash888.com/?openModal=login',
+					'https://www.mwcash888.com/?modal=loginNew',
+					'https://www.mwcash888.com/'
+				];
+				
+				const mwcashUrl = urlPatterns[0]; // Start with exact modal ID
+				console.log('Opening MWCASH URL:', mwcashUrl);
+				
+				const newWindow = window.open(mwcashUrl, '_blank', 'width=1200,height=800,scrollbars=yes,resizable=yes');
+				
+				// Try to trigger their login modal after page loads
+				if (newWindow) {
+					setTimeout(() => {
+						try {
+							// Since it's an exact copy, use the same function as ours
+							newWindow.eval("GameHallHandler.openLoginPopup('#modal-loginNew');");
+							console.log('Successfully triggered MWCASH login modal');
+						} catch (e) {
+							console.log('Cross-origin access blocked - cannot auto-trigger login modal:', e.message);
+							// Fallback: try URL with hash
+							try {
+								newWindow.location.hash = '#login';
+							} catch (e2) {
+								console.log('Cannot modify URL either');
+							}
+						}
+					}, 3000); // Wait 3 seconds for page to load
+				}
+				
 				PopupUtil.closeModal('#modal-loginNew');
-				showLoginInfo('Please complete your login on the MWCASH website. Your username has been saved for convenience.');
+				showLoginInfo('Opening MWCASH website. If the login modal doesn\'t open automatically, click the Login button on their site. Your username: ' + username);
 			}, 1000);
 
 		} catch (error) {
