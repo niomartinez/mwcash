@@ -1722,7 +1722,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 
 <div id="pageTop" class="header-navigation">
 	<div class="page-login-box">
-		<a class="btn-primary play-now-btn" href="javascript:void(0);" onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank');">PLAY NOW</a>
+		<a class="btn-primary play-now-btn pulsating-glow" href="javascript:void(0);" onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank');">PLAY NOW</a>
 	</div>
 	<div class="brand-logo-header">
 		<img src="img/mwcashlogo.png" alt="MW CASH" style="height: 40px;">
@@ -4812,7 +4812,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 </div>
 
 <!-- NEW ENGAGING PLAY NOW POPUP -->
-<div class="modal-box modal-loginBox hide" id="modal-playNow" style="display: none;">
+<div class="modal-box modal-loginBox hide animated-modal" id="modal-playNow" style="display: none;">
 	<div class="modal-mask"></div>
 	<div class="modal-main">
 		<div class="modal-top">
@@ -4847,7 +4847,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 				</div>
 				
 				<button onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank'); PopupUtil.closeModal('#modal-playNow');" 
-				        class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 18px; font-weight: bold; background: linear-gradient(135deg, #f7931e, #ff6b35); border: none; margin-bottom: 15px;">
+				        class="btn btn-primary popup-play-btn" style="width: 100%; padding: 15px; font-size: 18px; font-weight: bold; background: linear-gradient(135deg, #f7931e, #ff6b35); border: none; margin-bottom: 15px;">
 					🎮 START PLAYING NOW
 				</button>
 				
@@ -5237,113 +5237,296 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 
 
 
-<script id="liveChatScript" type="text/javascript">
-  window.__lc = window.__lc || {};
-  window.__lc.license = 14077068;
-  ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)};
-  var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){
-  i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},
-  get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");
-  return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){
-  var n=t.createElement("script");
-  n.async=!0,n.type="text/javascript",
-  n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};
-  !n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
-
-  // Fix LiveChat widget issues
-  window.addEventListener('load', function() {
-    setTimeout(function() {
-      // Fix LiveChat widget CSS conflicts
-      const liveChatFix = document.createElement('style');
-      liveChatFix.innerHTML = `
-        /* LiveChat widget fixes */
-        #livechat-widget-container,
-        [data-testid="chat-widget"],
-        [data-testid="minimized-widget"],
-        iframe[src*="livechatinc.com"] {
-          pointer-events: auto !important;
-          z-index: 2147483647 !important;
-          position: fixed !important;
-        }
-        
-        /* Fix widget button clickability */
-        [data-testid="chat-widget-button"],
-        [data-testid="widget-button"] {
-          pointer-events: auto !important;
-          cursor: pointer !important;
-          z-index: 2147483647 !important;
-        }
-        
-        /* Fix close button */
-        [data-testid="close-button"],
-        [data-testid="minimize-button"],
-        button[aria-label*="Close"],
-        button[aria-label*="Minimize"] {
-          pointer-events: auto !important;
-          cursor: pointer !important;
-          z-index: 2147483648 !important;
-          display: block !important;
-          visibility: visible !important;
-          opacity: 1 !important;
-        }
-        
-        /* Mobile fixes */
-        @media (max-width: 768px) {
-          [data-testid="chat-widget-button"],
-          [data-testid="close-button"],
-          [data-testid="minimize-button"] {
-            min-width: 48px !important;
-            min-height: 48px !important;
-            touch-action: manipulation !important;
-          }
-        }
-      `;
-      document.head.appendChild(liveChatFix);
-      
-      // JavaScript fixes for LiveChat
-      const fixWidget = () => {
-        const widgets = document.querySelectorAll(
-          '#livechat-widget-container, [data-testid="chat-widget"], [data-testid="minimized-widget"], iframe[src*="livechatinc.com"]'
-        );
-        
-        widgets.forEach(widget => {
-          if (widget) {
-            widget.style.pointerEvents = 'auto';
-            widget.style.zIndex = '2147483647';
-            widget.style.position = 'fixed';
-          }
-        });
-        
-        // Fix buttons specifically
-        const buttons = document.querySelectorAll(
-          '[data-testid="chat-widget-button"], [data-testid="widget-button"], [data-testid="close-button"], [data-testid="minimize-button"]'
-        );
-        
-        buttons.forEach(button => {
-          if (button) {
-            button.style.pointerEvents = 'auto';
-            button.style.cursor = 'pointer';
-            button.style.zIndex = '2147483648';
-            button.style.display = 'block';
-            button.style.visibility = 'visible';
-            button.style.opacity = '1';
-          }
-        });
-      };
-      
-      // Run fixes multiple times to catch dynamic content
-      fixWidget();
-      setTimeout(fixWidget, 2000);
-      setTimeout(fixWidget, 5000);
-      
-      // Observer for dynamic changes
-      const observer = new MutationObserver(fixWidget);
-      observer.observe(document.body, { 
-        childList: true, 
-        subtree: true 
+<!-- CUSTOM CHAT WIDGET (REPLACES LIVECHAT) -->
+<script>
+  // Completely block and remove LiveChat
+  window.__lc = null;
+  window.LiveChatWidget = null;
+  
+  // Aggressive LiveChat removal
+  const destroyLiveChat = () => {
+    // Remove the specific blocking container
+    const chatContainer = document.getElementById('chat-widget-container');
+    if (chatContainer) {
+      chatContainer.remove();
+    }
+    
+    // Remove all LiveChat related elements
+    const selectors = [
+      '#chat-widget-container',
+      'iframe[src*="livechatinc.com"]',
+      'iframe[name*="chat-widget"]',
+      'iframe[title*="LiveChat"]',
+      '[data-testid*="chat"]',
+      '[data-testid*="widget"]',
+      'div[class*="livechat"]',
+      'div[id*="livechat"]',
+      'script[src*="livechatinc.com"]'
+    ];
+    
+    selectors.forEach(selector => {
+      const elements = document.querySelectorAll(selector);
+      elements.forEach(el => {
+        el.remove();
       });
+    });
+  };
+
+  // Block LiveChat CSS and remove elements immediately
+  document.addEventListener('DOMContentLoaded', function() {
+    const liveChatBlock = document.createElement('style');
+    liveChatBlock.innerHTML = `
+      /* Completely hide and block LiveChat */
+      #chat-widget-container,
+      iframe[src*="livechatinc.com"],
+      iframe[name*="chat-widget"],
+      iframe[title*="LiveChat"],
+      [data-testid*="chat"],
+      [data-testid*="widget"],
+      div[class*="livechat"],
+      div[id*="livechat"] {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        z-index: -9999 !important;
+      }
+    `;
+    document.head.appendChild(liveChatBlock);
+    
+    // Destroy immediately and repeatedly
+    destroyLiveChat();
+    setTimeout(destroyLiveChat, 500);
+    setTimeout(destroyLiveChat, 1000);
+    setInterval(destroyLiveChat, 2000);
+  });
+
+  // Create custom chat widget after page loads
+  window.addEventListener('load', function() {
+    // Final cleanup before adding our widget
+    setTimeout(destroyLiveChat, 100);
+    
+    // Create circular chat button with MWCASH logo
+    const customChatButton = document.createElement('div');
+    customChatButton.id = 'mwcash-chat-widget';
+    customChatButton.innerHTML = `
+      <div class="chat-circle">
+        <img src="img/mwcashlogo.png" alt="Chat" class="chat-logo">
+        <div class="chat-pulse"></div>
+      </div>
+    `;
+    
+    customChatButton.style.cssText = `
+      position: fixed !important;
+      bottom: 20px !important;
+      right: 20px !important;
+      z-index: 9999999 !important;
+      cursor: pointer !important;
+      user-select: none !important;
+    `;
+    
+    // Style the circular chat button
+    const chatButtonStyle = document.createElement('style');
+    chatButtonStyle.innerHTML = `
+      #mwcash-chat-widget .chat-circle {
+        width: 60px !important;
+        height: 60px !important;
+        background: #222222 !important;
+        border-radius: 50% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        box-shadow: 0 4px 20px rgba(34, 34, 34, 0.4) !important;
+        transition: all 0.3s ease !important;
+        position: relative !important;
+        overflow: hidden !important;
+      }
       
-    }, 1000);
+      #mwcash-chat-widget .chat-logo {
+        width: 45px !important;
+        height: auto !important;
+        filter: brightness(0) invert(1) !important;
+      }
+      
+      /* Pulsating glow animation for main PLAY NOW button */
+      @keyframes pulsate-glow {
+        0% {
+          box-shadow: 0 0 5px rgba(247, 147, 30, 0.7), 0 0 10px rgba(247, 147, 30, 0.4), 0 0 15px rgba(247, 147, 30, 0.2);
+          transform: scale(1);
+        }
+        50% {
+          box-shadow: 0 0 15px rgba(247, 147, 30, 1), 0 0 25px rgba(247, 147, 30, 0.8), 0 0 35px rgba(247, 147, 30, 0.6);
+          transform: scale(1.05);
+        }
+        100% {
+          box-shadow: 0 0 5px rgba(247, 147, 30, 0.7), 0 0 10px rgba(247, 147, 30, 0.4), 0 0 15px rgba(247, 147, 30, 0.2);
+          transform: scale(1);
+        }
+      }
+      
+      .pulsating-glow {
+        animation: pulsate-glow 2s ease-in-out infinite !important;
+      }
+      
+      /* Popup modal animations */
+      @keyframes modal-bounce-in {
+        0% {
+          opacity: 0;
+          transform: scale(0.3) translate(-50%, -50%);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.05) translate(-50%, -50%);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) translate(-50%, -50%);
+        }
+      }
+      
+      @keyframes popup-button-pulse {
+        0% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 rgba(247, 147, 30, 0.7);
+        }
+        70% {
+          transform: scale(1.05);
+          box-shadow: 0 0 0 10px rgba(247, 147, 30, 0);
+        }
+        100% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 rgba(247, 147, 30, 0);
+        }
+      }
+      
+      .animated-modal.show .modal-main {
+        animation: modal-bounce-in 0.6s ease-out;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      
+      .popup-play-btn {
+        animation: popup-button-pulse 2s ease-in-out infinite;
+        transition: all 0.3s ease !important;
+      }
+      
+      .popup-play-btn:hover {
+        transform: scale(1.08) !important;
+        background: linear-gradient(135deg, #ff8c00, #ff4500) !important;
+        box-shadow: 0 5px 25px rgba(247, 147, 30, 0.6) !important;
+      }
+      
+      /* Additional modal content animations */
+      .animated-modal .modal-title {
+        animation: slideInDown 0.8s ease-out 0.2s both;
+      }
+      
+      .animated-modal .img-logo {
+        animation: bounceIn 1s ease-out 0.4s both;
+      }
+      
+      @keyframes slideInDown {
+        0% {
+          opacity: 0;
+          transform: translateY(-30px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      @keyframes bounceIn {
+        0% {
+          opacity: 0;
+          transform: scale(0.3);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.05);
+        }
+        70% {
+          transform: scale(0.9);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      
+      #mwcash-chat-widget .chat-pulse {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        border-radius: 50% !important;
+        background: rgba(255, 255, 255, 0.3) !important;
+        animation: chatPulse 2s infinite !important;
+        pointer-events: none !important;
+      }
+      
+      @keyframes chatPulse {
+        0% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1.4);
+          opacity: 0;
+        }
+      }
+      
+      #mwcash-chat-widget .chat-circle:hover {
+        transform: scale(1.1) !important;
+        box-shadow: 0 6px 25px rgba(247, 147, 30, 0.6) !important;
+      }
+      
+      /* Mobile responsive */
+      @media (max-width: 768px) {
+        #mwcash-chat-widget {
+          bottom: 15px !important;
+          right: 15px !important;
+        }
+        
+        #mwcash-chat-widget .chat-circle {
+          width: 55px !important;
+          height: 55px !important;
+        }
+        
+        #mwcash-chat-widget .chat-logo {
+          width: 30px !important;
+        }
+      }
+    `;
+    document.head.appendChild(chatButtonStyle);
+    
+    // Add click handler to show PLAY NOW modal
+    customChatButton.onclick = function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      PopupUtil.openModal('#modal-playNow');
+    };
+    
+    // Add to page
+    document.body.appendChild(customChatButton);
+    
+    // Final cleanup after our widget is added
+    setTimeout(destroyLiveChat, 1000);
+  });
+
+  // Observer to catch any new LiveChat elements
+  const observer = new MutationObserver(() => {
+    destroyLiveChat();
+  });
+  
+  document.addEventListener('DOMContentLoaded', () => {
+    observer.observe(document.body, { 
+      childList: true, 
+      subtree: true 
+    });
   });
 </script>
 <noscript>
