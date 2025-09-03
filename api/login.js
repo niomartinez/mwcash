@@ -43,27 +43,42 @@ export default async function handler(req, res) {
     console.log('Attempting login for user:', username);
     console.log('Form data:', Object.fromEntries(formData));
 
-    const response = await fetch('https://www.mwcash888.com/auth/player/login', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-        'X-Requested-With': 'XMLHttpRequest',
-        'Accept': 'application/json, text/javascript, */*; q=0.01',
-        'Accept-Language': 'en-US,en;q=0.9',
-        'Accept-Encoding': 'gzip, deflate, br, zstd',
-        'Origin': 'https://www.mwcash888.com',
-        'Referer': 'https://www.mwcash888.com/',
-        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
-        'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
-        'sec-ch-ua-mobile': '?0',
-        'sec-ch-ua-platform': '"macOS"',
-        'sec-fetch-dest': 'empty',
-        'sec-fetch-mode': 'cors',
-        'sec-fetch-site': 'same-origin',
-        'priority': 'u=1, i'
-      },
-      body: formData.toString()
-    });
+    // Try direct request first, then fallback to CORS proxy
+    let response;
+    try {
+      response = await fetch('https://www.mwcash888.com/auth/player/login', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+          'X-Requested-With': 'XMLHttpRequest',
+          'Accept': 'application/json, text/javascript, */*; q=0.01',
+          'Accept-Language': 'en-US,en;q=0.9',
+          'Accept-Encoding': 'gzip, deflate, br, zstd',
+          'Origin': 'https://www.mwcash888.com',
+          'Referer': 'https://www.mwcash888.com/',
+          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+          'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+          'sec-ch-ua-mobile': '?0',
+          'sec-ch-ua-platform': '"macOS"',
+          'sec-fetch-dest': 'empty',
+          'sec-fetch-mode': 'cors',
+          'sec-fetch-site': 'same-origin',
+          'priority': 'u=1, i'
+        },
+        body: formData.toString()
+      });
+    } catch (directError) {
+      console.log('Direct request failed, trying CORS proxy...', directError.message);
+      
+      // Fallback to CORS proxy
+      response = await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent('https://www.mwcash888.com/auth/player/login'), {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+        },
+        body: formData.toString()
+      });
+    }
 
     const responseText = await response.text();
     console.log('Response status:', response.status);
