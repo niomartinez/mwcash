@@ -1,17 +1,6 @@
-@font-face {
-  font-family: 'icomoon';
-  src:  url('../fonts/icomoon.eot?5nimxu');
-  src:  url('../fonts/icomoon.eot?5nimxu#iefix') format('embedded-opentype'),
-    url('../fonts/icomoon.ttf?5nimxu') format('truetype'),
-    url('../fonts/icomoon.woff?5nimxu') format('woff'),
-    url('../fonts/icomoon.svg?5nimxu#icomoon') format('svg');
-  font-weight: normal;
-  font-style: normal;
-  font-display: block;
-}
+/* icomoon font disabled - using Font Awesome fallback */
 
 [class^="icon-"], [class*=" icon-"] {
-  /* use !important to prevent issues with browser extensions that change fonts */
   font-family: 'icomoon' !important;
   speak: never;
   font-style: normal;
@@ -19,8 +8,6 @@
   font-variant: normal;
   text-transform: none;
   line-height: 1;
-
-  /* Better Font Rendering =========== */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -1776,4 +1763,71 @@ body .modal-top .close .icon-close:before {
   transform: translateY(-50%);
   font-size: 14px;
   font-weight: 500;
+}
+
+/* Social Media Glow Animation - Remove QR Code Hover Effects */
+.social-media-Box .contact-menu.social-media li a:hover .icon,
+.social-media .contact-menu li a:hover .icon,
+ul.social-media li a:hover .icon {
+    animation: socialGlow 1.5s ease-in-out infinite alternate !important;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.6) !important;
+}
+
+@keyframes socialGlow {
+    from {
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+    }
+    to {
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+    }
+}
+
+/* Hide QR code tooltips and contact boxes */
+.contact-box,
+div[id*="qrcode"],
+div[id*="loginQrcode"],
+img[id*="qrcode"],
+[data-bs-toggle="tooltip"]::before,
+[data-bs-toggle="tooltip"]::after,
+.tooltip,
+.bs-tooltip-top,
+.bs-tooltip-bottom,
+.bs-tooltip-left,
+.bs-tooltip-right {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+/* Completely disable Bootstrap tooltips on social media elements */
+.social-media [data-bs-toggle="tooltip"],
+.social-media-Box [data-bs-toggle="tooltip"] {
+    pointer-events: none !important;
+}
+
+/* Block all tooltip creation */
+[data-bs-toggle="tooltip"]:hover::before,
+[data-bs-toggle="tooltip"]:hover::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Also hide any dynamically generated tooltip content */
+.tooltip-inner,
+.arrow,
+div[id*="tooltip"],
+div[class*="tooltip"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Remove tooltip attributes to prevent undefined QR codes */
+li[data-bs-toggle="tooltip"] {
+    pointer-events: auto !important;
+}
+
+/* Ensure social media icons maintain their hover effects but hide text */
+.contact-menu.social-media li a:hover span,
+.follow-menu.social-media li a:hover span {
+    display: none !important;
 }
