@@ -1,33 +1,32 @@
 {
-  "rewrites": [
+  "version": 2,
+  "public": true,
+  "builds": [
     {
-      "source": "/sitemap.xml",
-      "destination": "/api/sitemap.xml"
+      "src": "index.html",
+      "use": "@vercel/static"
     }
   ],
-  "headers": [
+  "routes": [
     {
-      "source": "/robots.txt",
-      "headers": [
-        {
-          "key": "Content-Type", 
-          "value": "text/plain; charset=utf-8"
-        }
-      ]
+      "src": "/sitemap.xml",
+      "dest": "/public/sitemap.xml",
+      "headers": {
+        "Content-Type": "application/xml; charset=utf-8",
+        "Cache-Control": "public, max-age=86400"
+      }
+    },
+    {
+      "src": "/robots.txt", 
+      "dest": "/public/robots.txt",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
     }
   ],
-  "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "mwcash888.ph"
-        }
-      ],
-      "destination": "https://www.mwcash888.ph/$1",
-      "permanent": true
-    }
-  ]
+  "trailingSlash": false
 }
