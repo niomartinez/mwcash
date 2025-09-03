@@ -4678,7 +4678,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 			</button>
 
 			
-			<button class="btn btn-signUp" id="signUpBtn" onclick="window.location = 'https://www.mwcash888.co/code/88mw09?isShowDownloadApp=' + PageConfig.isShowDownloadApp; ">
+			<button class="btn btn-signUp" id="signUpBtn" onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank');">
 				
 				<i class="icon icon-user-plus"></i>
 				Sign Up
@@ -5249,6 +5249,72 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
   n.async=!0,n.type="text/javascript",
   n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};
   !n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+
+  // Fix LiveChat widget positioning and clickability issues
+  window.addEventListener('load', function() {
+    // Ensure LiveChat widget has proper z-index and doesn't interfere with page elements
+    const liveChatStyle = document.createElement('style');
+    liveChatStyle.innerHTML = `
+      /* Fix LiveChat widget z-index and positioning issues */
+      #livechat-full-view, 
+      #livechat-widget-container, 
+      [data-livechat],
+      .livechat-widget {
+        z-index: 999999 !important;
+        pointer-events: auto !important;
+        position: fixed !important;
+      }
+      
+      /* Ensure close button is clickable */
+      #livechat-full-view .livechat-close,
+      .livechat-widget .livechat-close,
+      [data-livechat] .close,
+      [data-livechat] .minimize {
+        pointer-events: auto !important;
+        z-index: 9999999 !important;
+        cursor: pointer !important;
+        background: rgba(255,255,255,0.1) !important;
+        border-radius: 50% !important;
+        width: 30px !important;
+        height: 30px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      
+      /* Mobile specific fixes */
+      @media (max-width: 768px) {
+        #livechat-full-view,
+        .livechat-widget {
+          z-index: 999999 !important;
+          position: fixed !important;
+          pointer-events: auto !important;
+        }
+        
+        #livechat-full-view .livechat-close,
+        .livechat-widget .livechat-close {
+          min-width: 44px !important;
+          min-height: 44px !important;
+          touch-action: manipulation !important;
+        }
+      }
+    `;
+    document.head.appendChild(liveChatStyle);
+
+    // Additional JavaScript fix for chat widget
+    if (window.LiveChatWidget) {
+      window.LiveChatWidget.on('ready', function() {
+        // Ensure widget is properly positioned and clickable
+        setTimeout(function() {
+          const chatWidgets = document.querySelectorAll('[data-livechat], #livechat-full-view, .livechat-widget');
+          chatWidgets.forEach(function(widget) {
+            widget.style.pointerEvents = 'auto';
+            widget.style.zIndex = '999999';
+          });
+        }, 1000);
+      });
+    }
+  });
 </script>
 <noscript>
 <a href="https://www.livechatinc.com/chat-with/14077068/" rel="nofollow">Chat with us</a>,
