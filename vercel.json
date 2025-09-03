@@ -6,6 +6,10 @@
         {
           "key": "Content-Type",
           "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
         }
       ]
     },
@@ -19,5 +23,18 @@
       ]
     }
   ],
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mwcash888.ph"
+        }
+      ],
+      "destination": "https://www.mwcash888.ph/$1",
+      "permanent": true
+    }
+  ]
 }
