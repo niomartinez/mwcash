@@ -4457,6 +4457,97 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 		window.location = '/index.html' + '?lang=' + lang;
 	}
 
+	async function handleMWCashLogin() {
+		try {
+			// Get form values
+			const username = $j('#account').val();
+			const password = $j('#password').val();
+			const rememberMe = $j('#rememberMe').prop('checked');
+
+			// Basic validation
+			if (!username || !password) {
+				showLoginError('Please enter both username and password');
+				return;
+			}
+
+			// Show loading
+			$j('#loginBtn').prop('disabled', true).text('Logging in...');
+
+			// Call our proxy API
+			const response = await fetch('/api/login', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+				},
+				body: JSON.stringify({
+					username: username,
+					password: password,
+					rememberMe: rememberMe
+				})
+			});
+
+			const result = await response.json();
+
+			if (result.success && result.data) {
+				// Parse the response data if it's a string
+				let loginData = result.data;
+				if (typeof loginData === 'string') {
+					try {
+						loginData = JSON.parse(loginData);
+					} catch (e) {
+						console.log('Response is not JSON:', loginData);
+					}
+				}
+
+				// Check if login was successful
+				if (loginData && loginData.status === '200') {
+					// Success - redirect to MWCASH with session
+					showLoginSuccess('Login successful! Redirecting...');
+					setTimeout(() => {
+						window.open('https://www.mwcash888.com/', '_blank');
+						// Optionally close the modal
+						PopupUtil.closeModal('#modal-loginNew');
+					}, 1500);
+				} else {
+					// Login failed
+					const errorMsg = loginData?.error || loginData?.message || 'Login failed';
+					showLoginError(errorMsg);
+				}
+			} else {
+				showLoginError(result.error || 'Login failed');
+			}
+
+		} catch (error) {
+			console.error('Login error:', error);
+			showLoginError('Connection error. Please try again.');
+		} finally {
+			// Reset button
+			$j('#loginBtn').prop('disabled', false).text('Login');
+		}
+	}
+
+	function showLoginError(message) {
+		const errorDiv = $j('#modal-loginNew .txt-error');
+		const errorMsg = $j('#modal-loginNew #errorMsg');
+		if (errorMsg.length) {
+			errorMsg.text(message);
+			errorDiv.show();
+		} else {
+			alert(message);
+		}
+	}
+
+	function showLoginSuccess(message) {
+		const errorDiv = $j('#modal-loginNew .txt-error');
+		const errorMsg = $j('#modal-loginNew #errorMsg');
+		if (errorMsg.length) {
+			errorMsg.text(message);
+			errorDiv.removeClass('txt-error').addClass('txt-success').show();
+		} else {
+			alert(message);
+		}
+	}
+
 	function buildLoginQrcode(count) {
 		for (let i = 0; i < count; i++) {
 			let qrCodeId = "#loginQrcode" + i;
@@ -4537,7 +4628,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 
 		<!-- 登入按鈕 -->
 		<div class="btn-list">
-			<button id="loginBtn" class="btn btn-logIn" type="submit" value="submit" onclick="LoginHandler.playerLoginCheck()">
+			<button id="loginBtn" class="btn btn-logIn" type="submit" value="submit" onclick="handleMWCashLogin()">
 				Login
 			</button>
 
