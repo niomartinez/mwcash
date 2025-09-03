@@ -19,10 +19,5 @@
       ]
     }
   ],
-  "trailingSlash": false,
-  "functions": {
-    "app/**/*": {
-      "runtime": "@vercel/static"
-    }
-  }
+  "trailingSlash": false
 }
