@@ -1722,12 +1722,7 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 
 <div id="pageTop" class="header-navigation">
 	<div class="page-login-box">
-		<a class="btn-primary" href="javascript:void(0);" onclick="GameHallHandler.openLoginPopup(this)">Login</a>
-		
-		<a class="btn-secondary" href="javascript:void(0);" onclick="window.location='https://www.mwcash888.co/code/88mw09?isShowDownloadApp=' + PageConfig.isShowDownloadApp;">Sign Up
-			
-		</a>
-		
+		<a class="btn-primary play-now-btn" href="javascript:void(0);" onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank');">PLAY NOW</a>
 	</div>
 	<div class="brand-logo-header">
 		<img src="img/mwcashlogo.png" alt="MW CASH" style="height: 40px;">
@@ -4407,6 +4402,15 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 			};
 		}
 
+		// Override GameHallHandler.openLoginPopup to show our PLAY NOW popup
+		if (typeof GameHallHandler !== 'undefined') {
+			GameHallHandler.openLoginPopup = function(element) {
+				console.log('Showing PLAY NOW popup instead of login');
+				PopupUtil.openModal('#modal-playNow');
+				return false;
+			};
+		}
+
 		// Override Enter key behavior in login modal
 		$j('#modal-loginNew input').off('keydown').on('keydown', function(e) {
 			if (e.which === 13 || e.keyCode === 13) {
@@ -4805,6 +4809,44 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
 		</div>
 	</div>
 </div>
+</div>
+
+<!-- NEW ENGAGING PLAY NOW POPUP -->
+<div class="modal-box modal-playNow hide" id="modal-playNow" style="display: none;">
+	<div class="modal-mask"></div>
+	<div class="modal-layout" style="max-width: 500px; text-align: center; padding: 30px; background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%); border-radius: 15px; color: white;">
+		<button type="button" class="close" aria-label="Close" onclick="PopupUtil.closeModal('#modal-playNow')" style="position: absolute; top: 15px; right: 20px; color: white; font-size: 24px; background: none; border: none; cursor: pointer;">
+			<i class="icon-close"></i>
+		</button>
+		
+		<div style="margin-top: 20px;">
+			<i class="fas fa-rocket" style="font-size: 48px; margin-bottom: 20px; color: #fff;"></i>
+			<h2 style="margin-bottom: 15px; font-size: 28px; font-weight: bold;">Ready to Win Big?</h2>
+			<p style="font-size: 18px; margin-bottom: 25px; line-height: 1.6;">
+				Join thousands of players winning amazing prizes every day! 
+				<br><strong>🎉 FREE signup bonus waiting for you!</strong>
+			</p>
+			
+			<div style="margin-bottom: 30px; padding: 20px; background: rgba(255,255,255,0.1); border-radius: 10px;">
+				<h3 style="margin-bottom: 10px; color: #fff200;">Why Players Love Us:</h3>
+				<ul style="list-style: none; padding: 0; text-align: left; max-width: 300px; margin: 0 auto;">
+					<li style="margin: 8px 0;"><i class="fas fa-check" style="color: #fff200; margin-right: 10px;"></i>Instant withdrawals</li>
+					<li style="margin: 8px 0;"><i class="fas fa-check" style="color: #fff200; margin-right: 10px;"></i>24/7 customer support</li>
+					<li style="margin: 8px 0;"><i class="fas fa-check" style="color: #fff200; margin-right: 10px;"></i>Huge game selection</li>
+					<li style="margin: 8px 0;"><i class="fas fa-check" style="color: #fff200; margin-right: 10px;"></i>Mobile-friendly</li>
+				</ul>
+			</div>
+			
+			<button onclick="window.open('https://www.mwc888.net/code/88wsnhs1', '_blank'); PopupUtil.closeModal('#modal-playNow');" 
+			        style="background: #fff; color: #ff6b35; padding: 15px 40px; font-size: 20px; font-weight: bold; border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: all 0.3s ease;">
+				🚀 START PLAYING NOW
+			</button>
+			
+			<p style="margin-top: 15px; font-size: 14px; opacity: 0.9;">
+				No download required • Play instantly in your browser
+			</p>
+		</div>
+	</div>
 </div>
 
 <div class="fix-sticker-group" id="bonusEventListSticker"><div class="fix-sticker img-upload event-default JILI num-1" id="W36JILIPHPDiv" onclick="BonusEventHandler.toggleBonusEvent(this)" bonusid="W36JILIPHP">
