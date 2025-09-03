@@ -5250,70 +5250,100 @@ src="https://www.facebook.com/tr?id=2031368133938494&ev=PageView&noscript=1"
   n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};
   !n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
 
-  // Fix LiveChat widget positioning and clickability issues
+  // Fix LiveChat widget issues
   window.addEventListener('load', function() {
-    // Ensure LiveChat widget has proper z-index and doesn't interfere with page elements
-    const liveChatStyle = document.createElement('style');
-    liveChatStyle.innerHTML = `
-      /* Fix LiveChat widget z-index and positioning issues */
-      #livechat-full-view, 
-      #livechat-widget-container, 
-      [data-livechat],
-      .livechat-widget {
-        z-index: 999999 !important;
-        pointer-events: auto !important;
-        position: fixed !important;
-      }
-      
-      /* Ensure close button is clickable */
-      #livechat-full-view .livechat-close,
-      .livechat-widget .livechat-close,
-      [data-livechat] .close,
-      [data-livechat] .minimize {
-        pointer-events: auto !important;
-        z-index: 9999999 !important;
-        cursor: pointer !important;
-        background: rgba(255,255,255,0.1) !important;
-        border-radius: 50% !important;
-        width: 30px !important;
-        height: 30px !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
-      
-      /* Mobile specific fixes */
-      @media (max-width: 768px) {
-        #livechat-full-view,
-        .livechat-widget {
-          z-index: 999999 !important;
-          position: fixed !important;
+    setTimeout(function() {
+      // Fix LiveChat widget CSS conflicts
+      const liveChatFix = document.createElement('style');
+      liveChatFix.innerHTML = `
+        /* LiveChat widget fixes */
+        #livechat-widget-container,
+        [data-testid="chat-widget"],
+        [data-testid="minimized-widget"],
+        iframe[src*="livechatinc.com"] {
           pointer-events: auto !important;
+          z-index: 2147483647 !important;
+          position: fixed !important;
         }
         
-        #livechat-full-view .livechat-close,
-        .livechat-widget .livechat-close {
-          min-width: 44px !important;
-          min-height: 44px !important;
-          touch-action: manipulation !important;
+        /* Fix widget button clickability */
+        [data-testid="chat-widget-button"],
+        [data-testid="widget-button"] {
+          pointer-events: auto !important;
+          cursor: pointer !important;
+          z-index: 2147483647 !important;
         }
-      }
-    `;
-    document.head.appendChild(liveChatStyle);
-
-    // Additional JavaScript fix for chat widget
-    if (window.LiveChatWidget) {
-      window.LiveChatWidget.on('ready', function() {
-        // Ensure widget is properly positioned and clickable
-        setTimeout(function() {
-          const chatWidgets = document.querySelectorAll('[data-livechat], #livechat-full-view, .livechat-widget');
-          chatWidgets.forEach(function(widget) {
+        
+        /* Fix close button */
+        [data-testid="close-button"],
+        [data-testid="minimize-button"],
+        button[aria-label*="Close"],
+        button[aria-label*="Minimize"] {
+          pointer-events: auto !important;
+          cursor: pointer !important;
+          z-index: 2147483648 !important;
+          display: block !important;
+          visibility: visible !important;
+          opacity: 1 !important;
+        }
+        
+        /* Mobile fixes */
+        @media (max-width: 768px) {
+          [data-testid="chat-widget-button"],
+          [data-testid="close-button"],
+          [data-testid="minimize-button"] {
+            min-width: 48px !important;
+            min-height: 48px !important;
+            touch-action: manipulation !important;
+          }
+        }
+      `;
+      document.head.appendChild(liveChatFix);
+      
+      // JavaScript fixes for LiveChat
+      const fixWidget = () => {
+        const widgets = document.querySelectorAll(
+          '#livechat-widget-container, [data-testid="chat-widget"], [data-testid="minimized-widget"], iframe[src*="livechatinc.com"]'
+        );
+        
+        widgets.forEach(widget => {
+          if (widget) {
             widget.style.pointerEvents = 'auto';
-            widget.style.zIndex = '999999';
-          });
-        }, 1000);
+            widget.style.zIndex = '2147483647';
+            widget.style.position = 'fixed';
+          }
+        });
+        
+        // Fix buttons specifically
+        const buttons = document.querySelectorAll(
+          '[data-testid="chat-widget-button"], [data-testid="widget-button"], [data-testid="close-button"], [data-testid="minimize-button"]'
+        );
+        
+        buttons.forEach(button => {
+          if (button) {
+            button.style.pointerEvents = 'auto';
+            button.style.cursor = 'pointer';
+            button.style.zIndex = '2147483648';
+            button.style.display = 'block';
+            button.style.visibility = 'visible';
+            button.style.opacity = '1';
+          }
+        });
+      };
+      
+      // Run fixes multiple times to catch dynamic content
+      fixWidget();
+      setTimeout(fixWidget, 2000);
+      setTimeout(fixWidget, 5000);
+      
+      // Observer for dynamic changes
+      const observer = new MutationObserver(fixWidget);
+      observer.observe(document.body, { 
+        childList: true, 
+        subtree: true 
       });
-    }
+      
+    }, 1000);
   });
 </script>
 <noscript>
