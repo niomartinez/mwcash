@@ -23,18 +23,5 @@
       ]
     }
   ],
-  "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "mwcash888.ph"
-        }
-      ],
-      "destination": "https://www.mwcash888.ph/$1",
-      "permanent": true
-    }
-  ]
+  "trailingSlash": false
 }
