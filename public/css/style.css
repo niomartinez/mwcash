@@ -1,5 +1,49 @@
 /* icomoon font disabled - using Font Awesome fallback */
 
+/* Mobile Logo - Positioned in top right absolute */
+.mobile-logo {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  padding: 0;
+  background: transparent !important;
+  border-radius: 0;
+  box-shadow: none !important;
+  display: none; /* Hidden by default */
+}
+
+.mobile-logo img {
+  max-height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* Mobile styles - hide nav logo, show mobile logo */
+@media screen and (max-width: 768px) {
+  /* Hide the original nav logo on mobile */
+  #gameMenuTabGroup .logo {
+    display: none !important;
+  }
+  
+  /* Show the mobile logo */
+  .mobile-logo {
+    display: block !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .mobile-logo {
+  top: 8px;
+  right: 8px;
+  padding: 0;
+  }
+  
+  .mobile-logo img {
+    max-height: 32px;
+  }
+}
+
 [class^="icon-"], [class*=" icon-"] {
   font-family: 'icomoon' !important;
   speak: never;
@@ -1831,3 +1875,101 @@ li[data-bs-toggle="tooltip"] {
 .follow-menu.social-media li a:hover span {
     display: none !important;
 }
+
+/* Hide download app footer on mobile devices */
+@media (max-width: 992px) {
+  /* Prevent horizontal scroll / sideways drag on mobile */
+  html, body { 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    overflow-x: hidden !important; 
+  }
+
+  #downloadAppFooter { display: none !important; }
+  body#gameHallBody.device-PC.show-download { padding-top: 0 !important; }
+  /* Mobile header simplification: hide buttons, leave only plain logo */
+  /* Hide nav utility buttons, keep login */
+  #pageTop.header-navigation .navigation-btn,
+  #pageTop.header-navigation .marquee,
+  #second-menu { display: none !important; }
+  #pageTop.header-navigation { justify-content: center !important; }
+  #pageTop.header-navigation .brand-logo-header { margin: 0 auto !important; padding: 6px 0 !important; }
+  #pageTop.header-navigation .brand-logo-header img { height: 48px !important; width: auto !important; display: block !important; filter: none !important; background: transparent !important; box-shadow: none !important; mix-blend-mode: normal !important; }
+  /* Ensure login button shows at top-right */
+  #pageTop.header-navigation .page-login-box {
+    display: block !important;
+    position: absolute !important;
+    top: 1px !important;
+    left: 10px !important;
+    /* right: auto !important; */
+    margin: 0 !important;
+  }
+  #pageTop.header-navigation .page-login-box .play-now-btn { padding: 6px 14px !important; font-size: 14px !important; border-radius: 20px !important; }
+  #pageTop.header-navigation .brand-logo-header, 
+  #pageTop.header-navigation .brand-logo-header * { background: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; border: 0 !important; }
+
+  /* Daily Mission button moved into social list as last item */
+  .contact-menu.social-media #BSDailyMissionTemplate.daily-mission-social {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    position: relative !important;
+    width: 60px !important;
+    min-width: 60px !important;
+    padding: 6px 4px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+  }
+  /* Hide inner <img>, rely on original background styling of the li */
+  .contact-menu.social-media #BSDailyMissionTemplate.daily-mission-social img#dailyMissionTemplateImg { display: none !important; }
+  .contact-menu.social-media #BSDailyMissionTemplate.daily-mission-social span { display: none !important; }
+  .contact-menu.social-media #BSDailyMissionTemplate.daily-mission-social span.dot { 
+    display: block !important; 
+    position: absolute !important; 
+    top: 4px !important; 
+    right: 10px !important; 
+    width: 10px !important; 
+    height: 10px !important; 
+  }
+
+  /* REMOVE Daily Check-in (calendar) entirely on mobile */
+  #BSDailyMissionTemplate,
+  #bonusEventDailyMissionTemplate,
+  #dailyMissionBonusEventTag { display: none !important; }
+
+  /* Extra guard: hide any dynamically re-created daily mission variants */
+  li.li-checkIn,
+  button.checkInBtn#bonusEventDailyMissionTemplate,
+  [id^="bonusEventDailyMission"],
+  [id*="DailyMissionBonusEvent"],
+  [id*="DailyMissionTemplate"] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  /* Newly reappearing dynamic calendar/daily mission containers */
+  #dailyMissionsDiv,
+  #dailyMissionsDiv *,
+  #dailyMissionStickerImg,
+  #dailyMissionDot,
+  button[id*="dailyMission"],
+  div[id*="DailyMission"],
+  a[id*="DailyMission"],
+  [class*="daily-mission"],
+  [data-feature*="daily-mission"],
+  [data-feature*="DailyMission"],
+  [aria-label*="Daily Mission" i],
+  [aria-label*="DailyMission" i] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+  /* Do NOT hide other daily reward element */
+  #dailyReward { display: inline-flex !important; }
+}
+

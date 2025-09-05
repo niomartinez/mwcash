@@ -302,7 +302,7 @@ p {
 body {
 	height: auto;
 	background: #000;
-	min-width: 1024px;
+	/* min-width: 1024px; */
 	padding-bottom: 80px;
 	overflow-x: auto
 }
