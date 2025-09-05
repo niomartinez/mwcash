@@ -2857,21 +2857,21 @@
 <!-- Game-Wrap & Jackpot -->
 <div id="gamePageDiv">
 	
-	<section id="fhGameSection" class="game-wrap" style="display:none;">
+	<section id="fhGameSection" class="game-wrap" style="">
 		<div id="fhGameDiv" class="fh-game">
 			<div class="sub-menu-box">
 				<ul id="fhGameTabUl" class="sub-menuLv2 num-4">
 					
-					<li id="fh_logo_JILI">
+					<li id="fh_logo_JILI" isdone="true" class="select show-promo">
 						<a class="img-platform-logo" data-value="JILI" gametype-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JILI','fh');">
-							<img class="img-platform icon-JILI" src="img/JILI-logo.webp">
+							<img class="img-platform icon-JILI" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp">
 							<p>JILI</p>
 						</a>
 					</li>
 					
-					<li id="fh_logo_JDB">
+					<li id="fh_logo_JDB" class="show-promo">
 						<a class="img-platform-logo" data-value="JDB" gametype-value="FH" href="javascript:void(0)" onclick="GameHallHandler.switchGamePageGames('JDB','fh');">
-							<img class="img-platform icon-JDB" src="img/JDB-logo.webp">
+							<img class="img-platform icon-JDB" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp">
 							<p>JDB</p>
 						</a>
 					</li>
@@ -2893,6 +2893,215 @@
 				</ul>
 			</div>
 			
+		<div id="gameHallJackpotDiv_JILI_fh" style="" class="gameHallJackpotDiv jackpot-box-logo" platform="JILI" gametype="fh">
+    <div class="platform-logo logo-JILI" id="jackpotLogo">
+        <img class="" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JILI-logo.webp" alt="" id="jackpotImg">
+    </div>
+    <div class="big-jackpot" jp-platform="JILI">
+        <!-- add jackpot-tag -->
+        <div id="jackpotTag" class="jackpot-tag" style="display:none;">
+            <span id="jackpotTagValue">0</span>
+        </div>
+        <!-- add jackpot-tag -->
+        <a href="javascript:void(0)" id="jackpotWinner" class="jackpotList-btn" onclick="JackpotHandler.getJackpotsWinner('JILI','fh');">
+            <span id="Grand_JILI_fh" class="930">62,242.32</span>
+        </a>
+    </div>
+    <span id="MajorSpan" class="major-tit">MAJOR</span>
+    <div id="Major_JILI_fh" class="major">5,674.97</div>
+</div><div id="bonusEventChallengeGameInfo" class="bonusEventChallengeGameInfo challenge-area" style="display:none;" platform="JILI" gametype="fh">
+        <div class="challenge-content">
+            <span class="txt-no">#1</span>
+            <!-- 挑戰票券到期時間 -->
+            <div class="ticket-top">
+                <div id="challengeCountDown" class="txt-clock"></div>
+            </div>
+            <!-- 內容（Bet, Get）、金額 -->
+            <div class="ticket-content">
+                <div class="txt-bonus PHP">
+                    <b id="multipliedBonus" class="multipliedBonus"></b>
+                </div>
+            </div>
+            <div class="txt-rate-box">
+                <span>Bet</span>
+                <span id="remainderTurnover" class="txt-rate PHP"></span>
+                <span>to Collect</span>
+            </div>
+        </div>
+        <ul id="challengeRecordGames" class="ul-gameList"></ul>
+        <div id="challenge_ticket-id" class="ticket-id"></div>
+    </div><ul id="ul_fh_JILI" class="normalGameList game-icon ul-gameList col-7" style="" platform="JILI" gametype="fh"><li id="JILI_FortuneKingJackpot" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="464" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/FortuneKingJackpot.webp?t=1751874766447">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Fortune King Jackpot</p>
+            </div>
+        </li><li id="JILI_OceanKingJackpot" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="289" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/OceanKingJackpot.webp?t=1749644959589">
+            <span id="hotIcon" class="show-hot"></span><div id="raffleBonusEventTag" class="show-bonus-event RAFFLE"></div></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Ocean King Jackpot</p>
+            </div>
+        </li><li id="JILI_JackpotFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="32" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/JackpotFishing.webp?t=1740438678890">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Jackpot Fishing</p>
+            </div>
+        </li><li id="JILI_DinosaurTycoon" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="42" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/DinosaurTycoon.webp?t=1740438678890">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Dinosaur Tycoon</p>
+            </div>
+        </li><li id="JILI_MegaFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="74" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/MegaFishing.webp?t=1749645090206">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Mega Fishing</p>
+            </div>
+        </li><li id="JILI_DragonFortune" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="60" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/DragonFortune.webp?t=1740438678890">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Dragon Fortune</p>
+            </div>
+        </li><li id="JILI_AllstarFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="119" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/AllstarFishing.webp?t=1740438678890">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">All-star Fishing</p>
+            </div>
+        </li><li id="JILI_BombingFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="20" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/BombingFishing.webp?t=1740438678890">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Bombing Fishing</p>
+            </div>
+        </li><li id="JILI_FortuneZombie" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="531" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/FortuneZombie.webp?t=1749518987132">
+            <span id="hotIcon" class="show-hot"></span></div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Fortune Zombie</p>
+            </div>
+        </li><li id="JILI_RoyalFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="1" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/RoyalFishing.webp?t=1740438678890">
+            </div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Royal Fishing</p>
+            </div>
+        </li><li id="JILI_DinosaurTycoonII" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="212" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/DinosaurTycoonII.webp?t=1740438678890">
+            </div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Dinosaur Tycoon II</p>
+            </div>
+        </li><li id="JILI_BoomLegend" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="71" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea"><span id="jackpotGameTag" class="show-jackpot"></span>
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/BoomLegend.webp?t=1749645074603">
+            </div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Boom Legend</p>
+            </div>
+        </li><li id="JILI_HappyFishing" class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JILI" game_code="82" gametype="FH">
+            <div class="ul-gameIcon-box 1" id="gameTagArea">
+                <img id="liImg" class="game-icon" src="https://img.bdimg.xyz/theme/images/gameIcon/JILI/HappyFishing.webp?t=1740438678890">
+            </div>
+            <div class="ul-gameIcon-txt 1" id="gameTxtArea">
+                <p id="platformName" class="txt-platform-name">JILI</p>
+                <p id="gameNameP" class="txt-gameName">Happy Fishing</p>
+            </div>
+        </li></ul>
+
+		<!-- JDB Fishing Games -->
+		<ul id="ul_fh_JDB" class="normalGameList game-icon ul-gameList col-7" style="display:none;" platform="JDB" gametype="fh">
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JDB" game_code="jdb_001" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">JDB</p>
+					<p class="txt-gameName">Fishing Game 1</p>
+				</div>
+			</li>
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="JDB" game_code="jdb_002" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/JDB-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">JDB</p>
+					<p class="txt-gameName">Fishing Game 2</p>
+				</div>
+			</li>
+		</ul>
+
+		<!-- FACHAI Fishing Games -->
+		<ul id="ul_fh_FACHAI" class="normalGameList game-icon ul-gameList col-7" style="display:none;" platform="FACHAI" gametype="fh">
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="FACHAI" game_code="fc_001" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">FACHAI</p>
+					<p class="txt-gameName">Fachai Fishing 1</p>
+				</div>
+			</li>
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="FACHAI" game_code="fc_002" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/FACHAI-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">FACHAI</p>
+					<p class="txt-gameName">Fachai Fishing 2</p>
+				</div>
+			</li>
+		</ul>
+
+		<!-- ACEWIN Fishing Games -->
+		<ul id="ul_fh_ACEWIN" class="normalGameList game-icon ul-gameList col-7" style="display:none;" platform="ACEWIN" gametype="fh">
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="ACEWIN" game_code="aw_001" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">ACEWIN</p>
+					<p class="txt-gameName">Ace Win Fishing 1</p>
+				</div>
+			</li>
+			<li class="game show-play" onclick="GameHallHandler.openLoginPopup(this)" platform="ACEWIN" game_code="aw_002" gametype="FH">
+				<div class="ul-gameIcon-box 1">
+					<img class="game-icon" src="https://img.bdimg.xyz/theme/images/src-common/PLATFORM-img/100x100/ACEWIN-logo.webp">
+				</div>
+				<div class="ul-gameIcon-txt 1">
+					<p class="txt-platform-name">ACEWIN</p>
+					<p class="txt-gameName">Ace Win Fishing 2</p>
+				</div>
+			</li>
+		</ul>
+
 		</div>
 	</section>
 	
