@@ -1,3 +1,0 @@
-"undefined"==typeof KeyEventUtils&&(KeyEventUtils={});
-(function(){function d(b){var a=b.which||b.keyCode,c=b.shiftKey;b=b.ctrlKey;this.code=a;this.isNumber=!c&&(47<a&&58>a||95<a&&106>a);this.isBackspace=8===a;this.isDelete=46===a;this.isEnter=13===a;this.isShift=16===a;this.isCtrl=17===a;this.isAlt=18===a;this.isArrow=36<a&&41>a;this.isF5=116==a;this.isTab=9==a;this.isDecimalPoint=110==a||190==a;this.isSubtract=!c&&(109==a||189==a||173==a);this.isSpace=32==a;this.isAlphabet=64<a&&91>a;this.isParenthesis=c&&(57==a||48==a);this.isIME=229==a;this.isRefresh=
-116==a||82==a&&b}KeyEventUtils.keyCode=function(b){return new d(b)}})();
