@@ -1971,5 +1971,94 @@ li[data-bs-toggle="tooltip"] {
   }
   /* Do NOT hide other daily reward element */
   #dailyReward { display: inline-flex !important; }
+
+  /* ------------------------------------------- */
+  /* Leaderboard (rankRecordSection) mobile fix  */
+  /* Prevent horizontal overflow & tighten layout */
+  /* ------------------------------------------- */
+  #rankRecordSection { 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    overflow: hidden !important; 
+    margin: 0 auto !important; 
+    padding: 0 4px !important;
+  }
+  #rankRecordArea { 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    overflow: hidden !important; 
+  }
+  /* Tab header row (group-content) allow swipe if needed */
+  #rankRecordSection .group-content { 
+    display: flex !important; 
+    flex-wrap: nowrap !important; 
+    overflow-x: auto !important; 
+    -webkit-overflow-scrolling: touch !important; 
+    gap: 8px !important; 
+    scrollbar-width: none; 
+  }
+  #rankRecordSection .group-content::-webkit-scrollbar { display: none; }
+
+  /* Core tournament list container */
+  #rankRecordSection .tournament-box { 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    padding: 0 2px !important; 
+    box-sizing: border-box !important; 
+  }
+  #rankRecordSection .tournament-box ul { 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    padding: 0 4px !important; 
+    margin: 0 !important; 
+    list-style: none !important; 
+  }
+  #rankRecordSection .tournament-box ul li { 
+    display: flex !important; 
+    align-items: center !important; 
+    justify-content: space-between !important; 
+    gap: 6px !important; 
+    padding: 4px 4px !important; 
+    font-size: 12px !important; 
+    line-height: 1.2 !important; 
+    width: 100% !important; 
+    max-width: 100% !important; 
+    box-sizing: border-box !important; 
+    white-space: nowrap !important; 
+  }
+  /* Ensure inner spans can shrink instead of forcing overflow */
+  #rankRecordSection .tournament-box ul li > * { 
+    flex: 0 1 auto !important; 
+    min-width: 0 !important; 
+  }
+  /* Rank / avatar sizing */
+  #rankRecordSection .tournament-box ul li img,
+  #rankRecordSection .tournament-box ul li .avatar img { 
+    width: 28px !important; 
+    height: 28px !important; 
+    flex: 0 0 28px !important; 
+    object-fit: cover !important; 
+  }
+  /* Amount / score tightening */
+  #rankRecordSection .tournament-box ul li .amount,
+  #rankRecordSection .tournament-box ul li .score,
+  #rankRecordSection .tournament-box ul li .win-amount { 
+    font-size: 11px !important; 
+    letter-spacing: 0 !important; 
+  }
+  /* Optional truncate long player names */
+  #rankRecordSection .tournament-box ul li .player-name,
+  #rankRecordSection .tournament-box ul li .name { 
+    max-width: 90px !important; 
+    overflow: hidden !important; 
+    text-overflow: ellipsis !important; 
+  }
+  /* Safety: neutralize any min-widths that could cause overflow */
+  #rankRecordSection [style*="min-width"],
+  #rankRecordSection *[class*="col-"],
+  #rankRecordSection .col,
+  #rankRecordSection .col-auto { 
+    min-width: 0 !important; 
+  }
 }
 
