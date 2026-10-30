@@ -63,3 +63,11 @@ No formal testing framework is configured. Manual testing is done by starting th
 2. Access website at `http://localhost:8080`
 3. Test all functionality including login modals and game navigation
 4. No build step required - all files served directly
+
+## Silent QA
+
+Nio must never hear a test run, on any platform. Sound stays testable through its traces, never through the Mac's speakers.
+
+- This is a static clone with no test suite and no QA run (see Testing above); checking it means opening the local server in a browser. Its sound code is vendored and minified, so leave it alone: `public/js/AudioPlayer.js` and `public/js/bonusEvent.js` create `new Audio` for bonus and race-win music. The music files they point to (`/theme/media/music/*.mp3`) are not in the repo, so a local page has nothing to play. `public/js/tracking.js` is the LiveChat widget bundle (chat notification sound through an `AudioContext`) and no `<script>` tag loads it. `OfflineAudioContext` in `public/js/DeviceIdUtils.js` is a fingerprint probe and never reaches the speakers.
+- If a browser script is ever added (`node_modules` still holds Puppeteer from the original scrape, with no script and no package.json), launch Chromium with `--mute-audio` as the default, with an opt-in variable (`MWCASH_QA_AUDIBLE=1`) to be heard.
+- Silence belongs to the build, not to each launch remembering a flag. Quiet only the owned test surfaces; never mute the Mac itself.
